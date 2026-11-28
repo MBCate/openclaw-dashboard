@@ -1,45 +1,45 @@
 {
- "updated_at": "2026-11-27T13:30Z",
- "as_of": "Nov 27 2026 13:30 UTC（洛杉矶11/27 05:30 / 北京11/27 21:30）— 感恩节后“黑五”半日市，美股期指大幅反弹：ES 7,315（+1.66%）、NQ 26,708（+2.33%）、YM 50,942（+1.42%），道指期货盘前一度涨约600点。11/25收盘标普-0.25%报7,182.78、纳指-0.62%报23,585.80、道指+0.33%报50,182.95，标普已进入技术性回调（correction），11月或为3月以来最差月份。亚太11/27普涨：恒指+2.11%报22,694.77、日经+2.11%报58,711.11、KOSPI强弹+4.34%报4,915.68；A股在“更多政策支持”信号下大涨。黄金跳涨+3.9%至3,673.7美元，WTI原油84.85（+1.4%），布油91.68（-3.1%），美元指数103.95（+0.27%）。加密（24/7）：BTC 61,400（+1.5%）、ETH 1,717（+1.8%）。",
- "session_label": "晚间国际（11/25美股收盘 + 11/27亚洲收盘 + 黑五美股盘前/开盘 + 商品/汇率/加密）",
- "generated_at": "2026-11-27T13:30:00Z",
- "generated_at_local": "2026-11-27 05:30 (America/Los_Angeles)",
- "headline": "黑五美股期指强反弹：道指期货涨600点、纳指期货+2.33%，AI交易回暖；标普仍在回调区间，KOSPI单日+4.34%领涨亚太，黄金跳涨3.9%",
+ "updated_at": "2026-11-28T13:30Z",
+ "as_of": "Nov 28 2026 13:30 UTC（洛杉矶11/28 05:30 / 北京11/28 21:30）— 11/27为感恩节后完整交易日（非半日市），美股三大指数集体收涨、收复部分11月跌幅：标普+1.60%报7,297.49，纳指+2.31%报24,129.50，道指+1.18%报50,774.94，费半+4.69%报9,186.71；道指本周累涨约4%、创2022年以来最佳周（CNBC）。VIX回落至23.81。亚太11/27普涨：恒指+2.11%报22,694.77、日经+2.11%报58,711.11、KOSPI+4.34%报4,915.68；A股上证+3.5%报3,606.49、深证+6.9%报10,814.02（政策支持信号）。商品：黄金3,668.5、WTI 83.08、布油90.84。美元指数104.01，10年美债4.936%（+8.6bp）。加密周末走弱：BTC 59,259（24h约-1.0%，跌破6万）、ETH 1,647（-0.8%）。",
+ "session_label": "周末晚间（11/27美股完整交易日收盘 + 周末休市：商品/汇率/加密 24/5）",
+ "generated_at": "2026-11-28T13:30:00Z",
+ "generated_at_local": "2026-11-28 05:30 (America/Los_Angeles)",
+ "headline": "美股11/27集体反弹：纳指+2.31%、费半+4.69%，道指本周创2022年以来最佳；标普仍处技术性回调区间。周末加密转弱，BTC跌破6万至5.93万，黄金高位整理",
  "indices": [
   {
    "name": "标普500",
    "symbol": "^GSPC",
-   "close": 7182.78,
-   "change_pct": -0.25,
-   "note": "11/25收盘7,182.78（-0.25%）；11/26感恩节休市。已进入技术性回调，自高点回撤超10%"
+   "close": 7297.49,
+   "change_pct": 1.6,
+   "note": "11/27收盘7,297.49（+1.60%），较11/25的7,182.78反弹；仍处技术性回调区间（自高点回撤超10%）"
   },
   {
    "name": "纳斯达克",
    "symbol": "^IXIC",
-   "close": 23585.8,
-   "change_pct": -0.62,
-   "note": "11/25收盘23,585.80（-0.62%）；NQ期指现26,708（+2.33%），AI股盘前领涨"
+   "close": 24129.5,
+   "change_pct": 2.31,
+   "note": "11/27收盘24,129.50（+2.31%），AI交易回暖领涨；11月仍为3月以来最差月份"
   },
   {
    "name": "道指",
    "symbol": "^DJI",
-   "close": 50182.95,
-   "change_pct": 0.33,
-   "note": "11/25收盘50,182.95（+0.33%）；YM期指现50,942（+1.42%），CNBC称道指期货盘前涨约600点、正走向2025年4月以来最佳周"
+   "close": 50774.94,
+   "change_pct": 1.18,
+   "note": "11/27收盘50,774.94（+1.18%）；CNBC：本周累涨约4%，创2022年以来最佳周表现"
   },
   {
    "name": "费城半导体指数",
    "symbol": "^SOX",
-   "close": 8774.86,
-   "change_pct": -0.65,
-   "note": "11/25收盘8,774.86（-0.65%）；近5日-9.1%，AI资金外流重灾区，盘中随AI交易回暖反弹"
+   "close": 9186.71,
+   "change_pct": 4.69,
+   "note": "11/27收盘9,186.71（+4.69%），为11月反弹最强主线之一"
   },
   {
    "name": "VIX恐慌指数",
    "symbol": "^VIX",
-   "close": 25.19,
-   "change_pct": -5.97,
-   "note": "11/27报25.19（-5.97%），自11/20高位35.89持续回落"
+   "close": 23.81,
+   "change_pct": -11.16,
+   "note": "11/27报23.81（-11.16%），自11/20高位35.89持续回落，风险偏好修复"
   },
   {
    "name": "日经225",
@@ -63,148 +63,166 @@
    "note": "11/27收盘22,694.77（+2.11%），跟随A股政策预期走高"
   },
   {
+   "name": "上证指数",
+   "symbol": "000001.SS",
+   "close": 3606.49,
+   "change_pct": 3.5,
+   "note": "11/27收盘3,606.49（约+3.5%，对11/26的3,476.88），北京释放更多支持信号"
+  },
+  {
+   "name": "深证成指",
+   "symbol": "399001.SZ",
+   "close": 10814.02,
+   "change_pct": 6.9,
+   "note": "11/27收盘10,814.02（约+6.9%，对11/26的10,084.04），成长板块强弹"
+  },
+  {
    "name": "英伟达 (NVDA)",
    "symbol": "NVDA",
    "close": 149.3,
    "change_pct": -3.91,
-   "note": "11/25收盘$149.30（-3.91%）；盘前为涨幅居前个股之一，黄仁勋回归被视作AI情绪修复催化"
+   "note": "11/25收盘$149.30（-3.91%）；随后随AI交易回暖反弹，为11/27涨幅居前个股之一"
   },
   {
    "name": "苹果 (AAPL)",
    "symbol": "AAPL",
    "close": 355.58,
    "change_pct": 0.43,
-   "note": "11/25收盘$355.58（+0.43%）"
+   "note": "11/25收盘$355.58（+0.43%）；11/27随大盘上涨"
   },
   {
    "name": "微软 (MSFT)",
    "symbol": "MSFT",
    "close": 489.93,
    "change_pct": -1.25,
-   "note": "11/25收盘$489.93（-1.25%）；Anthropic约1万亿美元市值，IPO后回调测试AI交易"
+   "note": "11/25收盘$489.93（-1.25%）；Anthropic IPO后AI交易情绪反复"
   }
  ],
  "futures": [
   {
    "name": "标普500期指(ES)",
    "symbol": "ES=F",
-   "price": 7315.0,
-   "change_pct": 1.66,
-   "note": "11/27 13:30Z报7,315.00（较11/25结算7,195.75 +1.66%）"
+   "price": 7308.25,
+   "change_pct": 0.07,
+   "note": "12月合约周末挂盘7,308.25，对11/27现货7,297.49基本平水"
   },
   {
    "name": "纳指100期指(NQ)",
    "symbol": "NQ=F",
-   "price": 26708.25,
-   "change_pct": 2.33,
-   "note": "11/27 13:30Z报26,708.25（+2.33%），科技股领涨"
+   "price": 26765.0,
+   "change_pct": -0.16,
+   "note": "周末挂盘26,765.0（-0.16%）"
   },
   {
    "name": "道指期指(YM)",
    "symbol": "YM=F",
-   "price": 50942.0,
-   "change_pct": 1.42,
-   "note": "11/27 13:30Z报50,942.00（+1.42%）"
+   "price": 50821.0,
+   "change_pct": 0.09,
+   "note": "周末挂盘50,821.0（+0.09%）"
   }
  ],
  "crypto": [
   {
    "name": "比特币 (BTC)",
    "symbol": "BTC",
-   "price": 61400,
-   "change_24h": 1.5,
-   "change_7d": 0.39,
-   "note": "约$61,400（24h +1.5%，7日+0.39%），站稳6万上方；Cointelegraph：BTC供给指标创11年新低，出现“投降”信号"
+   "price": 59258.72,
+   "change_24h": -1.0,
+   "change_7d": -3.11,
+   "note": "约$59,259（24h约-1.0%，7日约-3.1%），跌破6万；Cointelegraph：鲸鱼逆势吸筹，供给指标创11年新低"
   },
   {
    "name": "以太坊 (ETH)",
    "symbol": "ETH",
-   "price": 1717,
-   "change_24h": 1.75,
-   "change_7d": -0.22,
-   "note": "约$1,717（24h +1.75%），随风险偏好修复小幅走高"
+   "price": 1647.08,
+   "change_24h": -0.8,
+   "change_7d": -4.3,
+   "note": "约$1,647（24h约-0.8%，7日约-4.3%），弱于BTC"
   }
  ],
  "commodities": [
   {
    "name": "COMEX黄金",
    "symbol": "GC=F",
-   "price": 3673.7,
-   "change_pct": 3.9,
-   "note": "$3,673.7/oz（+3.9%），避险与降息预期推动跳涨"
+   "price": 3668.5,
+   "change_pct": 0.47,
+   "note": "$3,668.5/oz（+0.47%），高位整理；Bloomberg：金价回落背景下印度央行收紧黄金贷款审查"
   },
   {
    "name": "WTI原油",
    "symbol": "CL=F",
-   "price": 84.85,
-   "change_pct": 1.4,
-   "note": "$84.85（+1.4%），中东能源设施与油轮遇袭、科威特无人机袭击推升供应风险"
+   "price": 83.08,
+   "change_pct": -0.72,
+   "note": "$83.08（-0.72%），上周地缘推动上涨后小幅回吐"
   },
   {
    "name": "布伦特原油",
    "symbol": "BZ=F",
-   "price": 91.68,
-   "change_pct": -3.1,
-   "note": "$91.68（-3.1%），较WTI价差收窄"
+   "price": 90.84,
+   "change_pct": 1.64,
+   "note": "$90.84（+1.64%）；FT：伊朗对同一批船只二次袭击以阻吓霍尔木兹海峡通行"
   }
  ],
  "macro": [
   {
    "name": "美元指数",
    "symbol": "DX-Y.NYB",
-   "price": 103.95,
-   "change_pct": 0.27,
-   "note": "103.95（+0.27%），维持2024年以来最长月度连涨"
+   "price": 104.01,
+   "change_pct": -0.31,
+   "note": "104.01（-0.31%），维持2024年以来最长月度连涨格局"
   },
   {
    "name": "美债10年期收益率",
    "symbol": "^TNX",
-   "price": 4.848,
-   "change": "-5.2bp(较11/24)",
-   "note": "11/25收4.848%；近5日-4.3%，股债同跌后收益率回落"
+   "price": 4.936,
+   "change": "+8.6bp(较11/27前一日4.85%)",
+   "note": "11/27收4.936%；股市反弹同时收益率回升"
   },
   {
    "name": "美国10月核心PCE",
    "symbol": "PCE",
    "price": 3.8,
    "change": "同比+3.8%",
-   "note": "美联储青睐的通胀指标10月升至3.8%，抬升2027年政策难度；Liesman：Warsh需要加息"
+   "note": "10月升至3.8%，抬升2027年政策难度；特朗普要求调查Q3 GDP大幅上修"
   }
  ],
  "week_performance": {
   "index": "标普500",
-  "week_pct": -1.92,
+  "week_pct": 1.6,
   "ytd": "11月料为3月以来最差月份；标普已进入技术性回调",
-  "note": "CNBC：道指本周有望创2025年4月以来最佳周表现，价值/周期跑赢科技"
+  "note": "11/27单日+1.60%；CNBC：道指本周创2022年以来最佳周表现，价值/周期与AI成长同涨"
  },
  "overnight": [
   {
-   "title": "🟢 黑五期指强反弹：ES +1.66% / NQ +2.33% / YM +1.42%",
-   "detail": "感恩节后缩短交易周收尾，道指期货盘前一度涨约600点；AI交易回暖，SpaceX盘前+4%，英伟达等为涨幅居前个股。"
+   "title": "🟢 美股11/27全线上涨：纳指+2.31%、费半+4.69%",
+   "detail": "AI交易回暖，道指收涨近600点、本周创2022年以来最佳；CNBC：标普虽在回调但历史显示未必演变为熊市。"
   },
   {
-   "title": "🟡 标普500进入技术性回调",
-   "detail": "11月抛售令标普回撤超10%。CNBC指出历史上回调不必然演化为熊市或衰退。"
+   "title": "🟡 标普500仍在技术性回调区间",
+   "detail": "回撤仍超10%，11月或为3月以来最差月份；FT：特朗普对英伟达的干预对美国股市有代价。"
   },
   {
    "title": "🇨🇳 A股大涨、港股+2.11%",
-   "detail": "FT：北京释放更多支持信号后中国股市大涨；CNBC：中国工业企业利润恢复增长，但AI景气只惠及部分赢家。"
+   "detail": "FT：北京释放更多支持信号后中国股市大涨；CNBC：中国工业企业利润恢复增长，但AI景气只惠及部分赢家。SCMP：中国将于2027年3月实施区块链身份监管。"
   },
   {
    "title": "🇰🇷 KOSPI +4.34%",
-   "detail": "韩国半导体权重股强弹；但SCMP警示韩国芯片繁荣正成为美国关税陷阱（3,500亿美元投资承诺）。"
+   "detail": "韩国半导体权重股强弹；SCMP曾警示韩国芯片繁荣正成为美国关税陷阱（3,500亿美元投资承诺）。"
   },
   {
-   "title": "🛢 地缘：科威特无人机袭击致两名意大利人死亡",
-   "detail": "特朗普称伊朗战争“想何时结束就何时结束”，伊朗外长称事件“可疑、像预制好的开战剧本”；油价本周首度转涨。"
+   "title": "🛢 地缘：霍尔木兹海峡风险",
+   "detail": "FT：伊朗对同一批船只二次袭击以阻吓通行；布油90.84（+1.64%）。Bloomberg：燃料价格回落为司机与央行减负。"
+  },
+  {
+   "title": "₿ 加密走弱",
+   "detail": "Cointelegraph：BTC跌破5.9万美元，尽管鲸鱼吸筹；Franklin Templeton加密指数ETF纳入HYPE；ASEAN+3探索加密支付合作。"
   }
  ],
  "news": [
   {
    "source": "CNBC",
-   "title": "Dow futures rally 600 points as benchmark heads for best week since April 2025",
-   "time": "Fri, 27 Nov 2026 13:11 UTC",
-   "summary": "感恩节缩短交易周收尾，道指期货盘中涨约600点，本周有望创2025年4月以来最佳表现。"
+   "title": "Dow rallies nearly 600 points to close out best week since 2022",
+   "time": "Fri, 27 Nov 2026 18:11 UTC",
+   "summary": "道指收涨近600点，本周创2022年以来最佳表现。"
   },
   {
    "source": "CNBC",
@@ -213,52 +231,94 @@
    "summary": "11月抛售推标普进入回调，历史显示回调未必演变为熊市或衰退。"
   },
   {
+   "source": "CNBC",
+   "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
+   "time": "Fri, 27 Nov 2026 22:00 UTC",
+   "summary": "通胀让消费者转向性价比，利好黑五折扣零售。"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump demands probe into 'record setting error' after Q3 GDP massive revision higher",
+   "time": "Fri, 27 Nov 2026 15:52 UTC",
+   "summary": "三季度GDP大幅上修，特朗普称“创纪录错误”要求调查。"
+  },
+  {
+   "source": "CNBC",
+   "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+   "time": "Sat, 28 Nov 2026 10:50 UTC",
+   "summary": "马斯克称谷歌有意向SpaceX租用更多算力。"
+  },
+  {
    "source": "Bloomberg",
-   "title": "US Stocks Rally After Holiday as AI Trade Rebounds: Markets Wrap",
-   "time": "Thu, 26 Nov 2026 21:59 UTC",
-   "summary": "假期后美股上涨，AI交易反弹；亚股连续第二日走高，美债走弱。"
+   "title": "Higher Prices Test Holiday Shoppers",
+   "time": "Sat, 28 Nov 2026 13:04 UTC",
+   "summary": "物价上涨考验假日购物季消费力。"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
+   "time": "Sat, 28 Nov 2026 10:00 UTC",
+   "summary": "燃料价格大幅回落，缓解司机与央行压力。"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Norway's Wealth Fund Again Votes No to Musk's Tesla Pay Package",
+   "time": "Sat, 28 Nov 2026 10:15 UTC",
+   "summary": "挪威主权基金再次反对马斯克特斯拉薪酬方案。"
   },
   {
    "source": "FT",
-   "title": "US tech stocks set to jump at open as volatile trading takes hold",
-   "time": "Fri, 27 Nov 2026 13:15 UTC",
-   "summary": "美股科技股料高开，市场波动加剧；交易员对AI估值分歧加大。"
+   "title": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
+   "time": "Sat, 28 Nov 2026 05:00 UTC",
+   "summary": "伊朗对同一批船只二次袭击，阻吓霍尔木兹海峡航运。"
+  },
+  {
+   "source": "FT",
+   "title": "US tech stocks rise in latest market swing",
+   "time": "Fri, 27 Nov 2026 20:08 UTC",
+   "summary": "美股科技股在最新一轮波动中上涨。"
+  },
+  {
+   "source": "FT",
+   "title": "Trump's Nvidia intervention has a cost for US stocks",
+   "time": "Fri, 27 Nov 2026 18:26 UTC",
+   "summary": "特朗普对英伟达的干预给美国股市带来成本。"
   },
   {
    "source": "FT",
    "title": "Chinese shares soar after Beijing signals more support",
    "time": "Fri, 27 Nov 2026 08:32 UTC",
-   "summary": "北京释放更多政策支持信号，中国股市大涨，港股与A股同步走强。"
-  },
-  {
-   "source": "CNBC",
-   "title": "Fed's preferred inflation gauge accelerated to 3.8% in October",
-   "time": "Wed, 25 Nov 2026 14:18 UTC",
-   "summary": "10月核心PCE升至3.8%，抬高2027年货币政策门槛。"
-  },
-  {
-   "source": "CNBC",
-   "title": "Trump demands probe into 'record setting error' after Q3 GDP massive revision higher",
-   "time": "Thu, 26 Nov 2026 21:13 UTC",
-   "summary": "三季度GDP大幅上修，特朗普称这是“创纪录错误”要求调查。"
+   "summary": "北京释放更多政策支持信号，中国股市大涨。"
   },
   {
    "source": "Cointelegraph",
-   "title": "Bitcoin supply metric hits 11-year low as new 'capitulation' signal arrives",
-   "time": "Fri, 27 Nov 2026 11:14 UTC",
-   "summary": "比特币供给指标创11年新低，出现新的“投降”信号；BTC现约$61,400。"
+   "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
+   "time": "Fri, 27 Nov 2026 16:48 UTC",
+   "summary": "BTC跌破5.9万美元，与科技股反弹背离。"
   },
   {
-   "source": "SCMP",
-   "title": "Why South Korea's chip boom is now a US tariff trap as a US$350b pledge looms",
-   "time": "Fri, 27 Nov 2026 11:00 UTC",
-   "summary": "韩国芯片繁荣叠加3,500亿美元对美投资承诺，关税风险上升。"
+   "source": "Cointelegraph",
+   "title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
+   "time": "Fri, 27 Nov 2026 19:23 UTC",
+   "summary": "鲸鱼在利润垫变薄的情况下继续增持BTC。"
   },
   {
-   "source": "CNBC Markets",
-   "title": "Spain's Pablo Hernández de Cos set to lead European Central Bank",
-   "time": "Fri, 27 Nov 2026 06:50 UTC",
-   "summary": "欧洲央行行长人选落定，德科斯将接任，市场关注政策路径延续性。"
+   "source": "Cointelegraph",
+   "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
+   "time": "Sat, 28 Nov 2026 10:31 UTC",
+   "summary": "东盟+3同意探索加密支付合作倡议。"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
+   "time": "Fri, 27 Nov 2026 21:15 UTC",
+   "summary": "Franklin Templeton加密指数ETF纳入HYPE。"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "China sets March 2027 rollout for blockchain identity regulations",
+   "time": "Fri, 27 Nov 2026 17:37 UTC",
+   "summary": "中国将于2027年3月实施区块链身份监管。"
   }
  ],
  "sources": [
@@ -298,5 +358,5 @@
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/"
   }
  ],
- "notes": "数据说明：美股指数为11/25收盘价（11/26感恩节休市，11/27黑五半日市），期指为11/27 13:30Z实时；亚洲指数为11/27收盘；加密为24/7实时报价。WSJ RSS 源返回旧文（2025年1月），未采用；Yahoo Finance 与 MarketWatch RSS 本次返回空，改用行情API。web_search（DuckDuckGo）触发反爬验证，已用 RSS + 行情API + 多源交叉校验替代。"
+ "notes": "数据说明：美股指数为11/27收盘（感恩节后完整交易日）；商品、汇率、美债为11/27结算；加密为11/28 13:30Z实时报价；A股/港股/日韩为11/27收盘。周末美股与商品现货休市，期指仅周末挂盘。WSJ RSS 源仍返回旧文（2025年1月），未采用；web_search（DuckDuckGo）本周多次触发反爬验证，本次以 RSS + Yahoo Finance 行情API + 多源交叉校验替代。"
 }

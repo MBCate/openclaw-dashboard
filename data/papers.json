@@ -1,9 +1,446 @@
 {
- "updated": "2026-11-27T16:06:03",
- "date": "2026-11-27",
- "total_papers": 475,
- "new_papers": 31,
+ "updated": "2026-11-28T16:00:00",
+ "date": "2026-11-28",
+ "total_papers": 498,
+ "new_papers": 19,
  "papers": [
+  {
+   "title": "Beyond a Single Human Demonstration: Learning from Scored Trajectory Alternatives for End-to-End Driving",
+   "id": "2611.27515v1",
+   "arxiv_id": "2611.27515v1",
+   "published": "2026-11-20",
+   "date": "2026-11-20",
+   "authors": "Xinyao Rao, Zecheng Tang, Liuxuan Sun, Zheyuan Lai, Minjun Yu, Xun Cao, Wei Li",
+   "summary": "Human driving logs record only one trajectory per scene, leaving other feasible driving choices without explicit trajectory targets or quality labels. This limits supervision for end-to-end planners that generate and refine multiple candidate trajectories. Meanwhile, conditioning refinement on a large vision-language model adds substantial online inference cost. We propose DriveSTA, which extends autoregressive proposal generation and proposal-conditioned residual flow refinement with scored trajectory alternatives. For each training scene, we generate alternatives offline through smooth deformations of the recorded trajectory and evaluate their simulated execution against logged traffic. Diverse, high-quality alternatives supervise distinct proposals and define residual targets for quality-guided denoising, while candidates spanning the full score range train a scorer to assess driving quality. A shared joint-embedding predictive architecture (JEPA), adapted through masked video-feature prediction, encodes observed frames once and provides temporal context for both refinement and scoring. On NAVSIM v1 Navtest, DriveSTA ranks first among the compared planners trained on NAVSIM data alone. With expanded training data, DriveSTA-Scale achieves state-of-the-art results among the compared methods on Navtest and closed-loop HUGSIM, while reducing mean planner forward-pass latency by 73% relative to ChainFlow-VLA in matched evaluations.",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 5,
+   "tags": [
+    "LLM agent",
+    "VLA AD",
+    "e2e AD",
+    "imitation learning"
+   ],
+   "in_kb": false,
+   "status": "新发现"
+  },
+  {
+   "title": "TrajWAM: Trajectory-Conditioned Future Learning for Vision-Language Driving",
+   "id": "2611.24192v1",
+   "arxiv_id": "2611.24192v1",
+   "published": "2026-11-18",
+   "date": "2026-11-18",
+   "authors": "Xuerui Fang, Gulimila Kezierbieke, Chen Wangxing, Hui Li",
+   "summary": "World Action Models (WAMs) connect future scene prediction with action planning for autonomous driving. Each driving record pairs an executed ego trajectory with its observed future, providing a factual outcome for learning this connection. We present TrajWAM, a trajectory-conditioned WAM that improves vision-language driving through auxiliary bird's-eye-view (BEV) future learning. An ego-trajectory query conditions DINOv3-aligned BEV predictions from shared planner representations. Training combines factual reconstruction under the executed trajectory with one-sided feature separation under an unlabeled perturbed trajectory. Together, these objectives train the shared planner to generate driving waypoints. Native inference directly generates waypoints and bypasses the auxiliary future-prediction branch. On all 220 Bench2Drive routes, TrajWAM achieves 91.53 Driving Score and 75.45% Success Rate, exceeding a schedule-matched planning-only fine-tuning baseline by 5.31 Driving Score points and eight successful routes.",
+   "categories": [
+    "cs.CV",
+    "cs.RO"
+   ],
+   "relevance": 5,
+   "tags": [
+    "BEV",
+    "planning",
+    "world model AD"
+   ],
+   "in_kb": true,
+   "status": "已收录"
+  },
+  {
+   "title": "Off the Driven Path: Transferable Road Understanding in Driving VLAs",
+   "id": "2611.33878v1",
+   "arxiv_id": "2611.33878v1",
+   "published": "2026-11-25",
+   "date": "2026-11-25",
+   "authors": "Lena Wild, Christian Helten, Katie Z Luo, Jakob Thumm, Rafael Valencia, Patric Jensfelt, Marco Pavone",
+   "summary": "End-to-end driving policies increasingly operate without explicit HD maps at inference, raising the question of what road knowledge they actually internalize. To probe this knowledge through model outputs, we introduce Road-KSU, a framework that automatically converts HD maps and actor annotations into a road-centric scene graph. From this, we derive road-focused question answering and reasoning targets, complemented by map-based trajectory compliance metrics. Pairing Road-KSU with geographically disjoint splits yields a $2 \\times 2$ evaluation crossing output modality (language vs. action) with place familiarity (seen vs. unseen roads). On NAVSIM, 95% of test samples lie within 10m of a training sample, and scores of 13 published planners on turns rise steeply with the number of training drives through the test location, pointing to memorized road geometry. Retraining on geographically disjoint splits and probing with Road-KSU confirm that action-space performance degrades most on unfamiliar turns, with failures dominated by geometric compliance. Language accuracy, however, drops on road-centric VQA on straight and curved roads alike, and remains stable on dynamic scene content. Scaling the training data further reveals a double dissociation: more drives through the same places improve driving on unseen roads but leave road question answering unchanged, whereas spreading a fixed data budget over more places increases road question answering with little change in driving performance. These findings show that improved driving scores need not imply broader road understanding on unseen roads, and identify geographic diversity as key to transferable road knowledge.",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 4,
+   "tags": [
+    "e2e AD"
+   ],
+   "in_kb": false,
+   "status": "新发现"
+  },
+  {
+   "title": "Greedy Decoding Hides Good Plans: Sample-and-Verify Planning for Vision-Language Driving Models",
+   "id": "2611.33621v1",
+   "arxiv_id": "2611.33621v1",
+   "published": "2026-11-25",
+   "date": "2026-11-25",
+   "authors": "Zhipeng Bao, Wenjie Zhao, Yiping Li, Haohua Que, Qianwen Li",
+   "summary": "Vision-language models (VLMs) are increasingly adopted for end-to-end driving planning, yet their performance is typically evaluated based on a single greedily decoded trajectory. However, greedy decoding may overlook better trajectories within the model's output distribution. Experiments on WOD-E2E and NAVSIM reveal a consistent performance gap between greedily decoded trajectories and the best sampled candidates, showing that planning errors can arise from trajectory selection, rather than trajectory generation alone. On WOD-E2E, when the ego vehicle should start moving, the model often assigns probability to different possible start times, causing greedy decoding to repeatedly favor waiting and produce a stationary plan even though moving trajectories are available. Motivated by these findings, we propose Sample-and-Verify (SaV), which keeps the VLM planner frozen and samples multiple candidate trajectories. A lightweight verifier is trained from ground-truth futures to estimate the relative quality of these candidates. It uses trajectory kinematics, candidate-set agreement and likelihood, and ego-motion features to select the final trajectory. On WOD-E2E, SaV reduces ADE and FDE by approximately 15% across three VLM planners on the validation set. Changes in RFS are smaller: two planners show slight decreases on val-456, while Alpamayo-1.5 improves from 7.74 to 7.81 RFS on the official test set as ADE@5s decreases by 11%. On NAVSIM, SaV reduces ADE@4s by 10-24% across three VLM planners, while PDMS changes are less consistent. These results show that trajectory selection can substantially improve displacement accuracy without additional planner training. The code is publicly available at https://github.com/hzxbzp/sample-and-verify.",
+   "categories": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "relevance": 4,
+   "tags": [
+    "LLM agent",
+    "e2e AD",
+    "planning"
+   ],
+   "in_kb": false,
+   "status": "新发现"
+  },
+  {
+   "title": "CriticalScenes: Scalable Photorealistic Critical-Scenario Generation for Closed-Loop Driving Adaptation",
+   "id": "2611.33255v1",
+   "arxiv_id": "2611.33255v1",
+   "published": "2026-11-24",
+   "date": "2026-11-24",
+   "authors": "Alexandros Theocharous, Holger Caesar, Ziqi Zhang",
+   "summary": "Safety-critical interactions are rare in recorded driving data, leaving end-to-end driving planners with limited exposure to evasive behaviour during training. This lack of critical supervision can lead to unsafe behaviour and, in rare instances, collisions. To address this gap, we introduce CriticalScenes, a reconstruction-based framework that transforms ordinary recorded driving scenes into photorealistic safety-critical interactions with corresponding collision-avoidance supervision. Across 53 reconstructed source scenes, 979 of 1,060 attempted interactions yield feasible threat trajectories (92.4\\%), while the inserted threat actors remain detectable in more than 95\\% of non-occluded observations within 5--35\\,m. Experiments with two structurally different end-to-end planners show that the generated supervision improves critical-scenario planning, while closed-loop transfer varies across planner architectures. SparseDrive achieves a 46.5\\% relative reduction in collision rate on an independent photorealistic closed-loop benchmark, whereas UniAD shows only a modest closed-loop improvement despite substantial open-loop gains. The results further highlight the importance of closed-loop evaluation, as improvements in open-loop trajectory prediction do not necessarily translate into equivalent safety gains.",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 4,
+   "tags": [
+    "e2e AD",
+    "planning"
+   ],
+   "in_kb": false,
+   "status": "新发现"
+  },
+  {
+   "title": "LaWanle: Why Can't Leading Driving Models Make a Simple Turn?",
+   "id": "2611.32650v1",
+   "arxiv_id": "2611.32650v1",
+   "published": "2026-11-24",
+   "date": "2026-11-24",
+   "authors": "Chengzhi Gao, Junzhe Gao, Yongzhi Liu, Weichao Zhuang, Weilong Hu, Taonian Liang, Guodong Yin",
+   "summary": "We were surprised to find that leading end-to-end driving models across major paradigms, despite scoring close to human drivers on NAVSIM, cannot reliably make a simple 90-degree turn in photorealistic closed-loop simulators. To investigate why, we build LaWanle, a benchmark of turns drawn from three such simulators. Driving each turn from several starts, we find that the same model passes it from one start and fails it from another, and that the two drives look alike until they enter the junction. Rotating the car by a few degrees at the junction entry can fail a turn it otherwise passes. Conversely, a slight heading correction to the plans can rescue about half of the failed turns we tested. Such errors arise when a model drives by itself, so we post-train an open-source lane-keeping model with closed-loop DAgger on its lateral path. Training 5% of its parameters is enough to raise its turn pass rate from 19% to 76%. The gain transfers to the two other benchmarks, where the policy also scores among the leading models. Further fine-tuning on recovery data repairs the deviations it is trained on but, against a control trained equally long, improves turns on none of the three benchmarks, and every variant stays far below a human driver.",
+   "categories": [
+    "cs.CV",
+    "cs.RO"
+   ],
+   "relevance": 4,
+   "tags": [
+    "e2e AD"
+   ],
+   "in_kb": false,
+   "status": "新发现"
+  },
+  {
+   "title": "SWIFT: Slow World, Instant Freshness, and Timely Action for Asynchronous Autonomous Driving",
+   "id": "2611.23813v1",
+   "arxiv_id": "2611.23813v1",
+   "published": "2026-11-18",
+   "date": "2026-11-18",
+   "authors": "Jiazhe Wang, Tianyi Yang, Ruihang Li, Fan Lu, Xianming Zeng, Jianyun Xu, Xingliang Liu, Lei Yang",
+   "summary": "Driving scenes keep changing during model computation, making both observation freshness and action-delivery time central to world-action planning. To retain rich generative world priors in autonomous driving without stalling real-time control, we present SWIFT (Slow World, Instant Freshness, and Timely action), a deployment-oriented asynchronous world-action system that moves world updates off the observation-to-action critical path. On a background GPU, a slow Video DiT streams surround-view history into read-only predictive world context, trained with a predictive span that covers both the update interval and background world computation. On a foreground GPU, a lightweight freshness carrier encodes current surround-view images into a gated key/value bank at every step, letting a fast Action DiT combine live visual feedback with the latest completed world context without waiting. On open-loop NAVSIM, SWIFT reaches 94.2 PDMS at 198.4 ms per decision with a trajectory scorer; on closed-loop Bench2Drive, it achieves an 80.30 Driving Score at 109.9 ms foreground latency. SWIFT further transfers to the Waymo E2E hidden test (8.0050 Rater Feedback Score) and nuScenes (0.54 m mean endpoint error, 0.03% mean collision rate). Across all four benchmarks, SWIFT achieves the best results among compared world-action methods, establishing a favorable accuracy-latency trade-off.",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 4,
+   "tags": [
+    "e2e AD",
+    "planning"
+   ],
+   "in_kb": true,
+   "status": "已收录"
+  },
+  {
+   "title": "Improving While Deployed: Learning Proactive End-to-End Driving from Imperfect Human Takeover Data",
+   "id": "2611.23719v1",
+   "arxiv_id": "2611.23719v1",
+   "published": "2026-11-18",
+   "date": "2026-11-18",
+   "authors": "Yangang Ren, Di Zeng, Jun Li, Zirui Li, Chengjiang Zhang, Xiaoqing Ye, Ji Tao, Chen Lv",
+   "summary": "Once deployed on vehicles, end-to-end driving models continuously encounter challenging scenarios, generating valuable human takeover data that capture both model outputs and human behaviors. However, human interventions are often imperfect, as drivers may intervene too late or unnecessarily. Consequently, direct imitation can reinforce late responses or discourage otherwise appropriate maneuvers. To address this challenge, we propose an offline post-training framework that transforms imperfect takeover data into proactive supervision. We first construct diverse trajectory candidates by augmenting the plans of the deployed model and shifting recorded human corrective maneuvers earlier in time. We then train a scene-conditioned trajectory scorer to rank these candidates using expert demonstrations and unpaired preference signals from takeover logs. Using this scorer, we selectively replace pre-takeover training targets with higher-scoring candidates while retaining the original targets in normal driving scenarios. Finally, we distill the resulting targets into the driving model without changing its inference architecture. In closed-loop evaluations using real-world scenarios reconstructed with 4D Gaussian splatting, our method achieves the highest overall success rate, outperforming the deployed model, direct imitation learning and trajectory post-optimization. These results highlight a practical path toward efficient updates of deployed driving models using existing fleet logs.",
+   "categories": [
+    "cs.RO"
+   ],
+   "relevance": 4,
+   "tags": [
+    "e2e AD",
+    "imitation learning"
+   ],
+   "in_kb": true,
+   "status": "已收录"
+  },
+  {
+   "title": "FeaXDrive2: Body-Scene Spatial Grounding for Feasibility-Aware Generative Driving",
+   "id": "2611.34658v1",
+   "arxiv_id": "2611.34658v1",
+   "published": "2026-11-25",
+   "date": "2026-11-25",
+   "authors": "Bo Leng, Baoyun Wang, Wenxin Wen, Ming Liu, Weiqi Zhang, Ran Yu, Chongfeng Wei, Zhuoren Li, Lu Xiong",
+   "summary": "Generative driving planners may produce trajectories that appear feasible at their reference points but violate environmental constraints over the full vehicle body. We propose FeaXDrive2, an end-to-end generative planning framework that enhances vehicle-embodied spatial feasibility (VESF) through body-scene spatial grounding. The proposed method constructs spatial queries from actual vehicle-body corners and dynamically updates visual sampling locations using evolving trajectory estimates across Flow steps. Retrieved local visual features condition subsequent Action Flow-DiT velocity predictions, allowing trajectory generation to guide spatial information retrieval. Rollout-Consistent Safety Fine-Tuning (RC-F) combines high-risk trajectory supervision with reference behavior preservation, followed by planning-supervised VLM-Action Alignment. Vehicle-geometry counterfactual analysis reveals safety differences under identical trajectories but varying vehicle geometry. On NAVSIM, FeaXDrive2 reduces at-fault collisions by 36.5% relative to the base planner and improves PDMS from 87.0 to 88.8. Under NAVSIM v2 evaluation, EPDMS increases from 86.5 to 88.3. Ablation and body-clearance analyses further demonstrate the safety benefits of body-scene spatial grounding.",
+   "categories": [
+    "cs.RO"
+   ],
+   "relevance": 3,
+   "tags": [],
+   "in_kb": false,
+   "status": "新发现"
+  },
+  {
+   "title": "Recoverability policy editing for closed-loop safety in autonomous driving",
+   "id": "2611.34403v1",
+   "arxiv_id": "2611.34403v1",
+   "published": "2026-11-25",
+   "date": "2026-11-25",
+   "authors": "Yang Guan, Shengbo Eben Li",
+   "summary": "Autonomous driving powered by neural network models lacks safety guarantees. We propose a state-level policy editing technique that guarantees closed-loop safety under recoverable disturbances while reusing the model's existing driving capabilities. Closed-loop safety means that the vehicle remains free of collisions at all future times. We introduce the concept of policy recoverability to characterize whether a vehicle can safely return to the original policy's feasible set in finite time. Our method identifies states that are unsafe in the long term under the original policy but recoverable, and selectively edits policy outputs within this region. The vehicle corrects its actions upon entering this region and resumes the original policy upon recovery. Closed-loop simulations on nuPlan urban driving scenarios show a 48% reduction in safety incidents under the original policy while largely preserving its driving performance.",
+   "categories": [
+    "cs.RO",
+    "cs.LG",
+    "eess.SY"
+   ],
+   "relevance": 3,
+   "tags": [
+    "AD related"
+   ],
+   "in_kb": false,
+   "status": "新发现"
+  },
+  {
+   "title": "Fine-Grained Ego-Vehicle Action Recognition from Driving Video",
+   "id": "2611.33654v1",
+   "arxiv_id": "2611.33654v1",
+   "published": "2026-11-25",
+   "date": "2026-11-25",
+   "authors": "Zhipeng Bao, Wenjie Zhao, Qianwen Li",
+   "summary": "Fine-grained ego-vehicle action recognition turns large-scale driving video into structured, searchable driving scenarios, providing a foundation for discovering critical maneuvers and systematically developing and evaluating autonomous driving models. However, large-scale driving videos often lack explicit ego-action labels, and existing datasets vary in action definitions, annotation granularity, and available supervision. We introduce EgoManeuver, a unified benchmark of 16 lateral and 6 longitudinal actions constructed from seven public driving datasets. Our multi-source labeling system leverages existing annotations and complementary evidence available in each source dataset, including vehicle signals, ego poses, HD-map topology, and captions, to assign labels under a unified fine-grained action taxonomy. We further standardize temporal action boundaries across datasets and validate the resulting labels through kinematic consistency checks and targeted human review. The resulting benchmark contains 86.6K segments spanning 190.8 h across 26 countries and provides a long-tail-aware evaluation protocol. We also introduce DenseEgo, a video-based baseline that combines spatially aware representations with dense per-step action supervision. On the EgoManeuver, DenseEgo achieves 82.7 lateral and 83.5 longitudinal mAP, outperforming the strongest existing video model by 1.5 and 5.0 points, respectively. Finally, we demonstrate one way to integrate DenseEgo with a language-model agent for retrieving driving videos that match user-specified actions and scenarios. All code, datasets, and model weights will be publicly released.",
+   "categories": [
+    "cs.CV",
+    "cs.RO"
+   ],
+   "relevance": 3,
+   "tags": [
+    "AD related"
+   ],
+   "in_kb": false,
+   "status": "新发现"
+  },
+  {
+   "title": "OnCue: Generating Safety-Critical Driving Scenarios under Occlusion with Temporal Control",
+   "id": "2611.33439v1",
+   "arxiv_id": "2611.33439v1",
+   "published": "2026-11-24",
+   "date": "2026-11-24",
+   "authors": "Kailang Ma, Li Song, Weining Ren, Zirui Li, Xianjie Dai, Jingguang Li, Zuyi Guo, Benwang Chen, Heye Huang",
+   "summary": "Occluded hazards challenge autonomous driving because visibility timing determines available avoidance actions. Existing scenario generators control hazard motion without jointly specifying exposure and reference-contact times. We propose OnCue, a framework that generates safety-critical encounters in real driving logs with these temporal conditions. Scene geometry provides hidden starts and timed waypoints for pedestrian, cyclist, and vehicle trajectory generation. An offline response oracle labels encounters as Reactive (avoidable after exposure) or Anticipatory (avoidable only with earlier visibility) and stores safe maneuvers as training demonstrations. On the Waymo Open Motion Dataset, 90.1-96.6% of valid trajectories meet both requested times within +/-0.2 s. OnCue matches the requested reaction window between them in 92.8% of shared vehicle requests versus at most 42.1% for adapted adversarial generators. Across matched cyclist encounters, longer windows lower PDM-Closed collision from 59.1% to 5.5%, while the learned planner LatentDriver shows the opposite trend. OnCue demonstrations reduce LatentDriver target collision by 54.8 points on held-out Reactive tests, but reduce overall no-target progress by 12.7 m. These results highlight the value of temporal control for evaluating and improving planners under occlusion.",
+   "categories": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "relevance": 3,
+   "tags": [
+    "imitation learning"
+   ],
+   "in_kb": false,
+   "status": "新发现"
+  },
+  {
+   "title": "Benchmarking Evidence Sufficiency in Vision-Language Models for Autonomous Driving",
+   "id": "2611.32964v1",
+   "arxiv_id": "2611.32964v1",
+   "published": "2026-11-24",
+   "date": "2026-11-24",
+   "authors": "Nhat Ha Nguyen, Sudipta Chowdhury, Lokesh Das",
+   "summary": "Reliable driving VLMs must do more than answer correctly or localize relevant scene actors: they must determine whether the available visual evidence is sufficient to support an answer. Existing evaluations largely treat grounding and answerability as separate measurements, making it difficult to distinguish well-supported predictions from those localized to relevant but insufficient evidence. We introduce DriveAnswer, a benchmark of 20,151 questions across seven reasoning families, that operationalizes this distinction using matched strong- and weak-evidence configurations. Each pair preserves the underlying scene fact and semantic answer while changing whether the observations support answering, making abstention the appropriate response under weak evidence. On the six-family evaluation, the strongest zero-shot baseline reaches 67.31% strong-evidence accuracy, yet only 21.55% of matched questions satisfy both answer-abstain behavior and complete grounding. With controlled adaptation, Gemma-4-12B reaches 63.29% on this joint capability, nearly tripling its zero-shot performance. Qwen3-VL-8B exhibits the same broad improvement in evidence-sensitive answering and grounding. These results show that semantic correctness, evidence sufficiency, and grounding are distinct capabilities that should be evaluated jointly.",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "tags": [
+    "LLM agent"
+   ],
+   "in_kb": false,
+   "status": "新发现"
+  },
+  {
+   "title": "Seeing to Drive on a Single Board: Attention-Free Depth for Onboard Robot Navigation",
+   "id": "2611.32718v1",
+   "arxiv_id": "2611.32718v1",
+   "published": "2026-11-24",
+   "date": "2026-11-24",
+   "authors": "Itai Mizlish, Boaz Ben-Moshe",
+   "summary": "A small ground robot can carry one camera and a few watts of compute, but the depth foundation models that could turn that camera into a range sensor are vision transformers sized for GPUs. We bring one to a Raspberry Pi 5 with the Hailo-8L, an accelerator that runs every layer in integer arithmetic, attention included. Quantised for it, Depth Anything V2 loses large parts of the scene, and we measure why: at 449 tokens, 91% of softmax weights fall below one int8 step while carrying 17-33% of the attention mass. Our answer is to distil, not quantise. An attention-free ResNet-34 U-Net student of Depth Anything V2-Large (24.5M parameters) runs at 27.1 FPS on the chip, its int8 output matches its float twin (Pearson 0.99993), and on held-out scenes of its simulated yard it is the most accurate depth network on the chip (AbsRel 0.269 against 0.354-0.530). On 1,000 stereo-verified points of a real outdoor drive it is not resolvably different from the vendor's Depth Anything V2-Small build, while running faster (27.1 vs 21.6 FPS). Ranging obstacles by where they meet the floor needs only the camera height, so mapping, hybrid-A* planning and SLAM run on the Pi's own CPU. In real-time hardware-in-the-loop tests in a Gaussian-splat reconstruction of a real yard, the stack reaches the goal without contact in 7.9$\\pm$1.1 of 10 scenes, against 9.2$\\pm$0.4 with exact obstacles, and in 7.7$\\pm$0.7 on its own pose with simulated wheel odometry (ten seeds each; 8.2$\\pm$0.4 with the real Pi and Hailo-8L in the loop, five seeds). The source code, pre-trained models and data are available at https://github.com/itaim18/DANIEL.",
+   "categories": [
+    "cs.RO",
+    "cs.CV",
+    "cs.LG"
+   ],
+   "relevance": 3,
+   "tags": [],
+   "in_kb": false,
+   "status": "新发现"
+  },
+  {
+   "title": "XMind: Thinking Twice via Cross-Memory Reasoning for LLM-Based Autonomous Driving",
+   "id": "2611.32209v1",
+   "arxiv_id": "2611.32209v1",
+   "published": "2026-11-24",
+   "date": "2026-11-24",
+   "authors": "Zuyi Guo, Xianjie Dai, Lei Yang, Xiaocong Zhao, Jingguang Li, Kitae Jang, Heye Huang",
+   "summary": "Memory-augmented large language model (LLM) driving agents can reuse past experience, yet previously learned corrections often fail to transfer when traffic conditions change. A key limitation is that existing memories mainly record observed outcomes, providing little evidence about alternative actions. We introduce XMind, a training-free framework that enables LLM-based driving to \"Think Twice\" through cross-memory reasoning. XMind integrates working memory of recent traffic states with episodic memory of critical risk events. The agent first makes an initial decision from the current context and then cross-checks it against retrieved historical experience. If a conflict arises, it makes a second decision guided by the retrieved evidence. To construct reliable episodic memory, XMind evaluates alternative actions through counterfactual rollouts under perturbed traffic conditions and stores the verified outcomes as structured risk capsules. These capsules are retrieved by jointly matching spatial risk patterns and scenario semantics. Across closed-loop highway simulations, XMind achieves success rates of 83.3-93.3%, exceeding the strong baseline by 6.6 percentage points on average. Evaluation on K-Risk further demonstrates lower decision risk on unseen real-world high-risk interactions. Ablation studies confirm the complementary benefits of working memory, risk-text retrieval, and counterfactual verification. Code is available at https://github.com/xiangxiangliuwo/XMind",
+   "categories": [
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "tags": [
+    "LLM agent",
+    "imitation learning"
+   ],
+   "in_kb": false,
+   "status": "新发现"
+  },
+  {
+   "title": "VLG-Drive: Unifying Vision-Language and Geometric Priors for Autonomous Driving",
+   "id": "2611.31952v1",
+   "arxiv_id": "2611.31952v1",
+   "published": "2026-11-24",
+   "date": "2026-11-24",
+   "authors": "Junge Zhang, Jie Zhu, Yanqi Jia, Xiangyu Xu, Zixun Huang, Wenbin He, Xin Li, Jiachen Li, Liu Ren",
+   "summary": "A driving planner needs both scene semantics, which vision-language models (VLMs) provide, and spatial structure, which geometric foundation models recover from visual history. We present VLG-Drive, which keeps both models frozen and trains only a fusion interface and a planner from trajectory labels. At each camera-grid cell, the interface fuses the paired VLM and geometry features into one joint token through a geometry-anchored residual, and a command-conditioned planner reads these tokens to predict the ego trajectory. VLG-Drive achieves 31.78 EPDMS on NavHard under perturbed initial states, the highest among the compared methods, and 88.27 PDMS on NavTest from cameras alone. Pointwise fusion outperforms independent VLM and geometry streams on both benchmarks. In closed-loop driving on 420 HUGSIM scenarios, VLG-Drive outperforms all compared planners. These results indicate that a lightweight planner trained on fused features of frozen vision-language and geometric foundation models is an effective alternative to adapting either model for planning.",
+   "categories": [
+    "cs.CV",
+    "cs.RO"
+   ],
+   "relevance": 4,
+   "tags": [
+    "LLM agent",
+    "planning"
+   ],
+   "in_kb": false,
+   "status": "新发现"
+  },
+  {
+   "title": "Beyond the Benchmark: Localizing Released Autonomous Driving Models to Real Vehicles",
+   "id": "2611.31814v1",
+   "arxiv_id": "2611.31814v1",
+   "published": "2026-11-24",
+   "date": "2026-11-24",
+   "authors": "Morui Zhu, Deyuan Qu, Qi Chen, Qing Yang",
+   "summary": "Released autonomous-driving models achieve strong benchmark performance, yet deploying them on a new real vehicle remains challenging. We study this deployment gap and find that released models can remain coupled to assumptions from their source sensing, data, and execution processes even after conventional adaptation. We introduce Released-to-Real (R2R), a deployment-localization methodology that identifies such source-system coupling and corrects only the affected components while preserving the released model. For data and behavior adaptation, we find that the mismatch between trajectory-level optimization and receding-horizon execution enters through the ego state rather than the observation, and introduce Human-Anchored Reinforcement Learning (HA-RL), which corrects it on recorded target driving without the costly rollouts of generative closed-loop reinforcement learning (RL). For physical sensor adaptation, R2R localizes and corrects source-dependent spatial and temporal representations with frozen perception weights, requiring neither target annotations nor retraining. HA-RL improves the closed-loop success rate of a released diffusion-based planner from 82.2% to 95.2%, while sensor adaptation across multiple released detectors and three real sensor rigs improves the vehicle mean average precision (mAP) of a released multi-camera detector from 0.041 to 0.420 on a five-camera target rig. These results provide a practical path for preparing released models before deployment on new real vehicles. Our project page is publicly available at https://released-to-real.github.io.",
+   "categories": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "relevance": 3,
+   "tags": [
+    "AD related"
+   ],
+   "in_kb": false,
+   "status": "新发现"
+  },
+  {
+   "title": "Attention Is Not Relevance: Challenging the Causality of Attention in Autonomous Driving",
+   "id": "2611.24051v1",
+   "arxiv_id": "2611.24051v1",
+   "published": "2026-11-18",
+   "date": "2026-11-18",
+   "authors": "Luca Lusvarghi, Javier Gozalvez",
+   "summary": "Attention has become one of the most widely adopted solutions for estimating the relevance of surrounding objects and interpreting an autonomous vehicle's driving decisions. However, its ability to capture the causal impact of individual input elements on an AI model's output has long been discussed in the literature, particularly in the Natural Language Processing (NLP) domain. This work brings this discussion into the autonomous driving domain by analyzing the accuracy of attention in estimating the impact of an input object on an autonomous vehicle's driving, i.e., its relevance. To this end, we compare different attention-based relevance estimation methods against a causal reference of object relevance obtained through counterfactual analysis. We perform our analysis on more than 80,000 synthetic driving scenes using an autonomous vehicle based on PlanT 2.0, a state-of-the-art Transformer-based model for object-level planning. Results show that attention provides a correlational rather than causal indication of object relevance. Attention-based relevance estimation methods do not consistently identify all relevant objects and tend to incorrectly classify as relevant objects with little or no impact on the vehicle's driving. In particular, results show that attention can effectively identify relevant objects in simple single-lane, straight-road scenarios, but its accuracy degrades in more complex settings, such as multi-lane roads and intersections. These findings highlight the limitations of attention as a proxy for object relevance, calling for novel methods able to accurately capture the causal impact of individual objects on the vehicle's driving and distinguish it from correlational associations.",
+   "categories": [
+    "cs.AI",
+    "cs.RO"
+   ],
+   "relevance": 4,
+   "tags": [
+    "imitation learning",
+    "planning"
+   ],
+   "in_kb": true,
+   "status": "已收录"
+  },
+  {
+   "title": "Embodied-VGGT: Preserving Reliable Local Geometry for Long-Sequence Reconstruction",
+   "id": "2611.33964v1",
+   "arxiv_id": "2611.33964v1",
+   "published": "2026-11-25",
+   "date": "2026-11-25",
+   "authors": "Yiheng Han, Ziang Chen, Zhuyong Fu, Yiqing Yin, Nan Ma",
+   "summary": "Long sequence reconstruction must correct accumulated drift while preserving locally consistent geometry. In robotics and autonomous driving, embodied acquisition provides recurring platform- environment geometry and repeated observations of scene structure and platform motion. We present Embodied-VGGT, which exploits these cues to establish reliable local relationships and selectively preserve them during global refinement. Memory-Augmented Grounded Chunks (MAGC) builds on Scal3R's global context memory and uses relative scale references derived from predicted ground geometry to regularize test-time memory updates, encouraging cross-chunk consistency while limiting changes to reliable local geometry. Superpoint Alignment (SA) and Cross-Loop Optimization (CL) jointly address the robust establishment and preservation of geometric relationships. SA balances ground and non-ground evidence across spatial regions to estimate inter-chunk translation. CL uses geometric and motion consistency across interleaved windows to select coherent chunk groups, each receiving a shared Sim(3) correction that preserves its internal relative transformations during global optimization. Experiments on five public driving benchmarks demonstrate consistent and substantial improvements in long sequence reconstruction. On KITTI Odometry, Embodied-VGGT achieves a mean absolute trajectory error of 7.30 m and a Chamfer distance of 2.67 m, reducing these errors by 46.8% and 23.3% compared with the state-of-the-art baseline under same evaluation protocol. To facilitate reproducibility, we released our code: https://github.com/Ang-Sheep/Embodied-VGGT.",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "relevance": 3,
+   "tags": [
+    "AD related"
+   ],
+   "in_kb": false,
+   "status": "新发现"
+  },
+  {
+   "title": "Instant LiDAR: Feed-Forward Gaussian Reconstruction for LiDAR Simulation",
+   "id": "2611.32042v1",
+   "arxiv_id": "2611.32042v1",
+   "published": "2026-11-24",
+   "date": "2026-11-24",
+   "authors": "Xin Kang, Jiahui Huang, Jiawei Ren, Sipeng Zhang, Yu Chen, Weihua Zhang, Junjie Lai",
+   "summary": "LiDAR reconstruction supports closed-loop autonomous driving simulation, but hours of per-scene optimization make large asset libraries costly to build and maintain. We present Instant LiDAR, a feed-forward pipeline that reconstructs multiple LiDAR scans as reusable Gaussian assets in minutes without per-scene optimization. LiDAR measurements provide strong geometric priors, but directly initializing Gaussians from them yields poor reconstruction due to nonuniform sampling and a limited field of view. Sparse returns leave surface gaps, while combining scans expands coverage but introduces redundant primitives. To address these challenges, Instant LiDAR combines measurement-anchored Gaussian prediction, sampling-aware Gaussian scales, and multi-frame consolidation. The predictor refines attributes anchored to recorded returns, while the scales adapt spatial support to LiDAR sampling. Multi-frame consolidation merges overlapping predictions into a compact asset spanning the driving log. Compared with NuRec, Instant LiDAR reconstructs scenes approximately 46 times faster on Physical AI (PAI) and 70 times faster on Waymo. It also achieves comparable downstream 3D detection accuracy on Waymo.",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 3,
+   "tags": [
+    "AD related"
+   ],
+   "in_kb": false,
+   "status": "新发现"
+  },
+  {
+   "title": "Reconstruction-Guided Dual-Branch Learning for LiDAR Anomalous Object Detection",
+   "id": "2611.28545v1",
+   "arxiv_id": "2611.28545v1",
+   "published": "2026-11-21",
+   "date": "2026-11-21",
+   "authors": "Guanyu Jiang, Junjie Cao, Jinshan Pan, Zhixun Su",
+   "summary": "Detecting unexpected objects is essential for autonomous driving safety. Most existing LiDAR anomaly detectors rely on semantic discrimination, which primarily captures category-discriminative features but may overlook deviations from broader feature relationships in normal scenes. Reconstruction offers a complementary perspective by assessing consistency with learned normal patterns. However, pointwise reconstruction errors alone struggle to distinguish anomalies from normal variability in complex outdoor point clouds. We propose Structured Residual Reasoning (SRR) to extract additional anomaly evidence from residual structure across feature channels, time sequences, and geometric space. We further establish that semantic discrimination and normal-pattern reconstruction capture fundamentally different yet complementary anomaly evidence: category compatibility and consistency with learned normal patterns, respectively. At matched background false-positive rates, SRR recovers more objects missed entirely by the semantic branch while producing fewer false positives in normal-only scenes. Building on this finding, we propose Reconstruction-Guided Dual-Branch (RGDB) learning, in which SRR-derived normal-pattern consistency cues guide a semantic-conditioned anomaly decoder to complement reconstruction-based predictions during training. At inference, the two branches jointly exploit their complementary anomaly evidence. Experiments show that standalone SRR establishes a strong reconstruction-based baseline without semantic labels from the target-scene training data, while RGDB achieves state-of-the-art performance on the STU validation set.",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 3,
+   "tags": [
+    "AD related"
+   ],
+   "in_kb": false,
+   "status": "新发现"
+  },
+  {
+   "title": "BReD: BEV Residual Diffusion for Feed-Forward Road Gaussian Reconstruction",
+   "id": "2611.28191v1",
+   "arxiv_id": "2611.28191v1",
+   "published": "2026-11-20",
+   "date": "2026-11-20",
+   "authors": "Baizhi Wang",
+   "summary": "Accurate road surface reconstruction is essential for autonomous-driving mapping and simulation, but existing methods trade reconstruction quality for cross-scene inference. Optimization-based methods recover detailed surfaces through costly per-scene optimization, while feed-forward methods lack road-specific constraints and often produce large elevation errors. We propose \\textbf{BReD}, a feed-forward framework for reconstructing road elevation, appearance, and semantics from calibrated six-camera sequences. BReD first estimates coarse elevation through LiDAR-supervised depth learning and BEV lifting, using only cameras at inference. A lightweight BEV residual diffusion model then conditions elevation refinement on a camera-derived depth--elevation discrepancy and elevation-aware image features. Diffusion-indexed perturbations expose the model to different discrepancy corruption levels during training, while inference performs one deterministic refinement from the clean discrepancy. The refined elevations are temporally aggregated to anchor road-aligned Gaussians, whose attributes are predicted by a geometry-prior-guided decoder without test-time optimization. On four held-out nuScenes scenes, BReD achieves 7.34 cm elevation RMSE and 90.92\\% semantic mIoU, compared with 14.43 cm for RoGS without test-time LiDAR and 8.88 cm for its test-time-LiDAR-assisted variant; both RoGS variants require per-scene optimization.",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 3,
+   "tags": [
+    "BEV"
+   ],
+   "in_kb": false,
+   "status": "新发现"
+  },
+  {
+   "title": "UDA-Restoration: Bridging Unsupervised Domain Adaptation and Multi-Degradation Denoising for Enhanced AV Semantic Segmentation",
+   "id": "2611.27097v1",
+   "arxiv_id": "2611.27097v1",
+   "published": "2026-11-20",
+   "date": "2026-11-20",
+   "authors": "Zainab Bibi, Mohsin Kamal",
+   "summary": "Autonomous vehicles rely heavily on vision-based perception systems for safe navigation and decision-making. Adverse weather conditions, sensor noise, moving artifacts and illumination changes, however, often degrade the image quality and hence reduce perception performance. This paper introduces a diffusion-guided unsupervised domain adaptation algorithm for autonomous driving environments, namely UDA-Restoration, which is designed to enhance and denoise images. The proposed method follows the paradigm of Noise-Space Domain Adaptation (Noise-DA), which is based on multi-source degradation learning and diffusion-guided adaptation that spans across synthetic and real-world degradations. The framework has been extensively tested and shown to restore image quality and to be robust to unseen degradation scenarios, such as snow, haze, sensor distortions, and more. The quantitative results indicate that Noise-DA outperforms the evaluated self-supervised and unsupervised baselines while matching the best supervised restoration performance. In addition, semantic segmentation experiments show that the performance of downstream perception tasks is directly improved by better image restoration. The outcomes show the promise of unsupervised domain adaptation based on diffusion as a powerful and scalable method for image restoration tasks in autonomous driving systems under various environments.",
+   "categories": [
+    "cs.CV"
+   ],
+   "relevance": 3,
+   "tags": [
+    "AD related"
+   ],
+   "in_kb": false,
+   "status": "新发现"
+  },
   {
    "title": "GeoTex: Geometry-as-Texture Encoding and History-Grounded 4D Occupancy Forecasting",
    "id": "2611.33693v1",

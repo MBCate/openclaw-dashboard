@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-01T01:15Z",
-  "as_of": "Dec 1 2026 01:15 UTC（洛杉矶11/30 17:15 / 北京12/1 09:15）— 美股周一(11/30)收涨：标普7,344.73(+0.65%)、纳指24,479.21(+1.45%)、道指50,823.73(+0.10%)、费半9,438.71(+2.74%)，谷歌/Alphabet领涨。标普11月跌约0.3%，为连续第三个月下跌。盘后期指持稳（ES约7,358、NQ约27,100、YM约50,892）。亚太：日经盘中59,869.45(-0.34%)，KOSPI 5,297.51(+1.46%)，恒指待12/1开盘（11/30收22,902.43）。商品：黄金3,650.6、WTI 82.58、布油88.16（OPEC+推迟2027产量决定、伊拉克否认退出传闻）；美元指数104.40；10年债4.923%。加密：BTC约59,328(-1.4%)、ETH约1,657(-0.1%)。",
-  "session_label": "美股收盘后/亚太12/1开盘前（美股现货已收盘；期指/商品/汇率/加密实时）",
-  "generated_at": "2026-12-01T01:15:00Z",
-  "generated_at_local": "2026-11-30 17:15 (America/Los_Angeles)",
-  "headline": "美股11月收官小幅收涨、Alphabet领衔AI反弹但标普连跌三月；12月首日期指持稳，亚太科技股料续涨；OPEC+推迟2027产量决定、伊拉克否认退群，油价窄幅波动；BTC弱势于6万下方，市场等待Nvidia黄仁勋国会作证与就业数据",
+  "updated_at": "2026-12-01T13:40:00Z",
+  "as_of": "Dec 1 2026 13:40 UTC（洛杉矶12/1 05:40 / 北京12/1 21:40）— 美股12/1盘前（现货12/1 06:30PT/14:30UTC 开盘，尚未开盘；下图美股/个股为11/30收盘）：11/30标普7,344.73(+0.65%)、纳指24,479.21(+1.45%)、道指50,823.73(+0.10%)、费半9,438.71(+2.74%)；标普11月累跌3.1%（2026年最差月度，且为连续第三个月下跌）。亚洲12/1收盘：日经+0.46%、台股+1%、韩KOSPI随芯片出口暴增反弹；恒指22,754.0(-0.65%)、上证3,652.67(-0.59%)、深成11,008.53(-1.30%)、创业板2,473.12(-2.72%)。欧洲：欧元区11月通胀放缓至3.7%（低于预期），但12月ECB加息仍大概率。商品：现货黄金3,673（美元自20个月高位回落）；WTI回到83上方、布伦特约88（伊朗革命卫队称两艘油轮在霍尔木兹海峡出口处触雷）。外汇：DXY约104.4（20个月高位附近）；10年美债逼近5%。加密：BTC约60,700(+2.2%)、ETH约1,701(+3.1%)，BTC 11月创2022年6月以来最大月跌幅后反弹。",
+  "session_label": "美股12/1盘前（现货未开盘；美股/个股为11/30收盘；亚太为12/1收盘；商品/汇率/加密为12/1 13:40Z实时）",
+  "generated_at": "2026-12-01T13:40:00Z",
+  "generated_at_local": "2026-12-01 05:40 (America/Los_Angeles)",
+  "headline": "12月首日期指走高但AI涨势盘中反复，黄仁勋赴国会作证、Nvidia发布Nemotron 4；标普11月累跌3.1%为2026最差月度；霍尔木兹海峡油轮触雷推油价回升至WTI 83上方；欧元区通胀降至3.7%但ECB 12月加息仍在路上；BTC反弹站上6万",
   "indices": [
     {
       "name": "标普500",
       "symbol": "^GSPC",
       "close": 7344.73,
       "change_pct": 0.65,
-      "note": "11/30收盘7,344.73（+0.65%），11月累计约-0.3%，连续第三个月下跌（CNBC）"
+      "note": "11/30收盘7,344.73（+0.65%）；11月累跌3.1%（Quartz/RealMoney：2008年以来最差11月），连续第三个月下跌；12/1盘前ES走高，Barron's：盘前上涨、Cerebras/Vicor领涨"
     },
     {
       "name": "纳斯达克",
       "symbol": "^IXIC",
       "close": 24479.21,
       "change_pct": 1.45,
-      "note": "11/30收盘24,479.21（+1.45%），Alphabet/谷歌等AI股反弹领涨（Reuters）"
+      "note": "11/30收盘24,479.21（+1.45%），Anthropic上市后AI股大涨带动；12/1盘前NQ一度涨约0.3-0.9%，但盘中反复（BigGo：AI涨势消退、纳指期货回吐涨幅）"
     },
     {
       "name": "道指",
@@ -32,7 +32,7 @@
       "symbol": "^SOX",
       "close": 9438.71,
       "change_pct": 2.74,
-      "note": "11/30收盘9,438.71（+2.74%），AI/芯片主线延续强势"
+      "note": "11/30收盘9,438.71（+2.74%）；12/1 Nvidia发布Nemotron 4开源模型、黄仁勋赴国会作证，AI/芯片主线仍是焦点"
     },
     {
       "name": "VIX恐慌指数",
@@ -44,44 +44,51 @@
     {
       "name": "日经225",
       "symbol": "^N225",
-      "close": 59869.45,
-      "change_pct": -0.34,
-      "note": "12/1日经盘中59,869.45（-0.34%），11/30曾站上60,000"
+      "close": null,
+      "change_pct": 0.46,
+      "note": "12/1收盘上涨0.46%（Investing.com），前一日曾触及60,000附近；精确点位未取得"
     },
     {
       "name": "韩国KOSPI",
       "symbol": "^KS11",
       "close": 5297.51,
       "change_pct": 1.46,
-      "note": "12/1 KOSPI盘中5,297.51（+1.46%）"
+      "note": "11/30盘中5,297.51（+1.46%）；CNBC 12/1：韩国11月出口同比翻倍以上、芯片出口暴增265%，支撑韩股"
     },
     {
       "name": "恒生指数",
       "symbol": "^HSI",
-      "close": 22902.43,
-      "change_pct": 0.92,
-      "note": "11/30收22,902.43（+0.92%，对11/27 22,694.77）；12/1开盘前，Bloomberg：亚股料随科技反弹上涨"
+      "close": 22754.0,
+      "change_pct": -0.65,
+      "note": "12/1收22,754.0（-0.65%，对11/30 22,902.43），未随日韩上涨（a-shares.json 港股收盘）"
     },
     {
       "name": "上证指数",
       "symbol": "000001.SS",
-      "close": 3606.49,
-      "change_pct": 3.5,
-      "note": "11/27收盘3,606.49；11/30收盘数据见 a-shares.json"
+      "close": 3652.67,
+      "change_pct": -0.59,
+      "note": "12/1收盘3,652.67（-0.59%），高3,667.18、低3,640.41（AkShare/Yahoo）"
     },
     {
       "name": "深证成指",
       "symbol": "399001.SZ",
-      "close": 10814.02,
-      "change_pct": 6.9,
-      "note": "11/27收盘10,814.02；11/30收盘数据见 a-shares.json"
+      "close": 11008.53,
+      "change_pct": -1.3,
+      "note": "12/1收盘11,008.53（-1.30%）"
+    },
+    {
+      "name": "创业板指",
+      "symbol": "399006.SZ",
+      "close": 2473.12,
+      "change_pct": -2.72,
+      "note": "12/1收盘2,473.12（-2.72%），成长股承压"
     },
     {
       "name": "英伟达 (NVDA)",
       "symbol": "NVDA",
       "close": 152.55,
       "change_pct": 1.37,
-      "note": "11/30收$152.55（+1.37%）；盘后小幅回落，黄仁勋12/1赴国会作证受关注"
+      "note": "11/30收$152.55（+1.37%）；12/1发布Nemotron 4开源模型、黄仁勋赴众议院委员会闭门作证，媒体报道“特朗普考虑入股英伟达”（Bloomberg，未证实）；MarketWatch：临近关键财务申报截止日"
     },
     {
       "name": "苹果 (AAPL)",
@@ -102,7 +109,7 @@
       "symbol": "GOOGL",
       "close": 295.16,
       "change_pct": 7.35,
-      "note": "11/30收$295.16（+7.35%，Yahoo盘后口径；盘中涨幅约6-7%），计划将搜索升级为“个人知识代理”、Gemini Nano使用创新高，马斯克称谷歌寻求更多SpaceX算力"
+      "note": "11/30收$295.16（+7.35%，Yahoo盘后口径）；将搜索升级为“个人知识代理”、Gemini Nano使用创新高"
     },
     {
       "name": "亚马逊 (AMZN)",
@@ -116,191 +123,231 @@
       "symbol": "META",
       "close": 633.47,
       "change_pct": 0.72,
-      "note": "11/30收$633.47（+0.72%）；布林身家超越扎克伯格成全球第四富豪"
+      "note": "11/30收$633.47（+0.72%）"
     },
     {
       "name": "特斯拉 (TSLA)",
       "symbol": "TSLA",
       "close": 413.73,
       "change_pct": 3.43,
-      "note": "11/30收$413.73（+3.43%）；CNBC：Tesla-SpaceX合并传闻，投资者关注三大问题"
+      "note": "11/30收$413.73（+3.43%）；Tesla-SpaceX合并传闻持续发酵"
     }
   ],
   "futures": [
     {
       "name": "标普500期指(ES)",
       "symbol": "ES=F",
-      "price": 7358.0,
-      "change_pct": 0.1,
-      "note": "现价约7,358（12/1 01:15Z），较11/30收盘7,350.0约+0.10%；现货11/30收7,344.73"
+      "price": null,
+      "change_pct": null,
+      "note": "12/1 13:30Z：Bartlett/Barron's“盘前上涨”，Quartz：期货走高；CNBC 13:30Z“futures rise”。精确点位及涨跌幅未能取得，未编造"
     },
     {
       "name": "纳指100期指(NQ)",
       "symbol": "NQ=F",
-      "price": 27100.0,
-      "change_pct": 0.0,
-      "note": "现价约27,100（01:15Z），基本持稳；风险偏好延续但等Nvidia作证与就业数据"
+      "price": null,
+      "change_pct": null,
+      "note": "12/1盘中反复：早盘涨0.33%-0.97%，随后BigGo报道AI涨势消退、纳指期货回吐；无可靠最新点位"
     },
     {
       "name": "道指期指(YM)",
       "symbol": "YM=F",
-      "price": 50892.0,
-      "change_pct": 0.08,
-      "note": "现价约50,892（01:15Z），较11/30收盘50,851约+0.08%，温和跟随"
+      "price": null,
+      "change_pct": null,
+      "note": "12/1 03:25Z Yahoo：道指/标普/纳指期货在11月大跌后走高；最新点位未取得"
     }
   ],
   "crypto": [
     {
       "name": "比特币 (BTC)",
       "symbol": "BTC",
-      "price": 59328.0,
-      "change_24h": -1.37,
-      "note": "约59,328（CoinGecko，24h -1.37%；Yahoo约59,310/-0.90%），弱于6万下方；亚洲早盘关注科技反弹对风险资产外溢"
+      "price": 60665.0,
+      "change_24h": 2.25,
+      "note": "约60,665（CoinGecko，24h +2.25%；13:39Z再次报价60,859/+2.10%）；CoinDesk：突破$61,000，杠杆回归、看跌期权平仓；11月创2022年6月以来最大月跌幅"
     },
     {
       "name": "以太坊 (ETH)",
       "symbol": "ETH",
-      "price": 1657.4,
-      "change_24h": -0.15,
-      "note": "约1,657（24h约-0.15%），区间震荡，弹性弱于BTC"
+      "price": 1700.88,
+      "change_24h": 3.1,
+      "note": "约1,701（+3.10%）；11月累跌26%，ETH地址数超2.15亿；反弹缺乏基本面支撑（investingLive）"
     }
   ],
   "commodities": [
     {
-      "name": "COMEX黄金",
-      "symbol": "GC=F",
-      "price": 3650.6,
-      "change_pct": -0.41,
-      "note": "现价3,650.6（01:15Z），较11/30结算3,665.8回落约-0.4%；风险偏好回升压制避险需求"
+      "name": "现货黄金",
+      "symbol": "XAU",
+      "price": 3673.05,
+      "change_pct": null,
+      "note": "现货3,673.05（gold-api，13:39Z）；FXStreet：美元自20个月高位回落、金价小涨；12/1 COMEX结算价未取得；UBS下调黄金预测"
     },
     {
       "name": "WTI原油",
       "symbol": "CL=F",
-      "price": 82.58,
-      "change_pct": 0.22,
-      "note": "现价82.58（01:15Z）；OPEC+推迟2027年产量决定、沙特称“OPEC不会分裂”、伊拉克否认退出，油价窄幅波动"
+      "price": null,
+      "change_pct": null,
+      "note": "12/1回升至83上方（FXStreet 13:03Z“WTI returns above $83.00”）；11月WTI/布伦特大幅下跌；精确价未取得"
     },
     {
       "name": "布伦特原油",
       "symbol": "BZ=F",
-      "price": 88.16,
-      "change_pct": 0.23,
-      "note": "现价88.16（01:15Z）；WSJ：OPEC+因分歧与战争不确定性将产量评估延长至2027"
+      "price": null,
+      "change_pct": null,
+      "note": "12/1约88（Reuters 04:51Z报道金价/美元时交叉提及；FXEmpire称因供应增加回落）；11/30收于96下方（Eurasia Business News：near $96 为11/30盘中口径）"
     }
   ],
   "macro": [
     {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "price": 104.395,
-      "change_pct": 0.01,
-      "note": "现价104.40（01:15Z），基本持平；日央行偏鹰（2027核心通胀或超3%）与美联储2027路径预期交织"
+      "price": 104.4,
+      "change_pct": null,
+      "note": "约104.40（tmgm/FXStreet 12/1），处20个月高位附近；StoneX：DXY触及2026年高位，逼近主要趋势阻力"
     },
     {
       "name": "美债10年期收益率",
       "symbol": "^TNX",
-      "price": 4.923,
-      "change": "11/30收4.923%",
-      "note": "10年期美债4.923%（11/30收盘，对11/27 4.936小幅回落）"
+      "price": 5.0,
+      "change": "逼近5%",
+      "note": "BigGo Finance 12/1 09:15Z：10年期美债收益率逼近5%（对11/30收盘4.923%上行）；精确收盘值未取得"
     },
     {
-      "name": "美国10月核心PCE",
-      "symbol": "PCE",
-      "price": 3.8,
-      "change": "同比+3.8%",
-      "note": "10月核心PCE同比3.8%，抬升2027年政策难度"
+      "name": "欧元区11月通胀",
+      "symbol": "HICP",
+      "price": 3.7,
+      "change": "同比+3.7%",
+      "note": "Reuters/CNBC 12/1：欧元区通胀自三年高位回落至3.7%、低于预期，但12月ECB加息仍大概率"
     }
   ],
   "week_performance": {
     "index": "标普500",
     "week_pct": 0.65,
-    "ytd": "11月累计约-0.3%，连续第三个月下跌（CNBC）“痛苦的一个月”收官",
-    "note": "Reuters：月末AI股（Alphabet）反弹带动收涨；12月1日关注Nvidia黄仁勋国会作证与本周就业数据"
+    "ytd": "11月累跌3.1%（2026年最差月度，连续第三个月下跌，RealMoney称2008年以来最差11月）",
+    "note": "Motley Fool：11月最后一周为2025年4月以来最佳单周；12/1关注黄仁勋国会作证、美国JOLTS/PMI数据与本周就业报告；MarketWatch：“Fed put”陷阱，反弹或在7,500受阻"
   },
   "overnight": [
     {
-      "title": "📈 美股11月收官收涨，标普仍连跌三月",
-      "detail": "Reuters/CNBC 11/30：标普收7,344.73(+0.65%)、纳指24,479.21(+1.45%)，Alphabet领衔AI股反弹；但标普11月累计约-0.3%，为连续第三个月下跌。"
+      "title": "🤖 Nvidia 发布 Nemotron 4，黄仁勋赴国会作证",
+      "detail": "CNBC 12/1：Nvidia发布Nemotron 4开源模型；黄仁勋当日赴众议院委员会闭门作证（NPR/CBS/Axios），焦点为AI芯片对华出口。Bloomberg报道“特朗普考虑入股英伟达”（未经证实），被视为AI股情绪催化剂。"
     },
     {
-      "title": "🤖 谷歌/Alphabet大涨约7%",
-      "detail": "Alphabet计划将搜索升级为“个人知识代理”、Gemini Nano用户参与度创新高；马斯克称谷歌寻求更多SpaceX算力；布林身家超越扎克伯格。"
+      "title": "📉 标普11月累跌3.1%，为2026最差月度",
+      "detail": "RealMoney Pro：11月为2008年以来最差11月，连跌三月；但Motley Fool称最后一周为2025年4月以来最佳单周，CNBC：反弹动能存疑（comeback quandary）。"
     },
     {
-      "title": "🧠 Nvidia与AI监管焦点",
-      "detail": "黄仁勋12/1赴国会作证；Nvidia推出更严格的美国出口管制合规措施（FT）。FT：Anthropic推迟下一代模型以改进安全。"
+      "title": "🛢️ 霍尔木兹海峡油轮触雷，油价回升",
+      "detail": "伊朗革命卫队称两艘油轮在霍尔木兹海峡出口（阿曼附近）触水雷，第三艘油轮爆炸（The National/AzerNews）；WTI回升至83上方、布伦特约88，扭转11月大跌。"
     },
     {
-      "title": "🛢️ OPEC+推迟2027产量决定，伊拉克否认退群",
-      "detail": "沙特能源部长称“OPEC不会分裂”；伊拉克否认考虑暂停成员资格；WSJ称OPEC+将产量评估延长至2027年。"
+      "title": "🇪🇺 欧元区通胀降至3.7%，ECB 12月仍或加息",
+      "detail": "Reuters：欧元区11月通胀放缓且低于预期，但12月加息仍“在菜单上”；ING：通胀放缓或限制欧元反弹。"
     },
     {
-      "title": "🌏 亚太早盘：科技反弹延续预期",
-      "detail": "Bloomberg：亚股料随科技反弹上涨；日经12/1盘中59,869(-0.34%)、KOSPI 5,297.51(+1.46%)；恒指待开盘，11/30收22,902.43(+0.92%)。"
+      "title": "🇰🇷 韩国11月芯片出口暴增265%",
+      "detail": "CNBC：韩国11月出口同比翻倍以上、芯片出口+265%，亚洲科技链景气回升；台股12/1涨逾1%。"
     },
     {
-      "title": "🇨🇳 中国政策动态",
-      "detail": "CNBC 12/1：中国收紧对外投资管理，企业出海更趋谨慎；美国警告中国新规带来“更高风险”。"
+      "title": "🇨🇳 A/H股12/1收跌，中国收紧对外投资",
+      "detail": "上证-0.59%、深成-1.30%、创业板-2.72%、恒指-0.65%；CNBC：中国收紧企业对外投资管理，美国称新规带来“更高风险”。"
     },
     {
-      "title": "🏦 利率与政策",
-      "detail": "日央行称2027年核心通胀或超3%，抬升加息预期；10月核心PCE 3.8%；Morgan Stanley Wilson：在美联储风险明朗前买入股票。"
+      "title": "₿ 比特币反弹至6万上方，11月创2022年来最大月跌",
+      "detail": "BTC约60,700(+2.2%)、ETH约1,701(+3.1%)；CoinDesk：BTC突破$61,000，杠杆回归、看跌期权平仓；Tom Lee预计2027年加密复苏。"
+    },
+    {
+      "title": "🏦 美元处20个月高位，10年美债逼近5%",
+      "detail": "DXY约104.4；10年美债收益率逼近5%（BigGo），抬升全球估值压力；日本央行此前提示2027核心通胀或超3%。"
     }
   ],
   "news": [
     {
       "source": "CNBC",
-      "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-      "time": "Tue, 01 Dec 2026 01:19 UTC",
-      "summary": "标普连跌三月后，12月首日期指小幅走高，关注Nvidia作证与就业数据。"
+      "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
+      "time": "Tue, 01 Dec 2026 10:00 UTC",
+      "summary": "Nvidia发布Nemotron 4开源模型，黄仁勋重回主导，AI叙事延续。"
     },
     {
-      "source": "Reuters",
-      "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
-      "time": "Mon, 30 Nov 2026 23:51 UTC",
-      "summary": "Alphabet反弹领涨AI股，美股11月收官收涨。"
+      "source": "CNBC",
+      "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
+      "time": "Tue, 01 Dec 2026 13:30 UTC",
+      "summary": "标普连跌三月后，12月首日期指小幅走高。"
+    },
+    {
+      "source": "CNBC",
+      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+      "time": "Tue, 01 Dec 2026 11:23 UTC",
+      "summary": "欧元区通胀放缓至3.7%，12月ECB加息仍可能。"
+    },
+    {
+      "source": "CNBC",
+      "title": "South Korea exports more than double in November as chip shipments surge 265%",
+      "time": "Tue, 01 Dec 2026 08:27 UTC",
+      "summary": "韩国芯片出口暴增，亚洲科技链回暖。"
+    },
+    {
+      "source": "CNBC",
+      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+      "time": "Tue, 01 Dec 2026 05:07 UTC",
+      "summary": "中国收紧对外投资规则。"
     },
     {
       "source": "Bloomberg",
-      "title": "Asian Stocks Poised to Gain as Tech Rally Builds: Markets Wrap",
-      "time": "Tue, 01 Dec 2026 01:16 UTC",
-      "summary": "亚股料随科技反弹上涨；债券维持跌势。"
+      "title": "Stocks Rise on Trump Nvidia Stake Report; Huang Heads to Capitol Hill",
+      "time": "Tue, 01 Dec 2026 12:56 UTC",
+      "summary": "传特朗普考虑入股英伟达，黄仁勋赴国会作证。"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "US Futures Rally as Nvidia’s Surge Ripples Across the AI Complex",
+      "time": "Tue, 01 Dec 2026 12:38 UTC",
+      "summary": "Nvidia上涨带动AI板块，美股期货走高。"
+    },
+    {
+      "source": "Reuters",
+      "title": "Euro zone inflation eases but December rate hike still likely",
+      "time": "Tue, 01 Dec 2026 10:50 UTC",
+      "summary": "欧元区通胀放缓，12月加息仍在路上。"
+    },
+    {
+      "source": "Reuters",
+      "title": "Gold recoups losses as dollar rally pauses ahead of US jobs data",
+      "time": "Tue, 01 Dec 2026 04:51 UTC",
+      "summary": "美元涨势暂歇，金价收复跌幅，市场等待就业数据。"
+    },
+    {
+      "source": "Reuters",
+      "title": "Major brokerages see S&P 500 index extending gains in 2027",
+      "time": "Tue, 01 Dec 2026 11:28 UTC",
+      "summary": "主要券商预计标普500在2027年继续上涨。"
     },
     {
       "source": "WSJ",
       "title": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty",
       "time": "Sun, 29 Nov 2026 17:58 UTC",
-      "summary": "OPEC+因内部分歧与地缘不确定性延长产量评估。"
-    },
-    {
-      "source": "CNBC",
-      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-      "time": "Tue, 01 Dec 2026 01:12 UTC",
-      "summary": "中国收紧对外投资规则；美国称新规带来“更高风险”。"
+      "summary": "OPEC+因分歧与地缘不确定性延长产量评估至2027年。"
     },
     {
       "source": "FT",
-      "title": "Anthropic delays next model to improve safety",
-      "time": "Mon, 30 Nov 2026 15:02 UTC",
-      "summary": "Anthropic推迟下一代模型以提升安全性；其股价首次突破100美元。"
+      "title": "How AI became the biggest threat to global finance",
+      "time": "Tue, 01 Dec 2026 07:26 UTC",
+      "summary": "FT专题：AI成为全球金融最大威胁之一。"
     },
     {
-      "source": "Bloomberg",
-      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
-      "time": "Mon, 30 Nov 2026 06:43 UTC",
-      "summary": "日央行提示2027年核心通胀或超3%，抬升加息预期。"
+      "source": "MarketWatch",
+      "title": "The S&P 500 has fallen in two Decembers in a row. A third would make history.",
+      "time": "Tue, 01 Dec 2026 12:15 UTC",
+      "summary": "标普连续两个12月下跌，若再跌将创历史。"
     },
     {
-      "source": "Reuters",
-      "title": "Tesla-SpaceX merger talks: 3 key questions for investors",
-      "time": "Mon, 30 Nov 2026 20:27 UTC",
-      "summary": "CNBC讨论Tesla与SpaceX合并传闻对投资者的三大问题；TSLA +3.43%。"
+      "source": "CoinDesk",
+      "title": "Bitcoin (BTC) price tops $61,000 as leverage returns and put options unwind",
+      "time": "Tue, 01 Dec 2026 11:43 UTC",
+      "summary": "BTC突破61,000，杠杆回归、看跌期权平仓。"
     },
     {
-      "source": "CNBC",
-      "title": "Fed's preferred inflation gauge accelerated to 3.8% in October",
-      "time": "Wed, 25 Nov 2026 14:18 UTC",
-      "summary": "10月核心PCE升至3.8%，抬升2027年政策难度。"
+      "source": "Barron's",
+      "title": "S&P 500 Futures Climb in Premarket Trading; Cerebras Systems, Vicor Lead",
+      "time": "Tue, 01 Dec 2026 12:30 UTC",
+      "summary": "盘前标普期货上涨，Cerebras、Vicor领涨。"
     }
   ],
   "sources": [
@@ -308,6 +355,16 @@
       "name": "CNBC",
       "type": "RSS",
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
+    },
+    {
+      "name": "CNBC Markets",
+      "type": "RSS",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"
+    },
+    {
+      "name": "MarketWatch",
+      "type": "RSS",
+      "url": "https://feeds.marketwatch.com/marketwatch/topstories/"
     },
     {
       "name": "Bloomberg Markets",
@@ -325,20 +382,20 @@
       "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"
     },
     {
-      "name": "SCMP Business",
+      "name": "Google News RSS",
       "type": "RSS",
-      "url": "https://www.scmp.com/rss/5/feed"
+      "url": "https://news.google.com/rss/search"
     },
     {
-      "name": "Cointelegraph",
-      "type": "RSS",
-      "url": "https://cointelegraph.com/rss"
+      "name": "CoinGecko",
+      "type": "API",
+      "url": "https://api.coingecko.com/api/v3/simple/price"
     },
     {
-      "name": "Yahoo Finance",
-      "type": "行情API",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/"
+      "name": "gold-api",
+      "type": "API",
+      "url": "https://api.gold-api.com/price/XAU"
     }
   ],
-  "notes": "数据说明：美股为11/30收盘（Yahoo Finance quote payload，regularMarketTime 2026-11-30 21:00Z 前后）；个股GOOGL采用Yahoo 294.395/295.16盘后口径（盘中约+6-7%）；亚太为12/1盘中（日经/KOSPI 01:15Z）与11/30收盘（恒指）；期指/商品/美元为12/1 01:15Z实时；美债10Y为11/30收盘；加密采用CoinGecko（Yahoo交叉校验，BTC 59,310/-0.90%）。新闻：CNBC/Bloomberg/FT/SCMP RSS + Google News RSS（Reuters headline）。限制：AkShare 东方财富接口SSL失败、DuckDuckGo web_search 触发反爬、Yahoo chart API 429（改用网页payload）、stooq/investing API 404/403、标普500历史收盘序列未能通过序列化API取得（月度跌幅“约-0.3%”引自CNBC“third straight monthly loss”并据11/27收盘推算，未编造精确数值）。未编造数据。"
+  "notes": "数据说明：美股指数与个股为11/30收盘（Yahoo Finance quote payload / 上一版已校验数据）；亚太为12/1收盘（A股/恒指取自 a-shares.json，日经、KOSPI、台股为媒体口径）；期指、WTI/布伦特精确点位、10年美债精确值、日经收盘点位未能取得，相关字段置 null 并引用媒体口径，未编造。限制：Yahoo chart API 持续 429/空响应、stooq 404、Google Finance 无法解析、DuckDuckGo web_search 触发反爬（改用 Google News RSS 兜底）；Bloomberg/WSJ RSS 时间戳异常（WSJ 停留在2025-01）。"
 }

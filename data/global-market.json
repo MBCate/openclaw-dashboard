@@ -1,228 +1,186 @@
 {
-  "updated_at": "2026-12-02T01:20:00Z",
-  "as_of": "Dec 2 2026 01:20 UTC（洛杉矶12/1 17:20 / 北京12/2 09:20）— 美股12/1已收盘（12/2盘前未开盘，美股期指暂无可靠点位）；美股12/1：标普7,402（约+0.78%）、纳指涨约1.3%、道指六连涨；10年美债收益率收在5%上方；亚太：恒指12/1收跌0.44%（恒生科技-2.31%）、上证3,653.22（-0.58%）、深成11,001.46（-1.36%）、创业板跌幅未取得；商品：布伦特约92、WTI约88（霍尔木兹袭击持续，油涨约2%）、现货黄金回落至约3,585；加密：BTC约59,674（+0.53%）、ETH约1,659（持平）。",
-  "session_label": "美股12/1收盘 + 亚太12/1收盘 + 商品/加密12/2 01:20Z实时（美股12/2盘前尚未开始）",
-  "generated_at": "2026-12-02T01:20:00Z",
-  "generated_at_local": "2026-12-01 17:20 (America/Los_Angeles)",
-  "headline": "巴菲特逝世（享年96岁）成全球头条；美股12/1收高、AI交易企稳，标普7,402、纳指+1.3%、道指六连涨，10年美债收益率站上5%；JOLTS职位空缺升至两年多高位，Fed加息预期升温（24/7 Wall St称95%概率）；黄金续跌至约3,585；霍尔木兹袭击未止、油价涨约2%（布伦特92、WTI 88）；日元跌至7月以来最弱、干预风险回升；A股12/1收跌、创业板承压，中国收紧对外投资与机器人出口",
+  "updated_at": "2026-12-02T13:35:00Z",
+  "as_of": "Dec 2 2026 13:35 UTC（洛杉矶12/2 05:35 / 北京12/2 21:35）— 美股12/1已收盘；美股12/2盘前：标普期指7,422（+0.09%）、纳指期指27,434（-0.47%，因黄仁勋听证后芯片股走弱）、道指期指51,246（+0.52%）；亚太12/2收盘：上证3,667.76（+0.40%）、深证11,062.43（+0.55%）、恒指22,663.35（-0.60%）、日经60,632.73（+0.46%）、KOSPI 5,348.86（+1.22%）；欧洲：FTSE 10,862.85（+0.72%）、DAX 25,734.19（+0.69%）；10年美债5.05%；布伦特95.54、WTI 87.22；现货黄金3,645；BTC约59,870（+0.42%）、ETH约1,680（+1.08%）。",
+  "session_label": "亚太/欧洲12/2收盘 + 美股12/1收盘 + 美股12/2盘前期指（13:35Z实时）",
+  "generated_at": "2026-12-02T13:35:00Z",
+  "generated_at_local": "2026-12-02 05:35 (America/Los_Angeles)",
+  "headline": "巴菲特逝世（96岁）仍是全球头条，华尔街集体悼念、伯克希尔与“巴菲特溢价”走向成焦点；ADP 11月私营就业+7.6万（接近预期）、周五非农前数据偏温和；黄仁勋国会听证遭议员指控“明知故犯”、被指承认英伟达芯片流入中国，纳指期指因芯片股获利回吐下跌、纳指12/1曾涨1.31%；10年美债收益率升至5.05%（+2.7%）；油价因霍尔木兹/伊朗封锁持续走高（布伦特95.5）；黄金反弹至3,645；A股与韩股12/2收涨、恒指小幅回落；卢比奥警告乌克兰战事外溢至欧洲。",
   "indices": [
     {
       "name": "标普500",
       "symbol": "^GSPC",
-      "close": 7402,
-      "change_pct": 0.78,
-      "note": "12/1收盘7,402（24/7 Wall St：S&P 500 Closes at 7,402 as Tech Leads December's Opening Rally；约+0.78%对11/30 7,344.73）；终结11月连跌，盘中一度挑战200日均线（TradingView）"
+      "close": 7404.2,
+      "change_pct": 0.81,
+      "note": "12/1收盘7,404.20，较11/30 7,344.73涨0.81%（Yahoo Finance）；以科技股领涨开启12月"
     },
     {
       "name": "纳斯达克",
       "symbol": "^IXIC",
-      "close": 24479.21,
-      "change_pct": 1.3,
-      "note": "12/1纳指涨约1.3%（MLQ.ai/欧亚商业新闻：Nasdaq +1.3%），三连涨；芯片股领涨，医疗与普通个股落后（Quantisnow）"
+      "close": 24800.05,
+      "change_pct": 1.31,
+      "note": "12/1纳指收24,800.05（+1.31%），芯片股领涨；12/2盘前因黄仁勋听证承压"
     },
     {
       "name": "道指",
       "symbol": "^DJI",
-      "close": 50823.73,
-      "change_pct": 0.1,
-      "note": "12/1道指收涨，为连续第六个交易日上涨（Google News 美国收盘汇总）；精确点位未取得"
+      "close": 50935.33,
+      "change_pct": 0.22,
+      "note": "12/1收50,935.33（+0.22%），连续第六个交易日上涨"
     },
     {
       "name": "费城半导体指数",
       "symbol": "^SOX",
-      "close": 9438.71,
-      "change_pct": 2.74,
-      "note": "12/1芯片股带动纳指100走高（Quantisnow/MLQ）；12/2关注黄仁勋国会听证后续、Lutnick或被传唤作证"
+      "close": 9883.19,
+      "change_pct": 4.71,
+      "note": "12/1费半大涨4.71%至9,883.19，为本轮AI反弹最强品种；12/2盘前回吐"
     },
     {
       "name": "VIX恐慌指数",
       "symbol": "^VIX",
-      "close": 21.96,
-      "change_pct": -7.77,
-      "note": "12/1风险偏好回升，VIX料继续回落；精确收盘未取得"
+      "close": 19.29,
+      "change_pct": 0.16,
+      "note": "约19.29，风险偏好整体平稳；黄仁勋听证带来局部波动"
     },
     {
       "name": "日经225",
       "symbol": "^N225",
-      "close": null,
+      "close": 60632.73,
       "change_pct": 0.46,
-      "note": "12/1日经收涨（未取得精确点位）；12/2亚股受美股科技反弹提振，Bloomberg：Asian Stocks to Climb on AI Rally"
+      "note": "12/2收盘60,632.73（+0.46%）"
     },
     {
       "name": "韩国KOSPI",
       "symbol": "^KS11",
-      "close": 5297.51,
-      "change_pct": 1.46,
-      "note": "韩国11月出口破1万亿美元、芯片出口+265%（FXStreet/CNBC）；12/2韩股料延续强势"
-    },
-    {
-      "name": "恒生指数",
-      "symbol": "^HSI",
-      "close": 22780.0,
-      "change_pct": -0.44,
-      "note": "12/1收跌0.44%（钜亨网/中金在线：恒指挫0.44%、恒生科技-2.31%），半导体硬件与科网股拖累、内房与医药逆市走高；精确点位未公开取得（约22,780）"
+      "close": 5348.86,
+      "change_pct": 1.22,
+      "note": "12/2收盘5,348.86（+1.22%），亚太领涨"
     },
     {
       "name": "上证指数",
       "symbol": "000001.SS",
-      "close": 3653.22,
-      "change_pct": -0.58,
-      "note": "12/1收盘3,653.22（-0.58%，AkShare日线；高3,667.18、低3,640.41）"
+      "close": 3667.76,
+      "change_pct": 0.4,
+      "note": "12/2收盘3,667.76（+0.40%）"
     },
     {
       "name": "深证成指",
       "symbol": "399001.SZ",
-      "close": 11001.46,
-      "change_pct": -1.36,
-      "note": "12/1收盘11,001.46（-1.36%，AkShare日线）"
+      "close": 11062.43,
+      "change_pct": 0.55,
+      "note": "12/2收盘11,062.43（+0.55%）"
     },
     {
-      "name": "创业板指",
-      "symbol": "399006.SZ",
-      "close": 2473.12,
-      "change_pct": -2.72,
-      "note": "12/1创业板收跌（AkShare接口连续报错，精确点位未取得；前一版记录为2,473.12/-2.72%）；12/2早盘留意成长股是否随隔夜美股科技反弹修复"
+      "name": "恒生指数",
+      "symbol": "^HSI",
+      "close": 22663.35,
+      "change_pct": -0.6,
+      "note": "12/2收盘22,663.35（-0.60%），与A股分化"
     },
     {
-      "name": "英伟达 (NVDA)",
-      "symbol": "NVDA",
-      "close": 152.55,
-      "change_pct": 1.37,
-      "note": "11/30收$152.55（+1.37%）；12/1发布Nemotron 4开源模型、黄仁勋赴众议院委员会闭门作证，媒体报道“特朗普考虑入股英伟达”（Bloomberg，未证实）；MarketWatch：临近关键财务申报截止日"
-    },
-    {
-      "name": "苹果 (AAPL)",
-      "symbol": "AAPL",
-      "close": 354.0,
-      "change_pct": -1.27,
-      "note": "11/30收$354.00（-1.27%）"
-    },
-    {
-      "name": "微软 (MSFT)",
-      "symbol": "MSFT",
-      "close": 487.2,
-      "change_pct": -1.15,
-      "note": "11/30收$487.20（-1.15%）"
-    },
-    {
-      "name": "谷歌 (GOOGL)",
-      "symbol": "GOOGL",
-      "close": 295.16,
-      "change_pct": 7.35,
-      "note": "11/30收$295.16（+7.35%，Yahoo盘后口径）；将搜索升级为“个人知识代理”、Gemini Nano使用创新高"
-    },
-    {
-      "name": "亚马逊 (AMZN)",
-      "symbol": "AMZN",
-      "close": 258.74,
-      "change_pct": 1.82,
-      "note": "11/30收$258.74（+1.82%）"
-    },
-    {
-      "name": "Meta (META)",
-      "symbol": "META",
-      "close": 633.47,
+      "name": "英国富时100",
+      "symbol": "^FTSE",
+      "close": 10862.85,
       "change_pct": 0.72,
-      "note": "11/30收$633.47（+0.72%）"
+      "note": "12/2收10,862.85（+0.72%）；FT：缺AI权重股反而跑赢美股"
     },
     {
-      "name": "特斯拉 (TSLA)",
-      "symbol": "TSLA",
-      "close": 413.73,
-      "change_pct": 3.43,
-      "note": "11/30收$413.73（+3.43%）；Tesla-SpaceX合并传闻持续发酵"
+      "name": "德国DAX",
+      "symbol": "^GDAXI",
+      "close": 25734.19,
+      "change_pct": 0.69,
+      "note": "12/2收25,734.19（+0.69%）"
     }
   ],
   "futures": [
     {
       "name": "标普500期指(ES)",
       "symbol": "ES=F",
-      "price": null,
-      "change_pct": null,
-      "note": "12/2 01:20Z 为美股盘前早期，未取得可靠点位；CNBC 12/2 01:14Z：“S&P 500 futures are flat after stocks begin December on a positive note”——期指基本持平"
+      "price": 7422.25,
+      "change_pct": 0.09,
+      "note": "13:35Z 实时；CNBC 12/2：S&P 500 futures 小幅波动"
     },
     {
-      "name": "纳指100期指(NQ)",
+      "name": "纳斯达克100期指(NQ)",
       "symbol": "NQ=F",
-      "price": null,
-      "change_pct": null,
-      "note": "12/1美股收盘后AI交易企稳支撑，隔夜亚股走高（Bloomberg）；12/2盘前具体点位未取得，未编造"
+      "price": 27433.75,
+      "change_pct": -0.47,
+      "note": "13:35Z 实时；CNBC/FT：黄仁勋听证后投资者撤出芯片股，纳指期指下跌"
     },
     {
       "name": "道指期指(YM)",
       "symbol": "YM=F",
-      "price": null,
-      "change_pct": null,
-      "note": "未取得可靠点位；12/1现货已六连涨，盘前情绪中性偏多"
+      "price": 51246.0,
+      "change_pct": 0.52,
+      "note": "13:35Z 实时；资金从科技向价值/顺周期轮动"
     }
   ],
   "crypto": [
     {
       "name": "比特币 (BTC)",
       "symbol": "BTC",
-      "price": 59674.0,
-      "change_24h": 0.53,
-      "note": "约59,674（CoinGecko，12/2 01:17Z，24h +0.53%）；较12/1高点约60,700回落，风险偏好回升但涨幅有限"
+      "price": 59869.71,
+      "change_24h": 0.42,
+      "note": "约59,870（Yahoo，13:31Z，24h +0.42%）；CoinGecko同口径约59,886、24h -1.6%（统计窗口不同），整体在6万下方震荡"
     },
     {
       "name": "以太坊 (ETH)",
       "symbol": "ETH",
-      "price": 1659.06,
-      "change_24h": -0.01,
-      "note": "约1,659（CoinGecko，24h基本持平）；11月累跌约26%后弱势整理"
+      "price": 1679.6,
+      "change_24h": 1.08,
+      "note": "约1,680（Yahoo，13:31Z，24h +1.08%）；CoinGecko约1,680、24h -1.6%"
     }
   ],
   "commodities": [
     {
       "name": "现货黄金",
       "symbol": "XAU",
-      "price": 3585.25,
+      "price": 3645.34,
       "change_pct": null,
-      "note": "3,585.25（gold-api，12/2 01:17Z），较12/1盘中3,673明显回落；Bloomberg：强劲美国就业数据强化加息押注、金价续跌"
-    },
-    {
-      "name": "WTI原油",
-      "symbol": "CL=F",
-      "price": null,
-      "change_pct": 2.0,
-      "note": "12/1涨约2%（grafa：Oil Prices Rise 2% as Hormuz Shipping Attacks Continue）；欧亚商业新闻口径约88美元；精确结算价未取得"
+      "note": "3,645.34（gold-api，13:30Z），自12/1低点3,585反弹；加息押注与地缘避险拉锯"
     },
     {
       "name": "布伦特原油",
       "symbol": "BZ=F",
-      "price": 92.04,
-      "change_pct": null,
-      "note": "约92.04（globaloilshock 12/1报价）；霍尔木兹海峡袭击持续、供应风险溢价回升"
+      "price": 95.54,
+      "change_pct": 0.79,
+      "note": "95.54（13:35Z，+0.79%）；霍尔木兹局势未解、美对伊朗海上封锁持续，CNBC：部分货船绕过封锁"
+    },
+    {
+      "name": "WTI原油",
+      "symbol": "CL=F",
+      "price": 87.22,
+      "change_pct": 0.94,
+      "note": "87.22（13:35Z，+0.94%）；Bloomberg：冬季风暴影响俄罗斯港口原油出口，供给端偏紧"
     }
   ],
   "macro": [
     {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "price": null,
-      "change_pct": null,
-      "note": "12/1美元维持强势（20个月高位附近，前一版约104.4）；强劲JOLTS与加息预期支撑；12/2精确值未取得"
+      "price": 104.75,
+      "change_pct": 0.03,
+      "note": "104.75（13:35Z），维持20个月高位附近"
     },
     {
-      "name": "美债10年期收益率",
+      "name": "10年期美债收益率",
       "symbol": "^TNX",
-      "price": 5.0,
-      "change": "收于5%上方",
-      "note": "MLQ.ai 12/1 21:42Z：10年期收益率收在5%上方；对估值构成压力"
+      "price": 5.054,
+      "change_pct": 2.66,
+      "note": "5.054%（12/1收盘4.923%），强劲就业背景下加息预期升温推动长端上行"
+    },
+    {
+      "name": "ADP私营就业(11月)",
+      "symbol": "ADP",
+      "price": null,
+      "change_pct": null,
+      "note": "+7.6万，接近预期，延续“低招聘、低裁员”格局；周五非农为关键"
     },
     {
       "name": "美元/日元",
       "symbol": "JPY",
       "price": null,
       "change_pct": null,
-      "note": "Bloomberg 12/1 16:55Z：日元跌至7月以来最弱，干预风险回升"
-    },
-    {
-      "name": "美国JOLTS职位空缺",
-      "symbol": "JOLTS",
-      "price": null,
-      "change": "10月升至两年多高位",
-      "note": "CNBC 12/1 17:01Z：10月职位空缺升至两年多最高，劳动力市场韧性强化加息预期（24/7 Wall St：Fed加息概率约95%）"
+      "note": "日元处7月以来最弱，干预风险仍在（12/2精确点位未取得）"
     }
   ],
   "week_performance": {
@@ -233,130 +191,120 @@
   },
   "overnight": [
     {
-      "title": "🕯️ 巴菲特逝世，享年96岁",
-      "detail": "Berkshire Hathaway 12/1公告：Warren Buffett去世，享年96岁（CNBC/FT/Bloomberg/SCMP同步头条）。全球媒体回顾其投资生涯；对伯克希尔持仓与“巴菲特溢价”影响待观察。"
+      "title": "🕯️ 巴菲特逝世，华尔街集体悼念",
+      "detail": "伯克希尔12/1公告巴菲特去世（96岁）；戴蒙等领袖称其为“机构级传奇”，摩根士丹利Mike Wilson称其遗产将延续“数百年”；FT/MarketWatch讨论“巴菲特溢价”与伯克希尔下一步。"
     },
     {
-      "title": "📈 美股12/1收高，AI交易企稳",
-      "detail": "标普7,402（约+0.78%）、纳指+1.3%（三连涨）、道指六连涨（Reuters/24/7 Wall St/MLQ）；芯片股领涨，医疗与落后个股拖累广度。"
+      "title": "🏛️ 黄仁勋国会作证：被指“明知故犯”",
+      "detail": "众议员Khanna称需查明英伟达是否违反出口管制、政府是否“睁一只眼闭一只眼”；另一议员称黄承认有芯片走私至中国。FT/Bloomberg：纳指期指因此下跌。"
     },
     {
-      "title": "📊 JOLTS强劲＋10年美债收在5%上方",
-      "detail": "美国10月职位空缺升至两年多高位（CNBC），强化加息押注；24/7 Wall St称Fed加息概率约95%。10年期收益率收于5%上方，压制高估值。"
+      "title": "📉 美股12/1科技领涨开局12月",
+      "detail": "标普+0.81%至7,404、纳指+1.31%、费半+4.71%、道指六连涨；12/2盘前芯片股获利回吐。"
     },
     {
-      "title": "🥇 黄金续跌、美元强势",
-      "detail": "现货金回落至约3,585（gold-api 01:17Z），Bloomberg：强劲就业数据强化加息押注、金价扩大跌幅；UBS此前已下调金价预测。"
+      "title": "📊 ADP 11月+7.6万",
+      "detail": "接近预期，劳动力市场“低招低裁”；10年美债收益率升至5.05%，周五非农为下一关键数据。"
     },
     {
-      "title": "🛢️ 霍尔木兹袭击未止，油价涨约2%",
-      "detail": "两艘油轮触雷、第三艘爆炸后袭击持续（grafa）；布伦特约92、WTI约88，WTI 12/1涨约2%。"
+      "title": "🛢️ 伊朗/霍尔木兹局势持续",
+      "detail": "美海上封锁下部分货船仍通过；参院民主党推动限制对伊军事资金；俄罗斯冬季风暴令原油出口下滑，布伦特95.5、WTI 87.2。"
     },
     {
-      "title": "💱 日元跌至7月以来最弱",
-      "detail": "Bloomberg：日元走弱引发日本当局干预风险，套息交易回暖。"
+      "title": "🌍 卢比奥警告乌克兰战事外溢",
+      "detail": "爱沙尼亚关闭俄边境口岸、拉脱维亚收紧边境；俄罗斯因战争融资成本上升（FT）。"
     },
     {
-      "title": "🇰🇷 韩国11月出口破万亿、芯片+265%",
-      "detail": "FXStreet/CNBC：半导体带动韩国出口额突破1万亿美元大关，亚洲科技链景气延续；Bloomberg：亚股12/2将随AI行情走高。"
+      "title": "🇨🇳/🇰🇷 亚股走强",
+      "detail": "上证+0.40%、深证+0.55%、日经+0.46%、KOSPI+1.22%；恒指-0.60%表现落后。"
     },
     {
-      "title": "🇨🇳 A/H股12/1收跌，监管收紧",
-      "detail": "上证-0.58%、深成-1.36%、恒指-0.44%、恒生科技-2.31%；CNBC：中国限制人形机器人及底层技术出口、收紧对外投资，并驳斥美方“商业风险”警告。"
+      "title": "📈 伦敦跑赢华尔街",
+      "detail": "FT：FTSE 100因缺少AI权重股反而跑赢美股，价值/防御风格占优。"
     },
     {
-      "title": "🌏 其他：金正恩访华、土耳其S-400",
-      "detail": "金正恩与习近平举行历史性会谈（CNBC）；特朗普称土耳其同意弃用俄S-400以换F-35（SCMP）；美国众院通过BAAJA能源许可法案（CNBC）。"
+      "title": "💼 财报与个股",
+      "detail": "Macy's连续第六季同店销售增长；华尔街当日焦点：SpaceX、英伟达、博通、安进、Phillips 66、Alphabet分析评级。"
     }
   ],
   "news": [
     {
-      "source": "CNBC / FT / Bloomberg",
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "time": "Wed, 02 Dec 2026 01:10 UTC",
-      "summary": "巴菲特去世，享年96岁；全球投资界标志性事件。"
-    },
-    {
-      "source": "24/7 Wall St",
-      "title": "S&P 500 Closes at 7,402 as Tech Leads December's Opening Rally",
-      "time": "Tue, 01 Dec 2026 21:45 UTC",
-      "summary": "标普收7,402，科技领涨，12月首个交易日反弹。"
-    },
-    {
-      "source": "Reuters",
-      "title": "Wall St ends higher as bruised AI trade steadies",
-      "time": "Tue, 01 Dec 2026 21:25 UTC",
-      "summary": "AI交易企稳带动美股收高；纳指三连涨、道指六连涨。"
+      "source": "CNBC",
+      "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend'",
+      "time": "Wed, 02 Dec 2026 13:28 UTC",
+      "summary": "全球领袖致哀，焦点转向伯克希尔接班与“巴菲特溢价”。"
     },
     {
       "source": "CNBC",
-      "title": "Job openings rose in October to highest level in more than two years",
-      "time": "Tue, 01 Dec 2026 17:01 UTC",
-      "summary": "JOLTS强劲，劳动力市场韧性强化加息预期。"
+      "title": "Jensen Huang accused of 'willful blindness' by lawmaker as another says he admitted Nvidia chips were smuggled to China",
+      "time": "Wed, 02 Dec 2026 13:21 UTC",
+      "summary": "出口管制调查风险再起，芯片股承压。"
+    },
+    {
+      "source": "CNBC / MarketWatch",
+      "title": "Private companies added 76,000 jobs in November, close to expectations",
+      "time": "Wed, 02 Dec 2026 13:23 UTC",
+      "summary": "ADP接近预期，低招低裁；周五非农决定加息路径。"
+    },
+    {
+      "source": "FT",
+      "title": "US tech futures fall after Huang's testimony in Washington",
+      "time": "Wed, 02 Dec 2026 13:06 UTC",
+      "summary": "纳指期指下挫，资金轮动至道指/价值股。"
     },
     {
       "source": "Bloomberg",
-      "title": "Gold Extends Drop as Strong US Jobs Data Bolster Rate-Hike Bets",
-      "time": "Wed, 02 Dec 2026 00:06 UTC",
-      "summary": "金价续跌至约3,585，美元与收益率双强压制。"
+      "title": "Nasdaq Futures Slip as Huang Hearing Dents Rebound: Markets Wrap",
+      "time": "Wed, 02 Dec 2026 06:05 UTC",
+      "summary": "AI反弹受阻，债券收益率上行加大估值压力。"
     },
     {
-      "source": "grafa",
-      "title": "Oil Prices Rise 2% as Hormuz Shipping Attacks Continue",
-      "time": "Tue, 01 Dec 2026 13:57 UTC",
-      "summary": "霍尔木兹袭击持续，布伦特约92、WTI约88。"
+      "source": "CNBC",
+      "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+      "time": "Wed, 02 Dec 2026 13:00 UTC",
+      "summary": "伊朗局势仍主导油价，布伦特约95.5。"
+    },
+    {
+      "source": "FT",
+      "title": "Lack of AI stocks helps London's FTSE 100 outpace Wall Street",
+      "time": "Wed, 02 Dec 2026 11:56 UTC",
+      "summary": "欧股风格占优，FTSE +0.72%、DAX +0.69%。"
+    },
+    {
+      "source": "SCMP / CNBC",
+      "title": "Rubio warns Ukraine war 'metastasizing' across Europe",
+      "time": "Wed, 02 Dec 2026 12:37 UTC",
+      "summary": "波罗的海国家收紧边境，欧洲地缘风险上升。"
     },
     {
       "source": "Bloomberg",
-      "title": "Yen Falls to Weakest Since July, Reviving Intervention Risk",
-      "time": "Tue, 01 Dec 2026 16:55 UTC",
-      "summary": "日元创7月以来新低，干预风险上升。"
+      "title": "Russia Ships Less Crude as Winter Storms Batter Major Ports",
+      "time": "Wed, 02 Dec 2026 12:46 UTC",
+      "summary": "供给端扰动支撑油价。"
     },
     {
-      "source": "Bloomberg",
-      "title": "Asian Stocks to Climb on AI Rally, Treasuries Fall: Markets Wrap",
-      "time": "Tue, 01 Dec 2026 23:21 UTC",
-      "summary": "亚股12/2料跟随美股AI反弹高开，美债承压。"
+      "source": "FT",
+      "title": "How did Warren Buffett stack up against the world's mightiest hedge funds?",
+      "time": "Wed, 02 Dec 2026 13:00 UTC",
+      "summary": "长期复利对比对冲基金，复盘价值投资范式。"
     },
     {
-      "source": "CNBC",
-      "title": "Senate banking chair 'prepared to compel' Lutnick to testify on Nvidia after he backs out",
-      "time": "Wed, 02 Dec 2026 01:01 UTC",
-      "summary": "英伟达议题政治化升级，关注对AI芯片板块扰动。"
-    },
-    {
-      "source": "CNBC",
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "time": "Tue, 01 Dec 2026 15:37 UTC",
-      "summary": "中国人形机器人出口管制，影响机器人/自动化供应链。"
-    },
-    {
-      "source": "CNBC",
-      "title": "S&P 500 futures are flat after stocks begin December on a positive note",
-      "time": "Wed, 02 Dec 2026 01:14 UTC",
-      "summary": "12/2盘前美股期指基本持平。"
+      "source": "MarketWatch",
+      "title": "Why Warren Buffett's death is a pivotal moment for a stock market caught between 'gambling' and artificial intelligence",
+      "time": "Wed, 02 Dec 2026 12:54 UTC",
+      "summary": "市场风格之争：投机/AI vs 价值投资。"
     }
   ],
   "sources": [
     {
-      "name": "CNBC",
+      "name": "CNBC Top News",
       "type": "RSS",
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
     },
     {
-      "name": "CNBC Markets",
-      "type": "RSS",
-      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"
-    },
-    {
-      "name": "MarketWatch",
+      "name": "MarketWatch Top Stories",
       "type": "RSS",
       "url": "https://feeds.marketwatch.com/marketwatch/topstories/"
-    },
-    {
-      "name": "Bloomberg Markets",
-      "type": "RSS",
-      "url": "https://feeds.bloomberg.com/markets/news.rss"
     },
     {
       "name": "FT Markets",
@@ -364,14 +312,24 @@
       "url": "https://www.ft.com/markets?format=rss"
     },
     {
+      "name": "Bloomberg Markets",
+      "type": "RSS",
+      "url": "https://feeds.bloomberg.com/markets/news.rss"
+    },
+    {
+      "name": "SCMP Business",
+      "type": "RSS",
+      "url": "https://www.scmp.com/rss/5/feed"
+    },
+    {
       "name": "WSJ Markets",
       "type": "RSS",
       "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"
     },
     {
-      "name": "Google News RSS",
-      "type": "RSS",
-      "url": "https://news.google.com/rss/search"
+      "name": "Yahoo Finance Chart API",
+      "type": "API",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/"
     },
     {
       "name": "CoinGecko",
@@ -384,5 +342,5 @@
       "url": "https://api.gold-api.com/price/XAU"
     }
   ],
-  "notes": "数据说明：美股为12/1收盘（标普7,402来自24/7 Wall St，涨跌幅按11/30收盘7,344.73推算约+0.78%；纳指/道指涨跌幅为媒体口径，点位未取得）；A股为12/1收盘（AkShare stock_zh_index_daily_em：上证3,653.22/-0.58%、深成11,001.46/-1.36%），创业板接口连续SSL报错故置null；恒指-0.44%为媒体口径、点位约22,780未公开；商品/加密为12/2 01:20Z实时API；期指、WTI精确结算价、美元指数、日经点位未取得，字段置null并注明，未编造。限制：eastmoney多接口SSL DECRYPTION_FAILED、Yahoo/Stooq不可用、DuckDuckGo web_search触发反爬（改用 Google News RSS 兜底）。"
+  "notes": "数据来源：RSS（CNBC/MarketWatch/FT/Bloomberg/SCMP/WSJ）+ Yahoo Finance chart API（点位与涨跌）+ CoinGecko/gold-api（加密与现货金）。Web 搜索（DuckDuckGo）返回机器人验证挑战，改用 RSS 全文摘要替代。WSJ RSS 源内容停留在2025年1月，已忽略。涨跌幅为对前一交易日收盘计算。本报告仅陈述数据，不构成投资建议。"
 }

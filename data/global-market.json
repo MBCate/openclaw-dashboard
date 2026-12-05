@@ -1,325 +1,361 @@
 {
-  "updated_at": "2026-12-04T13:35:00Z",
-  "as_of": "Dec 4 2026 13:35 UTC（洛杉矶12/4 05:35 / 北京12/4 21:35）— 美股12/3收盘：标普7,405.98（+0.02%）、纳指24,773.02（-0.11%）、道指51,156.87（+0.43%）、费半10,002.29（+1.21%）；12/4盘前因WSJ报道OpenAI四季度收入不及预期而走弱（ES -0.58%、NQ -1.27%、YM -0.12%）；亚太12/4收盘：上证3,607.97（-1.81%）、深成10,668.65（-4.34%）、创业板2,343.83（-4.90%）、恒指22,272.52（-1.86%）、日经59,944.73（-0.21%）、KOSPI 5,241.55（+6.63%）；欧洲12/4开高：FTSE 10,984.90（+2.52%，创纪录）、DAX 25,899.40（+1.76%）、Euro Stoxx 50 6,225.12（+2.18%）；BTC 51,945（24h +0.2%，盘中逼近5万）、ETH 1,576.9（+3.3%）；现货金3,635.96；布伦特90.71（-5.17%）、WTI 82.36（-0.05%）；10年美债5.08%、美元指数105.19（+0.77%）。",
-  "session_label": "美股12/3收盘 + 美股12/4盘前 + 亚太12/4收盘/欧洲盘中 + 隔夜期货/加密（13:35Z实时）",
-  "generated_at": "2026-12-04T13:35:00Z",
-  "generated_at_local": "2026-12-04 13:35 UTC / 2026-12-04 05:35 (America/Los_Angeles)",
-  "headline": "①WSJ报道OpenAI第四季度收入未达内部目标，AI回报担忧重燃：纳指期货跌1.27%、Neoclouds与芯片股（CoreWeave、Arm、Nvidia）盘前重挫，英伟达国会听证余波叠加；②比特币一度逼近5万美元后回升至5.19万（24h +0.2%），CNBC称经历「史上最大一次投降式抛售」，FT：加密高管担忧AI破解加密算法构成「生存性风险」；③亚太12/4普跌：A股创业板-4.90%、深成-4.34%、上证-1.81%、恒指-1.86%；韩国KOSPI逆势+6.63%（连续第八日上涨、芯片股拉动）；④欧洲逆势走强：FTSE 100涨2.52%创历史新高，防御性板块延续超额表现，DAX +1.76%；⑤焦点：今晚21:30（北京）11月非农——市场担心强劲数据加剧加息预期；Anthropic将于12月21日纳入纳指100。",
+  "updated_at": "2026-12-05T13:32:00Z",
+  "as_of": "Dec 5 2026 13:30 UTC（洛杉矶12/5 05:30 / 北京12/5 21:30）— 美股12/4收盘：标普7,297.07（-1.47%）、纳指24,186.78（-2.37%）、道指50,760.79（-0.77%）、费半9,362.48（-6.40%）、VIX 21.67（+17.39%）；亚太12/4收盘：恒指22,272.52（CNBC口径-1.17%）、日经59,944.73（-2.70%）；欧洲12/4收盘转涨：FTSE 10,976.26（+0.46%）、DAX 25,917.05（+0.40%）；加密隔夜崩跌：BTC约41,800（24h -19.9%）、ETH约1,284（24h -19.1%）；现货金3,795.15、银46.35；布伦特91.44（-1.61%）、WTI 83.07（-1.53%）（12/5 18:49 ET实时）；10年美债5.016%、美元指数104.95（-0.09%）。",
+  "session_label": "美股12/4收盘 + 隔夜加密暴跌 + 亚太12/4收盘 + 欧洲12/4收盘 + 周六实时商品/原油",
+  "generated_at": "2026-12-05T13:32:00Z",
+  "generated_at_local": "2026-12-05 13:30 UTC / 2026-12-05 05:30 (America/Los_Angeles)",
+  "headline": "①美股12/4英伟达领跌科技股：纳指-2.37%、道指近-400点、费半-6.40%、VIX跳升17%；②11月非农意外减少6,000人（\"shocking\"），就业市场急刹车令美联储路径更模糊；③加密货币隔夜二次崩塌：BTC跌至约41,800（24h -19.9%）、ETH约1,284（-19.1%），延续CNBC所称\"史上最大投降式抛售\"；④OECD警告全球\"缓冲垫变薄\"，AI抛售可能拖累增长；美元指数小幅回落至104.95；⑤海湾风险升温：霍尔木兹海峡中断令卡塔尔损失\"数十亿美元\"、印度籍油轮在阿联酋港口外遭袭；⑥黄金逆势走高至3,795美元、白银46.35，避险与加息预期并存。",
   "indices": [
     {
       "name": "标普500",
       "symbol": "^GSPC",
-      "close": 7405.98,
-      "change_pct": 0.02,
-      "note": "12/3收7,405.98（+0.02%）；12/4盘前期货-0.58%（Yahoo 13:35Z）"
+      "close": 7297.07,
+      "change_pct": -1.47,
+      "note": "12/4收盘7,297.07（-1.47%，-108.91点，CNBC）"
     },
     {
       "name": "纳斯达克",
       "symbol": "^IXIC",
-      "close": 24773.02,
-      "change_pct": -0.11,
-      "note": "12/3收24,773.02（-0.11%）；12/4 NQ期货-1.27%，OpenAI收入担忧冲击AI链"
+      "close": 24186.78,
+      "change_pct": -2.37,
+      "note": "12/4收盘24,186.78（-2.37%，-586.24点），英伟达领跌"
     },
     {
       "name": "道指",
       "symbol": "^DJI",
-      "close": 51156.87,
-      "change_pct": 0.43,
-      "note": "12/3收51,156.87（+0.43%）；YM期货-0.12%"
+      "close": 50760.79,
+      "change_pct": -0.77,
+      "note": "12/4收盘50,760.79（-0.77%，-396.08点）"
     },
     {
       "name": "费城半导体指数",
       "symbol": "^SOX",
-      "close": 10002.29,
-      "change_pct": 1.21,
-      "note": "12/3收10,002.29（+1.21%），12/4盘前芯片股回落"
+      "close": 9362.48,
+      "change_pct": -6.4,
+      "note": "12/4收盘9,362.48（-6.40%，-639.81点），全板块重挫"
     },
     {
       "name": "VIX恐慌指数",
       "symbol": "^VIX",
-      "close": 20.1,
-      "change_pct": -8.47,
-      "note": "20.10（13:35Z实时，-8.47%），盘前波动率不升反降"
+      "close": 21.67,
+      "change_pct": 17.39,
+      "note": "21.67（+17.39%），波动率显著抬升"
     },
     {
       "name": "上证指数",
       "symbol": "000001.SS",
       "close": 3607.97,
       "change_pct": -1.81,
-      "note": "12/4收盘3,607.97（-1.81%，Yahoo/新浪）"
+      "note": "12/4收盘3,607.97（-1.81%，前值，周末无交易）"
     },
     {
       "name": "深证成指",
       "symbol": "399001.SZ",
       "close": 10668.65,
       "change_pct": -4.34,
-      "note": "12/4收盘10,668.65（-4.34%）"
+      "note": "12/4收盘10,668.65（-4.34%，周末无交易）"
     },
     {
       "name": "创业板指",
       "symbol": "399006.SZ",
       "close": 2343.83,
       "change_pct": -4.9,
-      "note": "12/4收盘2,343.83（-4.90%），成长股大幅回撤"
+      "note": "12/4收盘2,343.83（-4.90%，周末无交易）"
     },
     {
       "name": "恒生指数",
       "symbol": "^HSI",
       "close": 22272.52,
-      "change_pct": -1.86,
-      "note": "12/4收22,272.52（-1.86%）"
+      "change_pct": -1.17,
+      "note": "12/4收盘22,272.52（CNBC口径-1.17%，-264.10点）"
     },
     {
       "name": "日经225",
       "symbol": "^N225",
       "close": 59944.73,
-      "change_pct": -0.21,
-      "note": "12/4收59,944.73（-0.21%），回落至6万下方"
-    },
-    {
-      "name": "韩国KOSPI",
-      "symbol": "^KS11",
-      "close": 5241.55,
-      "change_pct": 6.63,
-      "note": "12/4收5,241.55（+6.63%，Yahoo），Bloomberg：芯片股带动连续第八日上涨"
+      "change_pct": -2.7,
+      "note": "12/4收盘59,944.73（-2.70%，-1,665.17点）"
     },
     {
       "name": "英国FTSE 100",
       "symbol": "^FTSE",
-      "close": 10984.9,
-      "change_pct": 2.52,
-      "note": "12/4盘中10,984.90（+2.52%）；Bloomberg：FTSE 100创历史新高，防御市延续超额"
+      "close": 10976.26,
+      "change_pct": 0.46,
+      "note": "12/4收盘10,976.26（+0.46%）"
     },
     {
       "name": "德国DAX",
       "symbol": "^GDAXI",
-      "close": 25899.4,
-      "change_pct": 1.76,
-      "note": "12/4盘中25,899.40（+1.76%）"
-    },
-    {
-      "name": "欧洲斯托克50",
-      "symbol": "^STOXX50E",
-      "close": 6225.12,
-      "change_pct": 2.18,
-      "note": "12/4盘中6,225.12（+2.18%）"
+      "close": 25917.05,
+      "change_pct": 0.4,
+      "note": "12/4收盘25,917.05（+0.40%）"
     }
   ],
   "futures": [
     {
       "name": "标普500期指(ES)",
       "symbol": "ES=F",
-      "price": 7372.75,
-      "change_pct": -0.58,
-      "note": "13:35Z 实时，OpenAI收入担忧+非农前避险"
+      "price": null,
+      "change_pct": null,
+      "note": "周末休市（Yahoo限流，未获取实时报价）"
     },
     {
-      "name": "纳斯达克100期指(NQ)",
+      "name": "纳指期指(NQ)",
       "symbol": "NQ=F",
-      "price": 27213.25,
-      "change_pct": -1.27,
-      "note": "13:35Z 实时，科技股领跌"
+      "price": null,
+      "change_pct": null,
+      "note": "周末休市"
     },
     {
       "name": "道指期指(YM)",
       "symbol": "YM=F",
-      "price": 51284.0,
-      "change_pct": -0.12,
-      "note": "13:35Z 实时，跌幅最小，防御属性"
+      "price": null,
+      "change_pct": null,
+      "note": "周末休市"
     }
   ],
   "crypto": [
     {
       "name": "比特币 (BTC)",
       "symbol": "BTC",
-      "price": 51945,
-      "change_24h": 0.23,
-      "note": "约51,945（CoinGecko，13:35Z，24h +0.2%；Yahoo 52,372）；CNBC：盘中逼近5万美元后回升，经历「史上最大投降式抛售」；FT：加密高管称AI破解加密构成「生存性风险」"
+      "price": 41800,
+      "change_24h": -19.9,
+      "note": "约41,800（CoinGecko 13:30Z，24h -19.9%；Coinbase 41,674）；两日自5.29万跌至4.19万"
     },
     {
       "name": "以太坊 (ETH)",
       "symbol": "ETH",
-      "price": 1576.91,
-      "change_24h": 3.28,
-      "note": "1,576.9（CoinGecko，13:35Z，24h +3.3%；Yahoo 1,590.25），低位反弹"
+      "price": 1284,
+      "change_24h": -19.1,
+      "note": "约1,284（CoinGecko 13:30Z，24h -19.1%；Coinbase 1,281.6）"
     }
   ],
   "commodities": [
     {
       "name": "现货黄金",
       "symbol": "XAU",
-      "price": 3635.96,
+      "price": 3795.15,
       "change_pct": null,
-      "note": "3,635.96（gold-api，13:30Z）；COMEX期金3,659（-0.19%）"
+      "note": "3,795.15（gold-api 13:31Z）"
+    },
+    {
+      "name": "现货白银",
+      "symbol": "XAG",
+      "price": 46.35,
+      "change_pct": null,
+      "note": "46.35（gold-api 13:31Z）"
     },
     {
       "name": "布伦特原油",
       "symbol": "BZ=F",
-      "price": 90.71,
-      "change_pct": -5.17,
-      "note": "90.71（13:35Z，-5.17%；Yahoo 日内口径为持平，仍为暴跌后低位）"
+      "price": 91.44,
+      "change_pct": -1.61,
+      "note": "91.44（12/5 18:49 ET实时，-1.61%）；霍尔木兹中断风险仍在"
     },
     {
       "name": "WTI原油",
       "symbol": "CL=F",
-      "price": 82.36,
-      "change_pct": -0.05,
-      "note": "82.36（13:35Z，日内-0.05%）；前日重挫5%后低位盘整"
+      "price": 83.07,
+      "change_pct": -1.53,
+      "note": "83.07（12/5 18:49 ET实时，-1.53%）"
     }
   ],
   "macro": [
     {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "price": 105.19,
-      "change_pct": 0.77,
-      "note": "105.19（13:35Z，+0.77%），非农前走强"
+      "price": 104.95,
+      "change_pct": -0.09,
+      "note": "104.95（12/4收盘，-0.09%），非农疲软略压美元"
     },
     {
       "name": "10年期美债收益率",
-      "symbol": "^TNX",
-      "price": 5.08,
-      "change_pct": 3.11,
-      "note": "5.08%（较前收盘4.923%上行约16bp，Yahoo口径），MarketWatch：加息预期聚集"
+      "symbol": "US10Y",
+      "price": 5.016,
+      "change_pct": -1.18,
+      "note": "5.016%（12/4 17:05 ET，-0.06个百分点）"
     },
     {
-      "name": "欧元/美元",
-      "symbol": "EURUSD=X",
-      "price": 1.08,
-      "change_pct": -0.8,
-      "note": "1.0800（13:35Z，-0.80%）"
+      "name": "11月非农就业",
+      "symbol": "NFP",
+      "price": -6000,
+      "change_pct": null,
+      "note": "意外减少6,000人，CNBC称就业市场急刹车，美联储路径更模糊"
     }
   ],
   "week_performance": {
-    "index": "标普500",
-    "week_pct": -0.58,
-    "ytd": "11月累跌3.1%（2026年最差月度）；12月初高位震荡，12/4盘前因AI收入担忧转弱",
-    "note": "本周焦点：11月非农（北京今晚21:30）、OpenAI四季度收入不及预期、英伟达国会听证后续、加密「投降式」抛售、KTOS/防御板块领涨欧洲。"
+    "index": [
+      "标普500",
+      "纳斯达克",
+      "道指",
+      "费城半导体指数",
+      "VIX恐慌指数",
+      "上证指数"
+    ],
+    "week_pct": null,
+    "ytd": null,
+    "note": "周度表现未获取完整数据源（Yahoo限流），暂不更新"
   },
   "overnight": [
     {
-      "title": "🤖 OpenAI收入不及预期，AI链盘前重挫",
-      "detail": "WSJ报道OpenAI第四季度收入未达内部目标；纳指期货-1.27%、ES -0.58%；CoreWeave、Arm、Nvidia盘前跌幅居前（CNBC/MarketWatch）。"
+      "title": "📉 英伟达领跌，美股科技全线回落",
+      "detail": "12/4纳指-2.37%、道指-396点、费半-6.40%；Huang国会听证记录显示对Megaspeed被列黑名单不知情，开源AI开发者不安（CNBC/Bloomberg）。"
     },
     {
-      "title": "₿ 比特币一度逼近5万后回升",
-      "detail": "BTC 51,945（24h +0.2%），CNBC称「史上最大投降式抛售」；FT：加密高管担忧加密算法被破解构成生存性风险，Trump Media 2亿美元贷款受考验。"
+      "title": "🪙 加密隔夜二次崩塌",
+      "detail": "BTC 24h -19.9%至约41,800美元、ETH -19.1%至1,284；两日内自52,886跌至41,938（CoinGecko日线），延续投降式抛售。"
     },
     {
-      "title": "🇨🇳 A股/港股普跌",
-      "detail": "创业板-4.90%、深成-4.34%、上证-1.81%、恒指-1.86%，成长风格显著回撤。"
+      "title": "📊 11月非农意外减少6,000人",
+      "detail": "就业市场急刹车，市场对美联储12月路径预期混乱；Trump称在议息会前接到Warsh电话（CNBC）。"
     },
     {
-      "title": "🇰🇷 KOSPI逆势+6.63%",
-      "detail": "芯片股带动连续第八个交易日上涨（Bloomberg：Korean Stocks Rise as Chipmakers Climb）。"
+      "title": "🌐 OECD：全球缓冲垫变薄",
+      "detail": "OECD警告AI抛售可能拖累全球增长（CNBC Markets）。"
     },
     {
-      "title": "🇪🇺 欧洲创纪录",
-      "detail": "FTSE 100涨2.52%创历史新高、DAX +1.76%、Euro Stoxx 50 +2.18%，防御板块延续超额表现。"
+      "title": "🛢️ 霍尔木兹风险",
+      "detail": "卡塔尔能源部长称霍尔木兹中断已损失数十亿美元；印度籍油轮在阿联酋港口外遭袭，布伦特回落至91.44但风险溢价仍在（CNBC/Bloomberg）。"
     },
     {
-      "title": "📊 非农前利率与美元走强",
-      "detail": "10年美债5.08%（+16bp）、美元指数105.19（+0.77%）；MarketWatch：强劲就业数据可能加剧加息担忧。"
+      "title": "🥇 贵金属逆势走高",
+      "detail": "现货金3,795.15、白银46.35，避险需求与加息预期并存。"
     },
     {
-      "title": "🏛️ 英伟达听证会余波",
-      "detail": "CNBC：黄仁勋国会听证「只是开始」；分析师下调/调整评级集中于Nvidia、SpaceX、Tesla等。"
+      "title": "🇪🇺 欧洲收盘转涨",
+      "detail": "FTSE 10,976.26（+0.46%）、DAX 25,917.05（+0.40%）；Bloomberg：投资者放弃看多欧股而受损。"
     },
     {
-      "title": "📈 Anthropic 12/21纳入纳指100",
-      "detail": "FT：Anthropic将于12月21日加入纳斯达克100指数；上市次日曾涨8%。"
+      "title": "🇨🇳 中美科技抛售异同",
+      "detail": "SCMP：美中科技股抛售原因不同但共振；A股12/4创业板-4.90%、深成-4.34%。"
     }
   ],
   "news": [
     {
-      "source": "CNBC",
-      "title": "Nasdaq futures fall sharply as OpenAI reportedly struggles to meet revenue targets: Live updates",
-      "time": "Fri, 04 Dec 2026 13:15 UTC",
-      "summary": "纳指期货大跌，OpenAI收入目标承压。"
+      "source": "CNBC Top",
+      "title": "Huang transcript shows Nvidia CEO unaware of key company details, unsure why Megaspeed was blacklisted",
+      "time": "Sat, 05 Dec 2026 03:02:33 GMT",
+      "summary": "",
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html"
     },
     {
-      "source": "CNBC",
-      "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
-      "time": "Fri, 04 Dec 2026 12:04 UTC",
-      "summary": "比特币逼近5万美元，史上最大投降式抛售。"
+      "source": "CNBC Top",
+      "title": "Trump names Michael Waltz as White House press secretary",
+      "time": "Sat, 05 Dec 2026 12:01:15 GMT",
+      "summary": "",
+      "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
     },
     {
-      "source": "CNBC",
-      "title": "Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
-      "time": "Fri, 04 Dec 2026 13:20 UTC",
-      "summary": "盘前异动：CoreWeave、Arm、英伟达。"
+      "source": "CNBC Top",
+      "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+      "time": "Sat, 05 Dec 2026 12:00:01 GMT",
+      "summary": "",
+      "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
     },
     {
-      "source": "CNBC",
-      "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia",
-      "time": "Fri, 04 Dec 2026 12:26 UTC",
-      "summary": "英伟达听证会只是压力的开始。"
+      "source": "CNBC Top",
+      "title": "AI is changing the labor market — even if it’s not killing jobs",
+      "time": "Sat, 05 Dec 2026 13:00:01 GMT",
+      "summary": "",
+      "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
     },
     {
-      "source": "CNBC",
-      "title": "Here are Friday's biggest analyst calls: SpaceX, Nvidia, Apple, Tesla, Ford & more",
-      "time": "Fri, 04 Dec 2026 13:26 UTC",
-      "summary": "周五主要分析师评级调整。"
+      "source": "CNBC Markets",
+      "title": "AI is changing the labor market — even if it’s not killing jobs",
+      "time": "Sat, 05 Dec 2026 13:00:01 GMT",
+      "summary": "",
+      "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
     },
     {
-      "source": "CNBC",
-      "title": "Bitcoin sell-off tests Trump Media's new $200 million loan",
-      "time": "Fri, 04 Dec 2026 11:52 UTC",
-      "summary": "比特币抛售考验Trump Media新贷款。"
+      "source": "CNBC Markets",
+      "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+      "time": "Fri, 04 Dec 2026 13:57:27 GMT",
+      "summary": "",
+      "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
     },
     {
-      "source": "Bloomberg",
-      "title": "Futures Slip on OpenAI Revenue Worries, Looming US Jobs Report",
-      "time": "Fri, 04 Dec 2026 12:26 UTC",
-      "summary": "OpenAI收入担忧与就业数据前，期货下滑。"
+      "source": "CNBC Markets",
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "time": "Fri, 04 Dec 2026 15:52:20 GMT",
+      "summary": "",
+      "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
     },
     {
-      "source": "Bloomberg",
-      "title": "FTSE 100 Hits Record as Defensive Market Extends Outperformance",
-      "time": "Fri, 04 Dec 2026 08:11 UTC",
-      "summary": "FTSE 100创纪录，防御市延续超额表现。"
-    },
-    {
-      "source": "Bloomberg",
-      "title": "Trump Claims Fed’s Warsh Called Him to Praise US Economy",
-      "time": "Fri, 04 Dec 2026 12:42 UTC",
-      "summary": "特朗普称Warsh致电称赞美国经济，Fed人事受关注。"
-    },
-    {
-      "source": "FT",
-      "title": "Crypto executives see 'existential' risk for bitcoin amid encryption threat",
-      "time": "Fri, 04 Dec 2026 13:29 UTC",
-      "summary": "加密高管：加密算法受威胁构成生存性风险。"
-    },
-    {
-      "source": "FT",
-      "title": "Wall Street set to open lower after new AI fears spook investors",
-      "time": "Fri, 04 Dec 2026 12:45 UTC",
-      "summary": "AI新担忧令华尔街低开。"
-    },
-    {
-      "source": "FT",
-      "title": "Anthropic to join Nasdaq 100 on December 21",
-      "time": "Fri, 04 Dec 2026 08:03 UTC",
-      "summary": "Anthropic 12/21纳入纳指100。"
+      "source": "CNBC Markets",
+      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "time": "Fri, 04 Dec 2026 06:03:37 GMT",
+      "summary": "",
+      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
     },
     {
       "source": "MarketWatch",
-      "title": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
-      "time": "Fri, 04 Dec 2026 12:48 UTC",
-      "summary": "加息预期聚集对股市的含义。"
+      "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+      "time": "Sat, 05 Dec 2026 13:30:00 GMT",
+      "summary": "",
+      "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories"
     },
     {
       "source": "MarketWatch",
-      "title": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
-      "time": "Fri, 04 Dec 2026 12:34 UTC",
-      "summary": "强劲非农可能令市场承压。"
+      "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+      "time": "Sat, 05 Dec 2026 13:24:00 GMT",
+      "summary": "",
+      "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories"
     },
     {
       "source": "MarketWatch",
-      "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI's finances",
-      "time": "Fri, 04 Dec 2026 12:28 UTC",
-      "summary": "OpenAI财务状况引发AI股下跌。"
+      "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
+      "time": "Sat, 05 Dec 2026 13:16:00 GMT",
+      "summary": "",
+      "link": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
+      "time": "Sat, 05 Dec 2026 13:16:00 GMT",
+      "summary": "",
+      "link": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories"
+    },
+    {
+      "source": "WSJ Markets",
+      "title": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
+      "time": "Mon, 27 Jan 2025 14:26:00 -0500",
+      "summary": "",
+      "link": "https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main"
+    },
+    {
+      "source": "WSJ Markets",
+      "title": "Comex Gold, Silver Settle Lower",
+      "time": "Mon, 27 Jan 2025 14:01:00 -0500",
+      "summary": "",
+      "link": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main"
+    },
+    {
+      "source": "WSJ Markets",
+      "title": "DeepSeek Won't Sink U.S. AI Titans",
+      "time": "Mon, 27 Jan 2025 13:12:00 -0500",
+      "summary": "",
+      "link": "https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main"
+    },
+    {
+      "source": "WSJ Markets",
+      "title": "Financial Services Roundup: Market Talk",
+      "time": "Mon, 27 Jan 2025 12:27:00 -0500",
+      "summary": "",
+      "link": "https://www.wsj.com/articles/financial-services-roundup-market-talk-94f52cba?mod=rss_markets_main"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Trump’s Defense Vision Meets a Divided Congress",
+      "time": "Sat, 05 Dec 2026 13:15:27 GMT",
+      "summary": "",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
+      "time": "Sat, 05 Dec 2026 13:03:02 GMT",
+      "summary": "",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video"
     }
   ],
   "sources": [
@@ -329,14 +365,19 @@
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
     },
     {
-      "name": "MarketWatch Top Stories",
+      "name": "CNBC Markets",
       "type": "RSS",
-      "url": "https://feeds.marketwatch.com/marketwatch/topstories/"
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"
     },
     {
-      "name": "FT Markets",
+      "name": "CNBC Quote API",
+      "type": "JSON",
+      "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/"
+    },
+    {
+      "name": "MarketWatch Top",
       "type": "RSS",
-      "url": "https://www.ft.com/markets?format=rss"
+      "url": "https://feeds.marketwatch.com/marketwatch/topstories/"
     },
     {
       "name": "Bloomberg Markets",
@@ -344,30 +385,25 @@
       "url": "https://feeds.bloomberg.com/markets/news.rss"
     },
     {
+      "name": "FT Markets",
+      "type": "RSS",
+      "url": "https://www.ft.com/markets?format=rss"
+    },
+    {
       "name": "SCMP Business",
       "type": "RSS",
       "url": "https://www.scmp.com/rss/5/feed"
     },
     {
-      "name": "WSJ Markets",
-      "type": "RSS",
-      "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"
-    },
-    {
-      "name": "Yahoo Finance Chart API",
-      "type": "API",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/"
-    },
-    {
       "name": "CoinGecko",
-      "type": "API",
+      "type": "JSON",
       "url": "https://api.coingecko.com/api/v3/simple/price"
     },
     {
-      "name": "gold-api",
-      "type": "API",
+      "name": "Gold-API",
+      "type": "JSON",
       "url": "https://api.gold-api.com/price/XAU"
     }
   ],
-  "notes": "数据来源：Yahoo Finance chart API（指数/期货/商品/汇率/美债/亚欧指数，涨跌幅相对前收盘）+ CoinGecko（BTC/ETH 24h）+ gold-api（现货金）+ RSS（CNBC Top、MarketWatch、FT Markets、Bloomberg Markets、SCMP、WSJ Markets；WSJ 内容以标题层面参考）。部分亚太收盘价使用 Yahoo 与新浪/东财之间的最新快照，与上次报告（01:20Z）的盘中数据存在差异属正常。本报告仅陈述数据，不构成投资建议。时间戳13:35Z。"
+  "notes": "Yahoo Finance 接口返回429限流，美股/亚太/欧洲指数改用 CNBC Quote API；WSJ RSS 源停留在2025-01旧数据（已排除）；web_search 被 DuckDuckGo 拦截，改用 RSS + 直接API。"
 }

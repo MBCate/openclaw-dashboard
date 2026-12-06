@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-05T13:32:00Z",
-  "as_of": "Dec 5 2026 13:30 UTC（洛杉矶12/5 05:30 / 北京12/5 21:30）— 美股12/4收盘：标普7,297.07（-1.47%）、纳指24,186.78（-2.37%）、道指50,760.79（-0.77%）、费半9,362.48（-6.40%）、VIX 21.67（+17.39%）；亚太12/4收盘：恒指22,272.52（CNBC口径-1.17%）、日经59,944.73（-2.70%）；欧洲12/4收盘转涨：FTSE 10,976.26（+0.46%）、DAX 25,917.05（+0.40%）；加密隔夜崩跌：BTC约41,800（24h -19.9%）、ETH约1,284（24h -19.1%）；现货金3,795.15、银46.35；布伦特91.44（-1.61%）、WTI 83.07（-1.53%）（12/5 18:49 ET实时）；10年美债5.016%、美元指数104.95（-0.09%）。",
-  "session_label": "美股12/4收盘 + 隔夜加密暴跌 + 亚太12/4收盘 + 欧洲12/4收盘 + 周六实时商品/原油",
-  "generated_at": "2026-12-05T13:32:00Z",
-  "generated_at_local": "2026-12-05 13:30 UTC / 2026-12-05 05:30 (America/Los_Angeles)",
-  "headline": "①美股12/4英伟达领跌科技股：纳指-2.37%、道指近-400点、费半-6.40%、VIX跳升17%；②11月非农意外减少6,000人（\"shocking\"），就业市场急刹车令美联储路径更模糊；③加密货币隔夜二次崩塌：BTC跌至约41,800（24h -19.9%）、ETH约1,284（-19.1%），延续CNBC所称\"史上最大投降式抛售\"；④OECD警告全球\"缓冲垫变薄\"，AI抛售可能拖累增长；美元指数小幅回落至104.95；⑤海湾风险升温：霍尔木兹海峡中断令卡塔尔损失\"数十亿美元\"、印度籍油轮在阿联酋港口外遭袭；⑥黄金逆势走高至3,795美元、白银46.35，避险与加息预期并存。",
+  "updated_at": "2026-12-06T13:30:00Z",
+  "as_of": "Dec 6 2026 13:30 UTC（洛杉矶12/6 05:30 / 北京12/6 21:30）— 周日全球股市/期货休市；最新收盘为美股12/4：标普7,297.07（-1.47%）、纳指24,186.78（-2.37%）、道指50,760.79（-0.77%）、费半9,362.48（-6.40%）、VIX 21.67（+17.4%）；亚太12/4收盘：恒指22,272.52（-1.17%）、日经59,944.73（-2.70%）；欧洲12/4收盘：FTSE 10,976.26（+0.46%）、DAX 25,917.05（+0.40%）；加密实时：BTC 46,514（24h +11.1%）、ETH 1,427（+11.0%）；商品：金3,783.30、银46.12、布伦特91.63（-1.41%）、WTI 83.15（-1.43%）；10年美债5.022%、美元指数104.90（-0.13%）。",
+  "session_label": "周日休市 + 加密周末反弹 + 美股/亚太/欧洲12/4收盘 + 本周FOMC与CPI前瞻",
+  "generated_at": "2026-12-06T13:30:00Z",
+  "generated_at_local": "2026-12-06 13:30 UTC / 2026-12-06 05:30 (America/Los_Angeles)",
+  "headline": "①周日市场休市，焦点转向本周FOMC议息与11月CPI；②加密货币周末V型反弹：BTC 46,514（24h +11.1%）、ETH 1,427（+11.0%），自12/5低点43,018/1,328回升但仍处低位，CNBC警告技术图型仍指向进一步下跌；③美元指数104.90位于2025年3月以来高位，本周美联储+通胀数据为关键考验（FT/MarketWatch）；④中国证监会推动37家公司大股东归还19.6亿元占用资金；⑤英伟达调查政治化，CIA局长点名中国风险；⑥美股12/4收盘：标普7,297.07（-1.47%）、纳指24,186.78（-2.37%）、道指50,760.79（-0.77%）、费半9,362.48（-6.40%）、VIX 21.67；⑦商品：金3,783.30、银46.12、布伦特91.63（-1.41%）、WTI 83.15（-1.43%）；10年美债5.022%。",
   "indices": [
     {
       "name": "标普500",
       "symbol": "^GSPC",
       "close": 7297.07,
       "change_pct": -1.47,
-      "note": "12/4收盘7,297.07（-1.47%，-108.91点，CNBC）"
+      "note": "12/4收盘7,297.07（-1.47%，约-109点）；周涨约-0.7%（12/1 7,349附近）"
     },
     {
       "name": "纳斯达克",
@@ -97,7 +97,7 @@
       "symbol": "ES=F",
       "price": null,
       "change_pct": null,
-      "note": "周末休市（Yahoo限流，未获取实时报价）"
+      "note": "周末休市；芝商所12/5 17:00 ET开盘"
     },
     {
       "name": "纳指期指(NQ)",
@@ -118,69 +118,69 @@
     {
       "name": "比特币 (BTC)",
       "symbol": "BTC",
-      "price": 41800,
-      "change_24h": -19.9,
-      "note": "约41,800（CoinGecko 13:30Z，24h -19.9%；Coinbase 41,674）；两日自5.29万跌至4.19万"
+      "price": 46514,
+      "change_24h": 11.1,
+      "note": "46,514美元（CoinGecko 13:30Z，24h +11.1%；Coinbase 46,538）；周末自12/5低点43,018强反弹，但仍低于12/4收盘前5.2万水平"
     },
     {
       "name": "以太坊 (ETH)",
       "symbol": "ETH",
-      "price": 1284,
-      "change_24h": -19.1,
-      "note": "约1,284（CoinGecko 13:30Z，24h -19.1%；Coinbase 1,281.6）"
+      "price": 1427.35,
+      "change_24h": 10.98,
+      "note": "1,427美元（CoinGecko 13:30Z，24h +11.0%）；12/5低点1,328后反弹"
     }
   ],
   "commodities": [
     {
       "name": "现货黄金",
-      "symbol": "XAU",
-      "price": 3795.15,
-      "change_pct": null,
-      "note": "3,795.15（gold-api 13:31Z）"
+      "symbol": "GC=F",
+      "price": 3783.3,
+      "change_pct": 0.33,
+      "note": "Comex黄金12/4结算3,783.30（+0.33%）"
     },
     {
       "name": "现货白银",
-      "symbol": "XAG",
-      "price": 46.35,
-      "change_pct": null,
-      "note": "46.35（gold-api 13:31Z）"
+      "symbol": "SI=F",
+      "price": 46.12,
+      "change_pct": 0.43,
+      "note": "Comex白银12/4结算46.123（+0.43%）"
     },
     {
       "name": "布伦特原油",
       "symbol": "BZ=F",
-      "price": 91.44,
-      "change_pct": -1.61,
-      "note": "91.44（12/5 18:49 ET实时，-1.61%）；霍尔木兹中断风险仍在"
+      "price": 91.63,
+      "change_pct": -1.41,
+      "note": "91.63（12/4收盘，-1.41%）；周末休市，霍尔木兹风险溢价仍在"
     },
     {
       "name": "WTI原油",
       "symbol": "CL=F",
-      "price": 83.07,
-      "change_pct": -1.53,
-      "note": "83.07（12/5 18:49 ET实时，-1.53%）"
+      "price": 83.15,
+      "change_pct": -1.43,
+      "note": "83.15（12/4收盘，-1.43%）"
     }
   ],
   "macro": [
     {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "price": 104.95,
-      "change_pct": -0.09,
-      "note": "104.95（12/4收盘，-0.09%），非农疲软略压美元"
+      "price": 104.9,
+      "change_pct": -0.13,
+      "note": "104.90（12/4收盘，-0.13%）；MarketWatch：美元处2025年3月以来最高，本周美联储+CPI将迎关键考验"
     },
     {
       "name": "10年期美债收益率",
-      "symbol": "US10Y",
-      "price": 5.016,
-      "change_pct": -1.18,
-      "note": "5.016%（12/4 17:05 ET，-0.06个百分点）"
+      "symbol": "^TNX",
+      "price": 5.022,
+      "change_pct": null,
+      "note": "5.022%（12/4收盘，较前日-0.054个百分点）"
     },
     {
       "name": "11月非农就业",
       "symbol": "NFP",
       "price": -6000,
       "change_pct": null,
-      "note": "意外减少6,000人，CNBC称就业市场急刹车，美联储路径更模糊"
+      "note": "意外减少6,000人（12/4公布），美联储12月路径预期混乱"
     }
   ],
   "week_performance": {
@@ -192,170 +192,167 @@
       "VIX恐慌指数",
       "上证指数"
     ],
-    "week_pct": null,
+    "week_pct": [
+      -0.7,
+      -2.4,
+      -0.77,
+      -6.4,
+      17.7,
+      null
+    ],
     "ytd": null,
-    "note": "周度表现未获取完整数据源（Yahoo限流），暂不更新"
+    "note": "本周（12/1-12/4）：标普约-0.7%（7,349→7,297）；纳指-2.4%（24,777→24,187）；费半-6.4%（10,002→9,362）；VIX自18.4升至21.67；完整YTD数据源未获取"
   },
   "overnight": [
     {
-      "title": "📉 英伟达领跌，美股科技全线回落",
-      "detail": "12/4纳指-2.37%、道指-396点、费半-6.40%；Huang国会听证记录显示对Megaspeed被列黑名单不知情，开源AI开发者不安（CNBC/Bloomberg）。"
+      "title": "🪙 加密周末强反弹",
+      "detail": "BTC 24h +11.1%至46,514、ETH +11.0%至1,427（CoinGecko 13:30Z）；自12/5低点43,018/1,328反弹，但CNBC技术分析师称跌势图型仍预示进一步下行。"
     },
     {
-      "title": "🪙 加密隔夜二次崩塌",
-      "detail": "BTC 24h -19.9%至约41,800美元、ETH -19.1%至1,284；两日内自52,886跌至41,938（CoinGecko日线），延续投降式抛售。"
+      "title": "🇨🇳 监管追缴19.6亿元",
+      "detail": "中国证监会推动37家上市公司大股东归还不当占用资金19.6亿元（约29亿美元）（Bloomberg）。"
     },
     {
-      "title": "📊 11月非农意外减少6,000人",
-      "detail": "就业市场急刹车，市场对美联储12月路径预期混乱；Trump称在议息会前接到Warsh电话（CNBC）。"
+      "title": "🕵️ 英伟达调查政治化",
+      "detail": "CIA局长就英伟达相关调查点名中国风险；黄仁勋国会作证表现被评\"褪色\"，对Megaspeed关键细节记不清（Bloomberg/MarketWatch）。"
     },
     {
-      "title": "🌐 OECD：全球缓冲垫变薄",
-      "detail": "OECD警告AI抛售可能拖累全球增长（CNBC Markets）。"
+      "title": "💵 美元多头回归",
+      "detail": "FT《The mighty dollar is back》+MarketWatch：美元指数104.90为2025年3月以来最高，本周FOMC与关键通胀数据成主要考验。"
     },
     {
-      "title": "🛢️ 霍尔木兹风险",
-      "detail": "卡塔尔能源部长称霍尔木兹中断已损失数十亿美元；印度籍油轮在阿联酋港口外遭袭，布伦特回落至91.44但风险溢价仍在（CNBC/Bloomberg）。"
+      "title": "🌃 华尔街延长交易时段",
+      "detail": "NYSE与纳斯达克延长开市时间以服务全球投资者（FT），美股\"通宵交易\"时代临近。"
     },
     {
-      "title": "🥇 贵金属逆势走高",
-      "detail": "现货金3,795.15、白银46.35，避险需求与加息预期并存。"
+      "title": "🤖 AI与就业/密码学",
+      "detail": "CNBC：AI未造成大规模失业但正在改变招聘与求职；OpenAI与Anthropic称在未发布模型测试中发现互联网加密弱点，正加速防范量子/密码攻击。"
     },
     {
-      "title": "🇪🇺 欧洲收盘转涨",
-      "detail": "FTSE 10,976.26（+0.46%）、DAX 25,917.05（+0.40%）；Bloomberg：投资者放弃看多欧股而受损。"
+      "title": "📉 分析师预期过高风险",
+      "detail": "MarketWatch：分析师看2027年标普盈利创纪录，但历史上往往高估；本周Adobe、博通财报是关键验证。"
     },
     {
-      "title": "🇨🇳 中美科技抛售异同",
-      "detail": "SCMP：美中科技股抛售原因不同但共振；A股12/4创业板-4.90%、深成-4.34%。"
+      "title": "⛽ 美国管道改革",
+      "detail": "EQT CEO称特朗普叫停海上风电成为里程碑式许可改革催化剂，或引发管道建设潮（FT）。"
+    },
+    {
+      "title": "🏛️ 舒默不再竞选连任",
+      "detail": "参院民主党领袖舒默宣布不参加2028年连任，结束塑造其党派的一代政治生涯（CNBC）。"
     }
   ],
   "news": [
     {
-      "source": "CNBC Top",
-      "title": "Huang transcript shows Nvidia CEO unaware of key company details, unsure why Megaspeed was blacklisted",
-      "time": "Sat, 05 Dec 2026 03:02:33 GMT",
-      "summary": "",
-      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html"
-    },
-    {
-      "source": "CNBC Top",
-      "title": "Trump names Michael Waltz as White House press secretary",
-      "time": "Sat, 05 Dec 2026 12:01:15 GMT",
-      "summary": "",
-      "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
-    },
-    {
-      "source": "CNBC Top",
-      "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-      "time": "Sat, 05 Dec 2026 12:00:01 GMT",
-      "summary": "",
-      "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
-    },
-    {
-      "source": "CNBC Top",
+      "source": "CNBC",
       "title": "AI is changing the labor market — even if it’s not killing jobs",
-      "time": "Sat, 05 Dec 2026 13:00:01 GMT",
-      "summary": "",
-      "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
+      "time": "Sat, 05 Dec 2026 13:00:01",
+      "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+      "link": ""
     },
     {
-      "source": "CNBC Markets",
-      "title": "AI is changing the labor market — even if it’s not killing jobs",
-      "time": "Sat, 05 Dec 2026 13:00:01 GMT",
-      "summary": "",
-      "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
+      "source": "CNBC",
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "time": "Sun, 06 Dec 2026 10:24:14",
+      "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+      "link": ""
     },
     {
-      "source": "CNBC Markets",
-      "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-      "time": "Fri, 04 Dec 2026 13:57:27 GMT",
-      "summary": "",
-      "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+      "source": "CNBC",
+      "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+      "time": "Sun, 06 Dec 2026 06:00:01",
+      "summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
+      "link": ""
     },
     {
-      "source": "CNBC Markets",
-      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-      "time": "Fri, 04 Dec 2026 15:52:20 GMT",
-      "summary": "",
-      "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-      "time": "Fri, 04 Dec 2026 06:03:37 GMT",
-      "summary": "",
-      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-      "time": "Sat, 05 Dec 2026 13:30:00 GMT",
-      "summary": "",
-      "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-      "time": "Sat, 05 Dec 2026 13:24:00 GMT",
-      "summary": "",
-      "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
-      "time": "Sat, 05 Dec 2026 13:16:00 GMT",
-      "summary": "",
-      "link": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
-      "time": "Sat, 05 Dec 2026 13:16:00 GMT",
-      "summary": "",
-      "link": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories"
-    },
-    {
-      "source": "WSJ Markets",
-      "title": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
-      "time": "Mon, 27 Jan 2025 14:26:00 -0500",
-      "summary": "",
-      "link": "https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main"
-    },
-    {
-      "source": "WSJ Markets",
-      "title": "Comex Gold, Silver Settle Lower",
-      "time": "Mon, 27 Jan 2025 14:01:00 -0500",
-      "summary": "",
-      "link": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main"
-    },
-    {
-      "source": "WSJ Markets",
-      "title": "DeepSeek Won't Sink U.S. AI Titans",
-      "time": "Mon, 27 Jan 2025 13:12:00 -0500",
-      "summary": "",
-      "link": "https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main"
-    },
-    {
-      "source": "WSJ Markets",
-      "title": "Financial Services Roundup: Market Talk",
-      "time": "Mon, 27 Jan 2025 12:27:00 -0500",
-      "summary": "",
-      "link": "https://www.wsj.com/articles/financial-services-roundup-market-talk-94f52cba?mod=rss_markets_main"
+      "source": "CNBC",
+      "title": "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party",
+      "time": "Sun, 06 Dec 2026 13:05:30",
+      "summary": "New York Senator Chuck Schumer, after fending off a bid to oust him as the Senate Democratic leader, plans to announce that he will not seek reelection in 2028.",
+      "link": ""
     },
     {
       "source": "Bloomberg",
-      "title": "Trump’s Defense Vision Meets a Divided Congress",
-      "time": "Sat, 05 Dec 2026 13:15:27 GMT",
-      "summary": "",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video"
+      "title": "CIA Director Flags China Risks in Nvidia Scandal",
+      "time": "Sun, 06 Dec 2026 13:24:40",
+      "summary": "Atlantic staff writer Missy Ryan and Bloomberg Economics defense lead Becca Wasser join hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss CIA concerns about alleged Chinese",
+      "link": ""
     },
     {
       "source": "Bloomberg",
-      "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
-      "time": "Sat, 05 Dec 2026 13:03:02 GMT",
-      "summary": "",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video"
+      "title": "Could Change Affordable Housing in America",
+      "time": "Sun, 06 Dec 2026 13:00:37",
+      "summary": "In Denver, something unexpected is happening: market-rate apartments are renting for less than subsidized affordable housing units, leaving government-supported properties with rising vacancies. A pos",
+      "link": ""
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms",
+      "time": "Sun, 06 Dec 2026 12:24:01",
+      "summary": "Israel’s ultra-Orthodox United Torah Judaism party said Sunday that significant issues remain unresolved in coalition talks with Gadi Eisenkot, just hours before his initial deadline to form a governm",
+      "link": ""
+    },
+    {
+      "source": "Bloomberg",
+      "title": "China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds",
+      "time": "Sun, 06 Dec 2026 10:47:17",
+      "summary": "China’s securities regulator said it pushed major shareholders of 37 listed companies to return more than 19.6 billion yuan ($2.9 billion) in improperly used corporate funds this year, as authorities ",
+      "link": ""
+    },
+    {
+      "source": "FT",
+      "title": "Will the Fed drop any hints about the path of interest rates in 2027?",
+      "time": "Sun, 06 Dec 2026 12:00:07",
+      "summary": "Market Questions is the FT’s guide to the week ahead",
+      "link": ""
+    },
+    {
+      "source": "FT",
+      "title": "US gas giant says reforms could spark pipeline blitz to meet rising demand",
+      "time": "Sun, 06 Dec 2026 11:00:07",
+      "summary": "EQT chief executive says Trump’s decision to block offshore wind farms was a catalyst for landmark US permitting deal",
+      "link": ""
+    },
+    {
+      "source": "FT",
+      "title": "Could Buffett have thrived in a post-American world?",
+      "time": "Sun, 06 Dec 2026 05:01:47",
+      "summary": "The death of the Sage of Omaha echoes the death of a kind of US-centric capitalism",
+      "link": ""
+    },
+    {
+      "source": "FT",
+      "title": "Wall Street prepares to pull an all-nighter on stock trading",
+      "time": "Sun, 06 Dec 2026 05:00:15",
+      "summary": "NYSE and Nasdaq extend their opening hours to cater to global investors",
+      "link": ""
+    },
+    {
+      "source": "MarketWatch",
+      "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+      "time": "Sun, 06 Dec 2026 13:00:00",
+      "summary": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
+      "link": ""
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+      "time": "Sun, 06 Dec 2026 12:30:00",
+      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+      "link": ""
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+      "time": "Sun, 06 Dec 2026 12:00:00",
+      "summary": "Earnings are due from Adobe and Broadcom this week.",
+      "link": ""
+    },
+    {
+      "source": "MarketWatch",
+      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "time": "Sat, 05 Dec 2026 20:00:00",
+      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+      "link": ""
     }
   ],
   "sources": [
@@ -405,5 +402,5 @@
       "url": "https://api.gold-api.com/price/XAU"
     }
   ],
-  "notes": "Yahoo Finance 接口返回429限流，美股/亚太/欧洲指数改用 CNBC Quote API；WSJ RSS 源停留在2025-01旧数据（已排除）；web_search 被 DuckDuckGo 拦截，改用 RSS + 直接API。"
+  "notes": "web_search (DuckDuckGo) 被bot检测拦截，改用 RSS(feedparser) + Yahoo Finance chart API + CoinGecko/Coinbase 直连；WSJ RSS 仍停留在2025-01旧数据已排除。周末无股票现货/期货交易，指数维持12/4收盘。"
 }

@@ -1,0 +1,404 @@
+{
+ "updated_at": "2026-12-08T13:31:00Z",
+ "as_of": "Dec 8 2026 13:31 UTC（洛杉矶12/8 05:31 / 北京12/8 21:31）— 美股12/7收盘：标普7,222.54（-1.53%）、纳指23,826.04（-2.67%）、道指50,420.61（-0.79%）、费半8,991.85（-4.74%）、VIX 22.22；NVDA 130.87（12/7收）；12/8盘前反弹：ES 7,256.0（-2.15% vs 12/7结算序列）、NQ 26,648.5、YM 50,545；亚太12/8收盘：上证3,639.60（-0.77%）、深证10,768.18（-2.66%）、创业板2,335.84（+1.51%）、恒指22,552.78（-1.09%）、日经60,012.33（-1.02%）；商品：布伦特90.90（-2.19%）、WTI 82.55（-2.15%）、现货金3,760、银45.39；美元指数104.86、10年美债5.004%；加密：BTC 47,433（+1.86%）、ETH 1,444.47（-0.97%）。",
+ "session_label": "12/8 晚间国际：美股12/7重挫后盘前反弹（NVDA领涨）+ FOMC明日开幕 + 亚太分化（创业板逆势涨）",
+ "generated_at": "2026-12-08T13:31:00Z",
+ "generated_at_local": "2026-12-08 13:31 UTC / 洛杉矶 12-08 05:31 / 北京 12-08 21:31",
+ "headline": "①美股12/7收跌：标普-1.53%、纳指-2.67%、道指-0.79%、费半-4.74%，NVDA收130.87；②12/8盘前反弹：Bloomberg/FT均报道英伟达领涨结束四连跌，ES/NQ分别回升至7,256/26,648；③英伟达政治风暴：CNBC称特朗普此前曾面临最高1.04亿美元Nvidia相关股票亏损后才推动黄仁勋复职，黄仁勋周四将在机密场合受质询；④FOMC 12/9-10：CNBC调查显示12月加息后通胀担忧指向明春前再加息，Warsh要求更开放讨论；⑤亚太12/8：上证3,639.60（-0.77%）、深证-2.66%、创业板+1.51%逆势反弹、恒指-1.09%、日经60,012（-1.02%）；⑥商品：油价续跌约2%（Brent 90.90、WTI 82.55），Chevron CEO称油市脆弱；FT讨论黄金作为'反机器人交易'，现货金3,760；⑦加密：BTC 47,433（+1.86%）、ETH 1,444（-0.97%）；⑧其他：德国AfD赢得首个州长职位、英国16岁以下社媒禁令2027年5月生效、巴西首发熊猫债。",
+ "indices": [
+  {
+   "name": "标普500",
+   "symbol": "^GSPC",
+   "close": 7222.54,
+   "change_pct": -1.66,
+   "note": "12/7收盘7,222.54（-1.53% vs 12/4收盘7,344.73序列）"
+  },
+  {
+   "name": "纳斯达克",
+   "symbol": "^IXIC",
+   "close": 23826.04,
+   "change_pct": -2.67,
+   "note": "12/7收盘23,826.04（-2.67%），科技股连续第二日抛售"
+  },
+  {
+   "name": "道指",
+   "symbol": "^DJI",
+   "close": 50420.61,
+   "change_pct": -0.79,
+   "note": "12/7收盘50,420.61（-0.79%）"
+  },
+  {
+   "name": "费城半导体指数",
+   "symbol": "^SOX",
+   "close": 8991.85,
+   "change_pct": -4.73,
+   "note": "12/7收盘8,991.85（-4.74%），AI链重挫"
+  },
+  {
+   "name": "英伟达",
+   "symbol": "NVDA",
+   "close": 130.87,
+   "change_pct": -14.21,
+   "note": "12/7收盘130.87（-14.2% vs 12/4序列152.55），季报延期；12/8盘前反弹"
+  },
+  {
+   "name": "VIX恐慌指数",
+   "symbol": "^VIX",
+   "close": 22.22,
+   "change_pct": 20.89,
+   "note": "22.22（12/8 13:25Z实时，vs 12/4 18.38，+20.9%）"
+  },
+  {
+   "name": "上证指数",
+   "symbol": "000001.SS",
+   "close": 3639.6,
+   "change_pct": -0.77,
+   "note": "12/8收盘3,639.60（-0.77%），当日高开后回落"
+  },
+  {
+   "name": "深证成指",
+   "symbol": "399001.SZ",
+   "close": 10768.18,
+   "change_pct": -2.66,
+   "note": "12/8收盘10,768.18（-2.66%）"
+  },
+  {
+   "name": "创业板指",
+   "symbol": "399006.SZ",
+   "close": 2335.84,
+   "change_pct": 1.51,
+   "note": "12/8收盘2,335.84（+1.51% vs 12/7 2,301.07），逆势反弹"
+  },
+  {
+   "name": "恒生指数",
+   "symbol": "^HSI",
+   "close": 22552.78,
+   "change_pct": -1.09,
+   "note": "12/8收盘22,552.78（-1.09%）"
+  },
+  {
+   "name": "日经225",
+   "symbol": "^N225",
+   "close": 60012.33,
+   "change_pct": -1.02,
+   "note": "12/8收盘60,012.33（-1.02%），守住6万关口"
+  }
+ ],
+ "futures": [
+  {
+   "name": "标普500期指(ES)",
+   "symbol": "ES=F",
+   "price": 7256.0,
+   "change_pct": -2.15,
+   "note": "12/8 13:20Z 7,256.0（-2.15% vs 12/7结算序列7,415.5）"
+  },
+  {
+   "name": "纳指期指(NQ)",
+   "symbol": "NQ=F",
+   "price": 26648.5,
+   "change_pct": -3.64,
+   "note": "12/8 13:20Z 26,648.5（-3.65%）"
+  },
+  {
+   "name": "道指期指(YM)",
+   "symbol": "YM=F",
+   "price": 50545.0,
+   "change_pct": -1.35,
+   "note": "12/8 13:20Z 50,545（-1.35%）"
+  }
+ ],
+ "crypto": [
+  {
+   "name": "比特币 (BTC)",
+   "symbol": "BTC",
+   "price": 47433,
+   "change_24h": 1.86,
+   "note": "47,433美元（CoinGecko 13:30Z，24h +1.86%）"
+  },
+  {
+   "name": "以太坊 (ETH)",
+   "symbol": "ETH",
+   "price": 1444.47,
+   "change_24h": -0.97,
+   "note": "1,444.47美元（24h -0.97%）"
+  }
+ ],
+ "commodities": [
+  {
+   "name": "现货黄金",
+   "symbol": "XAU",
+   "price": 3760.0,
+   "change_pct": null,
+   "note": "gold-api现货3,760（13:30Z）；Comex GC 3,791.7（+0.55% vs 3,770.9）"
+  },
+  {
+   "name": "现货白银",
+   "symbol": "SI=F",
+   "price": 45.39,
+   "change_pct": -1.17,
+   "note": "Comex白银45.39（-1.17%）"
+  },
+  {
+   "name": "布伦特原油",
+   "symbol": "BZ=F",
+   "price": 90.9,
+   "change_pct": -2.19,
+   "note": "90.90（-2.19%）；Chevron CEO：油市仍非常脆弱"
+  },
+  {
+   "name": "WTI原油",
+   "symbol": "CL=F",
+   "price": 82.55,
+   "change_pct": -2.15,
+   "note": "82.55（-2.15%）"
+  }
+ ],
+ "macro": [
+  {
+   "name": "美元指数",
+   "symbol": "DX-Y.NYB",
+   "price": 104.855,
+   "change_pct": -0.18,
+   "note": "104.86（13:20Z，-0.18%），FOMC前高位震荡"
+  },
+  {
+   "name": "10年期美债收益率",
+   "symbol": "^TNX",
+   "price": 5.004,
+   "change_pct": null,
+   "note": "5.004%（12/7收盘）"
+  }
+ ],
+ "week_performance": {
+  "index": [
+   "标普500",
+   "纳斯达克",
+   "道指",
+   "费城半导体指数",
+   "VIX恐慌指数"
+  ],
+  "week_pct": [
+   -1.66,
+   -2.67,
+   -0.79,
+   -4.73,
+   20.89
+  ],
+  "ytd": null,
+  "note": "本周至今（vs 12/4收盘）：标普-1.5%、纳指-2.7%、费半-4.7%、VIX 18.38→22.22"
+ },
+ "overnight": [
+  {
+   "title": "🇺🇸 12/8盘前反弹：英伟达领涨",
+   "detail": "Bloomberg：US Stock Futures Rise as Nvidia Gains After Four-Day Rout；FT：US tech stocks set to rise after Nvidia sparks sell-off；ES +0.4%、NQ +0.6%较12/7收盘，但较12/4仍低约2%。"
+  },
+  {
+   "title": "⚡ 英伟达政治风暴持续",
+   "detail": "CNBC：特朗普在帮助黄仁勋复职前曾面临最多1.04亿美元英伟达相关股票亏损；黄仁勋周四将在机密场合（classified setting）再受质询（MarketWatch）；分析师称NVDA已成“政治目标”。"
+  },
+  {
+   "title": "🏦 FOMC（12/9-10）为本周核心",
+   "detail": "CNBC：美联储调查显示12月加息后，通胀担忧指向明年春季前再加一次；Kevin Warsh希望美联储闭门讨论更开放；11月非农-6,000仍令路径混乱。"
+  },
+  {
+   "title": "🇨🇳 A股12/8：创业板逆势收涨",
+   "detail": "上证3,639.60（-0.77%）、深证10,768.18（-2.66%）、创业板2,335.84（+1.51%），分化明显，AI硬件承压但成长股午后修复。"
+  },
+  {
+   "title": "🌏 亚太：恒指、日经收跌",
+   "detail": "恒指22,552.78（-1.09%）；日经60,012.33（-1.02%），守住6万点。"
+  },
+  {
+   "title": "🛢 原油再跌约2%",
+   "detail": "布伦特90.90（-2.19%）、WTI 82.55（-2.15%）；Bloomberg：Chevron CEO称油市“仍非常脆弱”；欧洲汽油利润转负挤压炼厂。"
+  },
+  {
+   "title": "🥇 黄金成“反机器人交易”",
+   "detail": "FT：Gold, the anti-robot trade?——AI交易的避险讨论升温；现货3,760，Comex期金3,791.7（+0.55%）。"
+  },
+  {
+   "title": "🪙 加密",
+   "detail": "BTC 47,433（+1.86%）、ETH 1,444.47（-0.97%）；比特币波动率仍处高位。"
+  },
+  {
+   "title": "🌍 其他",
+   "detail": "德国AfD赢得首个州长职位（二战后首次，SCMP）；英国16岁以下社媒禁令2027年5月生效；巴西发行首只熊猫债（Bloomberg）。"
+  }
+ ],
+ "news": [
+  {
+   "source": "CNBC Top News",
+   "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+   "time": "Tue, 08 Dec 2026 11:53:36 GMT",
+   "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
+   "link": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"
+  },
+  {
+   "source": "CNBC Top News",
+   "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+   "time": "Tue, 08 Dec 2026 12:00:01 GMT",
+   "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
+   "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+  },
+  {
+   "source": "CNBC Top News",
+   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "time": "Tue, 08 Dec 2026 12:35:41 GMT",
+   "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+   "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+  },
+  {
+   "source": "CNBC Top News",
+   "title": "Stocks making the biggest moves Tuesday: Uber, Johnson & Johnson, Tesla, Comcast & more",
+   "time": "Tue, 08 Dec 2026 13:14:38 GMT",
+   "summary": "Follow along as CNBC covers the biggest stock moves of the day.",
+   "link": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html"
+  },
+  {
+   "source": "CNBC Top News",
+   "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+   "time": "Tue, 08 Dec 2026 12:37:25 GMT",
+   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
+  },
+  {
+   "source": "CNBC Top News",
+   "title": "AI agents are disrupting the travel industry. Guggenheim says they could boost this stock",
+   "time": "Tue, 08 Dec 2026 13:04:58 GMT",
+   "summary": "Guggenheim initiated Booking Holdings at buy with a $195 target, arguing its supply, brand strength and AI partnerships can help offset agent risk.",
+   "link": "https://www.cnbc.com/2026/12/08/booking-holdings-guggenheim-ai-travel.html"
+  },
+  {
+   "source": "CNBC Markets",
+   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "time": "Tue, 08 Dec 2026 12:35:41 GMT",
+   "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+   "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+  },
+  {
+   "source": "CNBC Markets",
+   "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+   "time": "Tue, 08 Dec 2026 12:37:25 GMT",
+   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
+  },
+  {
+   "source": "CNBC Markets",
+   "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+   "time": "Mon, 07 Dec 2026 00:52:54 GMT",
+   "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
+   "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html"
+  },
+  {
+   "source": "CNBC Markets",
+   "title": "AI is changing the labor market — even if it’s not killing jobs",
+   "time": "Sun, 06 Dec 2026 15:06:45 GMT",
+   "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+   "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
+  },
+  {
+   "source": "CNBC Markets",
+   "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+   "time": "Fri, 04 Dec 2026 13:57:27 GMT",
+   "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+   "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+  },
+  {
+   "source": "CNBC Markets",
+   "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+   "time": "Fri, 04 Dec 2026 15:52:20 GMT",
+   "summary": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
+   "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+  },
+  {
+   "source": "Bloomberg Markets",
+   "title": "Chevron CEO Says Oil Market ‘Remains Very Fragile’",
+   "time": "Tue, 08 Dec 2026 13:23:36 GMT",
+   "summary": "Chevron CEO Mike Wirth says the oil industry is seeing “some relief” on diesel and gasoline. He sees the overall market as “more balanced than it was earlier in the year, but it re",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-08/chevron-ceo-says-oil-market-remains-very-fragile-video"
+  },
+  {
+   "source": "Bloomberg Markets",
+   "title": "Europe Gasoline Margin Turns Negative, Squeezing Refiner Profits",
+   "time": "Tue, 08 Dec 2026 13:16:19 GMT",
+   "summary": "Gasoline fell below the cost of crude in Europe, a sharp downward move that pressurizes refiners’ production and could ultimately threaten oil demand.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/europe-gasoline-margin-turns-negative-squeezing-refiner-profits"
+  },
+  {
+   "source": "Bloomberg Markets",
+   "title": "Chinese Developer CR Land Seeks Up to $3 Billion in Rights Issue",
+   "time": "Tue, 08 Dec 2026 13:11:42 GMT",
+   "summary": "China Resources Land Ltd., a state-backed Chinese real estate developer, is seeking to raise as much as HK$23.34 billion ($2.98 billion) through a rights issue to fund property dev",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/chinese-developer-cr-land-seeks-up-to-3-billion-in-rights-issue"
+  },
+  {
+   "source": "Bloomberg Markets",
+   "title": "AutoZone Delivers Strongest Beat Since 2024 as Gas Prices Fall",
+   "time": "Tue, 08 Dec 2026 13:11:32 GMT",
+   "summary": "AutoZone Inc. delivered the strongest earnings beat in two years as softening gasoline prices eased pressure on budget-conscious consumers.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/autozone-delivers-strongest-beat-since-2024-as-gas-prices-fall"
+  },
+  {
+   "source": "Bloomberg Markets",
+   "title": "US Stock Futures Rise as Nvidia Gains After Four-Day Rout",
+   "time": "Tue, 08 Dec 2026 12:57:29 GMT",
+   "summary": "US stock futures gained on Tuesday as Nvidia Corp. shares moved higher after four days of losses, with all eyes on the Federal Reserve meeting on Wednesday.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout"
+  },
+  {
+   "source": "Bloomberg Markets",
+   "title": "Brazil Unveils Debut Panda Bond as Lula Bolsters China Ties",
+   "time": "Tue, 08 Dec 2026 06:55:08 GMT",
+   "summary": "Brazil revealed plans for its inaugural panda bond in China’s domestic debt market as it looks to deepen financial ties with its largest trading partner.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/brazil-unveils-debut-panda-bond-domestic-debt-market-lula-strengthens-china-links"
+  }
+ ],
+ "sources": [
+  {
+   "name": "CNBC Top News",
+   "type": "RSS",
+   "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
+  },
+  {
+   "name": "CNBC Markets",
+   "type": "RSS",
+   "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"
+  },
+  {
+   "name": "Bloomberg Markets",
+   "type": "RSS",
+   "url": "https://feeds.bloomberg.com/markets/news.rss"
+  },
+  {
+   "name": "FT Markets",
+   "type": "RSS",
+   "url": "https://www.ft.com/markets?format=rss"
+  },
+  {
+   "name": "SCMP Business",
+   "type": "RSS",
+   "url": "https://www.scmp.com/rss/5/feed"
+  },
+  {
+   "name": "MarketWatch Top",
+   "type": "RSS",
+   "url": "https://feeds.marketwatch.com/marketwatch/topstories/"
+  },
+  {
+   "name": "Yahoo Finance Chart API",
+   "type": "JSON",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/"
+  },
+  {
+   "name": "CoinGecko",
+   "type": "JSON",
+   "url": "https://api.coingecko.com/api/v3/simple/price"
+  },
+  {
+   "name": "Gold-API",
+   "type": "JSON",
+   "url": "https://api.gold-api.com/price/XAU"
+  }
+ ],
+ "notes": "web_search(DuckDuckGo)返回验证挑战，Yahoo query1 出现HTTP 429，改用 query2.finance.yahoo.com chart API v8（串行限速）+ RSS(CNBC/Bloomberg/FT/MarketWatch/SCMP) + CoinGecko + gold-api。口径说明：index的change_pct按vs 12/4收盘序列计算（上周五基准），futures按vs 12/7结算序列；A股/港股/日经为12/8实际收盘；美股现货为12/7收盘；VIX为12/8实时。"
+}

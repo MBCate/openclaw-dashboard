@@ -1,129 +1,141 @@
 {
   "date": "2026-12-09",
-  "time": "noon",
-  "fetched_at": "2026-12-09T03:35:22Z",
+  "time": "close",
+  "fetched_at": "2026-12-09T07:06:15Z",
   "indices": {
     "上证指数": {
       "code": "000001",
-      "price": 3618.89,
-      "change": -20.7,
-      "change_pct": -0.57
+      "price": 3635.07,
+      "change": -4.52,
+      "change_pct": -0.12,
+      "turnover_yi": 6859.2
     },
     "深证成指": {
       "code": "399001",
-      "price": 10618.93,
-      "change": -149.25,
-      "change_pct": -1.39
+      "price": 10667.45,
+      "change": -100.73,
+      "change_pct": -0.94,
+      "turnover_yi": 7359.1
     },
     "创业板指": {
       "code": "399006",
-      "price": 2293.57,
-      "change": -42.27,
-      "change_pct": -1.81
+      "price": 2304.29,
+      "change": -31.55,
+      "change_pct": -1.35,
+      "turnover_yi": 3247.6
     },
     "沪深300": {
       "code": "000300",
-      "price": 3986.28,
-      "change": -27.56,
-      "change_pct": -0.69
+      "price": 3995.85,
+      "change": -17.99,
+      "change_pct": -0.45,
+      "turnover_yi": 3628.3
     },
     "上证50": {
       "code": "000016",
-      "price": 2816.32,
-      "change": -4.06,
-      "change_pct": -0.14
+      "price": 2823.69,
+      "change": 3.31,
+      "change_pct": 0.12,
+      "turnover_yi": 1204.4
     },
     "中证500": {
       "code": "000905",
-      "price": 6444.6,
-      "change": -78.79,
-      "change_pct": -1.21
+      "price": 6494.16,
+      "change": -29.23,
+      "change_pct": -0.45,
+      "turnover_yi": 2623.7
     },
     "科创50": {
       "code": "000688",
-      "price": 1367.63,
-      "change": 1.47,
-      "change_pct": 0.11
+      "price": 1381.0,
+      "change": 14.84,
+      "change_pct": 1.09,
+      "turnover_yi": 997.5
     },
     "中证1000": {
       "code": "000852",
-      "price": 6069.15,
-      "change": -105.91,
-      "change_pct": -1.72
+      "price": 6115.92,
+      "change": -59.14,
+      "change_pct": -0.96,
+      "turnover_yi": 2748.5
     }
+  },
+  "breadth": {
+    "up": 1009,
+    "down": 4186,
+    "flat": 104
   },
   "hang_seng": {
     "name": "恒生指数",
-    "price": 22333.45,
-    "change": -219.33,
-    "change_pct": -0.97,
+    "price": 22416.3,
+    "change": -136.48,
+    "change_pct": -0.61,
     "time": ""
   },
   "sectors": {
     "top5": [
       {
+        "name": "自然景区",
+        "change_pct": 2.86,
+        "turnover": 28.9
+      },
+      {
         "name": "院线",
-        "change_pct": 4.36,
-        "turnover": 9.33
+        "change_pct": 2.69,
+        "turnover": 13.3
       },
       {
         "name": "林业Ⅲ",
-        "change_pct": 1.77,
-        "turnover": 16.84
+        "change_pct": 2.1,
+        "turnover": 20.5
       },
       {
         "name": "林业Ⅱ",
-        "change_pct": 1.77,
-        "turnover": 16.84
+        "change_pct": 2.1,
+        "turnover": 20.5
       },
       {
-        "name": "餐饮",
-        "change_pct": 1.33,
-        "turnover": 2.38
-      },
-      {
-        "name": "自然景区",
-        "change_pct": 1.23,
-        "turnover": 18.97
+        "name": "酒店",
+        "change_pct": 1.79,
+        "turnover": 10.6
       }
     ],
     "bottom5": [
       {
-        "name": "水泥制造",
-        "change_pct": -1.04,
-        "turnover": 11.2
+        "name": "工程机械",
+        "change_pct": -0.52,
+        "turnover": 75.0
       },
       {
-        "name": "煤化工",
-        "change_pct": -1.02,
-        "turnover": 16.0
+        "name": "农用机械",
+        "change_pct": -0.53,
+        "turnover": 4.6
       },
       {
-        "name": "生猪养殖",
-        "change_pct": -1.02,
-        "turnover": 23.21
+        "name": "板材",
+        "change_pct": -0.54,
+        "turnover": 21.7
       },
       {
-        "name": "教育出版",
-        "change_pct": -1.01,
-        "turnover": 9.15
+        "name": "电子化学品Ⅲ",
+        "change_pct": -0.54,
+        "turnover": 153.2
       },
       {
-        "name": "国际工程",
-        "change_pct": -1.01,
-        "turnover": 1.8
+        "name": "电子化学品Ⅱ",
+        "change_pct": -0.54,
+        "turnover": 153.2
       }
     ],
     "count": 100,
     "source": "eastmoney"
   },
+  "southbound": [],
   "northbound": {
     "date": null,
     "net": 0.0,
     "items": [],
     "note": "沪深港通北向资金自2024-08起停止实时披露"
   },
-  "southbound": [],
-  "breadth": {},
-  "note": "数据源: 东方财富 push2(跟随302到 push2delay) 指数/行业板块/涨跌家数/恒指。北向资金已停止实时披露。 部分接口异常: breadth: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2&secids=1.000001,0.399001&fields=f104,f105,f106"
+  "note": "数据源: 东方财富 push2 (指数/行业板块/涨跌家数/恒指)。北向资金已停止实时披露。"
 }

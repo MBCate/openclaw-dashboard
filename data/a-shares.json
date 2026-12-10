@@ -1,57 +1,113 @@
 {
   "date": "2026-12-10",
-  "time": "noon",
-  "fetched_at": "2026-12-10T04:32:03Z",
+  "time": "close",
+  "fetched_at": "2026-12-10T07:05:38Z",
   "indices": {
     "上证指数": {
       "code": "000001",
-      "price": 3673.08,
-      "change": 38.01,
-      "change_pct": 1.05,
-      "turnover_yi": null
+      "price": 3654.22,
+      "prev_close": 3639.59,
+      "change": 14.63,
+      "change_pct": 0.4,
+      "open": 3641.9,
+      "high": 3679.25,
+      "low": 3628.2,
+      "quote_time": "2026-12-10 14:49"
     },
     "深证成指": {
       "code": "399001",
-      "price": 10917.48,
-      "change": 250.03,
-      "change_pct": 2.34,
-      "turnover_yi": null
+      "price": 10799.7,
+      "prev_close": 10768.2,
+      "change": 31.5,
+      "change_pct": 0.29,
+      "open": 10729.74,
+      "high": 10942.02,
+      "low": 10688.91,
+      "quote_time": "2026-12-10 14:49"
+    },
+    "创业板指": {
+      "code": "399006",
+      "price": 2340.84,
+      "prev_close": 2304.29,
+      "change": 36.55,
+      "change_pct": 1.59,
+      "open": 2326.29,
+      "high": 2397.42,
+      "low": 2314.97,
+      "quote_time": "2026-12-10 14:49"
     },
     "沪深300": {
       "code": "000300",
-      "price": 4047.35,
-      "change": 51.5,
-      "change_pct": 1.29,
-      "turnover_yi": null
+      "price": 4018.76,
+      "prev_close": 3995.85,
+      "change": 22.91,
+      "change_pct": 0.57,
+      "open": 4002.06,
+      "high": 4053.65,
+      "low": 3993.71,
+      "quote_time": "2026-12-10 14:49"
     },
     "上证50": {
       "code": "000016",
-      "price": 2842.71,
-      "change": 19.02,
-      "change_pct": 0.67,
-      "turnover_yi": null
+      "price": 2824.47,
+      "prev_close": 2823.69,
+      "change": 0.78,
+      "change_pct": 0.03,
+      "open": 2819.51,
+      "high": 2847.58,
+      "low": 2811.23,
+      "quote_time": "2026-12-10 14:49"
+    },
+    "中证500": {
+      "code": "000905",
+      "price": 6569.31,
+      "prev_close": 6494.16,
+      "change": 75.15,
+      "change_pct": 1.16,
+      "open": 6529.79,
+      "high": 6689.94,
+      "low": 6493.97,
+      "quote_time": "2026-12-10 14:49"
     },
     "科创50": {
       "code": "000688",
-      "price": 1438.33,
-      "change": 57.33,
-      "change_pct": 4.15,
-      "turnover_yi": null
+      "price": 1390.7,
+      "prev_close": 1381.0,
+      "change": 9.7,
+      "change_pct": 0.7,
+      "open": 1391.93,
+      "high": 1475.04,
+      "low": 1378.23,
+      "quote_time": "2026-12-10 14:49"
+    },
+    "中证1000": {
+      "code": "000852",
+      "price": 6188.87,
+      "prev_close": 6115.92,
+      "change": 72.95,
+      "change_pct": 1.19,
+      "open": 6165.48,
+      "high": 6282.76,
+      "low": 6094.65,
+      "quote_time": "2026-12-10 14:49"
     }
   },
   "breadth": {
     "up": null,
     "down": null,
     "flat": null,
-    "note": "涨跌家数接口本次网络不可达，未获取"
+    "note": "涨跌家数接口本次网络不可达，未获取",
+    "stale_from": "2026-12-10"
   },
   "hang_seng": {
     "name": "恒生指数",
-    "price": null,
-    "change": null,
-    "change_pct": null,
-    "time": "",
-    "note": "本次网络不可达，未获取"
+    "price": 22484.72,
+    "prev_close": 22552.8,
+    "change": -68.08,
+    "change_pct": -0.3,
+    "open": 22348.38,
+    "high": 22550.9,
+    "low": 22309.83
   },
   "sectors": {
     "top5": [],
@@ -62,15 +118,114 @@
   },
   "southbound": [],
   "northbound": {
-    "date": null,
-    "net": 0.0,
+    "date": "2026-12-10",
+    "net": null,
     "items": [],
-    "note": "沪深港通北向资金自2024-08起停止实时披露"
+    "note": "北向资金自 2024-08 起停止实时披露净流入"
   },
-  "missing": [
-    "创业板指",
-    "中证500",
-    "中证1000"
+  "missing": [],
+  "note": "2026-12-10 A股收盘。上证指数 3654.22 (+0.40%), 深证成指 10799.70 (+0.29%), 创业板指 2340.84 (+1.59%), 沪深300 4018.76 (+0.57%), 上证50 2824.47 (+0.03%), 中证500 6569.31 (+1.16%), 科创50 1390.70 (+0.70%), 中证1000 6188.87 (+1.19%)。恒指 22484.72 (-0.30%)。北向资金自 2024-08 停止实时披露。板块/涨跌家数沿用 2026-12-10 快照 (EM clist 不可用)。数据源: Yahoo Finance chart API。",
+  "updated_at": "2026-12-10T07:05:38Z",
+  "indices_list": [
+    {
+      "name": "上证指数",
+      "code": "000001",
+      "price": 3654.22,
+      "prev_close": 3639.59,
+      "change": 14.63,
+      "change_pct": 0.4,
+      "open": 3641.9,
+      "high": 3679.25,
+      "low": 3628.2,
+      "quote_time": "2026-12-10 14:49"
+    },
+    {
+      "name": "深证成指",
+      "code": "399001",
+      "price": 10799.7,
+      "prev_close": 10768.2,
+      "change": 31.5,
+      "change_pct": 0.29,
+      "open": 10729.74,
+      "high": 10942.02,
+      "low": 10688.91,
+      "quote_time": "2026-12-10 14:49"
+    },
+    {
+      "name": "创业板指",
+      "code": "399006",
+      "price": 2340.84,
+      "prev_close": 2304.29,
+      "change": 36.55,
+      "change_pct": 1.59,
+      "open": 2326.29,
+      "high": 2397.42,
+      "low": 2314.97,
+      "quote_time": "2026-12-10 14:49"
+    },
+    {
+      "name": "沪深300",
+      "code": "000300",
+      "price": 4018.76,
+      "prev_close": 3995.85,
+      "change": 22.91,
+      "change_pct": 0.57,
+      "open": 4002.06,
+      "high": 4053.65,
+      "low": 3993.71,
+      "quote_time": "2026-12-10 14:49"
+    },
+    {
+      "name": "上证50",
+      "code": "000016",
+      "price": 2824.47,
+      "prev_close": 2823.69,
+      "change": 0.78,
+      "change_pct": 0.03,
+      "open": 2819.51,
+      "high": 2847.58,
+      "low": 2811.23,
+      "quote_time": "2026-12-10 14:49"
+    },
+    {
+      "name": "中证500",
+      "code": "000905",
+      "price": 6569.31,
+      "prev_close": 6494.16,
+      "change": 75.15,
+      "change_pct": 1.16,
+      "open": 6529.79,
+      "high": 6689.94,
+      "low": 6493.97,
+      "quote_time": "2026-12-10 14:49"
+    },
+    {
+      "name": "科创50",
+      "code": "000688",
+      "price": 1390.7,
+      "prev_close": 1381.0,
+      "change": 9.7,
+      "change_pct": 0.7,
+      "open": 1391.93,
+      "high": 1475.04,
+      "low": 1378.23,
+      "quote_time": "2026-12-10 14:49"
+    },
+    {
+      "name": "中证1000",
+      "code": "000852",
+      "price": 6188.87,
+      "prev_close": 6115.92,
+      "change": 72.95,
+      "change_pct": 1.19,
+      "open": 6165.48,
+      "high": 6282.76,
+      "low": 6094.65,
+      "quote_time": "2026-12-10 14:49"
+    }
   ],
-  "note": "数据源: 东方财富 push2his 日K接口（网络不稳定，部分指数/板块/涨跌家数未能获取）。北向资金已停止实时披露。"
+  "sectors_top5": [],
+  "sectors_bottom5": [],
+  "northbound_fallback": true,
+  "source": "Yahoo Finance"
 }

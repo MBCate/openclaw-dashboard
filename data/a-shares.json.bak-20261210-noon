@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-10",
+  "time": "noon",
+  "fetched_at": "2026-12-10T04:32:03Z",
+  "indices": {
+    "上证指数": {
+      "code": "000001",
+      "price": 3673.08,
+      "change": 38.01,
+      "change_pct": 1.05,
+      "turnover_yi": null
+    },
+    "深证成指": {
+      "code": "399001",
+      "price": 10917.48,
+      "change": 250.03,
+      "change_pct": 2.34,
+      "turnover_yi": null
+    },
+    "沪深300": {
+      "code": "000300",
+      "price": 4047.35,
+      "change": 51.5,
+      "change_pct": 1.29,
+      "turnover_yi": null
+    },
+    "上证50": {
+      "code": "000016",
+      "price": 2842.71,
+      "change": 19.02,
+      "change_pct": 0.67,
+      "turnover_yi": null
+    },
+    "科创50": {
+      "code": "000688",
+      "price": 1438.33,
+      "change": 57.33,
+      "change_pct": 4.15,
+      "turnover_yi": null
+    }
+  },
+  "breadth": {
+    "up": null,
+    "down": null,
+    "flat": null,
+    "note": "涨跌家数接口本次网络不可达，未获取"
+  },
+  "hang_seng": {
+    "name": "恒生指数",
+    "price": null,
+    "change": null,
+    "change_pct": null,
+    "time": "",
+    "note": "本次网络不可达，未获取"
+  },
+  "sectors": {
+    "top5": [],
+    "bottom5": [],
+    "count": 0,
+    "source": "eastmoney",
+    "note": "行业板块接口本次网络不可达，未获取"
+  },
+  "southbound": [],
+  "northbound": {
+    "date": null,
+    "net": 0.0,
+    "items": [],
+    "note": "沪深港通北向资金自2024-08起停止实时披露"
+  },
+  "missing": [
+    "创业板指",
+    "中证500",
+    "中证1000"
+  ],
+  "note": "数据源: 东方财富 push2his 日K接口（网络不稳定，部分指数/板块/涨跌家数未能获取）。北向资金已停止实时披露。"
+}

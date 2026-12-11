@@ -1,597 +1,745 @@
 {
-  "updated_at": "2026-12-11T01:15:00Z",
-  "as_of": "Dec 11 2026 01:15 UTC（洛杉矶12/10 17:15 / 北京12/11 09:15）— 美股12/10收盘：标普7,046.57（-2.91%）、纳指×（-3.03%）、道指-1,587点（-3.13%）；CPI符合预期但双重利空——美联储紧缩周期延长+AI融资可持续性担忧；12/11盘前纳指期指续跌（NQ -1.88%）；商品金3,693.6（-1.39%）、银43.31（-2.29%）；加密BTC 47,296（24h -4.68%）、ETH 1,461（-2.05%）",
-  "session_label": "12/10 美股收盘（12/11盘前）：CPI落地利空出尽未兑现，AI融资+利率双杀，道指暴跌近1,600点；金银受鹰派Fed重挫、BTC跌破4.8万",
-  "generated_at": "2026-12-11T01:15:00Z",
-  "generated_at_local": "2026-12-11 01:15 UTC / 洛杉矶 12/10 17:15 / 北京 12/11 09:15",
-  "headline": "①黑色星期四：道指-1,587点(-3.13%)、标普7,046.57(-2.91%)、纳指-3.03%，收于日内低点附近；CPI数据符合预期（同比3.7%/核心2.9%）后短暂反弹失败——两大担忧同时袭击：美联储暗示紧缩周期延长＋AI建设者能否持续融资；②美联储：12/9加息25bp至4.00-4.25%（12人全票通过），并明确暗示后续还会加息；FT：『Fed信号进一步加息后，股市下滑、美元飙升』；③英伟达困局：MarketWatch——自黄仁勋回归以来市值蒸发近1万亿美元；国会听证后议员抨击黄仁勋；英伟达『中国问题』因起诉书再添变数；SMH半导体承压、板块分化；④AI融资链：Nvidia支持的Nscale暂停数据中心建设、与Anthropic的446亿美元大单悬而未决；Bloomberg『亚洲股市因AI担忧下挫，债券上涨』；⑤商品：黄金3,693.6(-1.39%)、白银43.31(-2.29%)，鹰派Fed推动无息资产从三周高位回落；⑥加密：BTC 47,296(-4.68%)、ETH 1,461(-2.05%)，续跌；⑦个股：GameStop拟将股本增逾一倍，盘后跌13%；Costco称用关税退款降牛排咖啡价但红利将尽；⑧监管：美国监管机构将缩减对非银机构的系统重要性认定、放松华尔街记录保存规则；Rick Cook与白宫就证据交换互怼。",
+  "updated_at": "2026-12-11T13:32:00Z",
+  "as_of": "Dec 11 2026 13:32 UTC（洛杉矶12/11 13:32 / 北京12/11 13:32）— 美股12/10收盘：标普7,046.57（-2.91%）、纳指23,334.34（-3.03%）、道指49,148.59（-3.13%）；12/11盘前期指企稳（ES +0.09%、NQ +0.35%），油价暴跌4-5%；亚太日经-3.76%、恒指-0.88%、上证-0.65%；BTC 46,717（24h -3.65%）",
+  "session_label": "12/11 晚间国际：美股抛售趋稳、油价暴跌5%（伊朗降温预期），AI融资忧虑与『买家罢工』仍笼罩；BTC失守4.7万",
+  "generated_at": "2026-12-11T13:32:00Z",
+  "generated_at_local": "2026-12-11 13:32 UTC / 洛杉矶 12/11 13:32 / 北京 12/11 13:32",
+  "headline": "①12/11美股抛售趋稳：标普期指+0.09%、纳指期指+0.35%，技术性支撑+油价大跌4-5%帮助止跌；但12/10黑色星期四余波未消——标普7,046.57(-2.91%)、纳指(-3.03%)、道指(-3.13%)，MarketWatch称『买家罢工』，标普500仅29只成分股上涨；②油价暴跌：布伦特83.8(-4.96%)、WTI77.92(-4.87%)，美/以政治变动（以色列新总理Eisenkot）提升伊朗战争降温预期，能源股下跌、航空股上涨；③AI融资仍是核心症结：Nvidia支持的Nscale签下约1,000亿美元AI订单却正四处融资；私人信贷1,070亿美元再融资考验临近；英伟达NVDA 125.57(-5.46%)、市值自黄仁勋回归以来蒸发近1万亿美元；④亚太：日经57,565(-3.76%)、恒指22,227(-0.88%)、上证3,629(-0.65%)；⑤商品/汇率：金3,748(+0.06%)、银44.09(-0.53%)，美元指数105.24(-0.41%)、10年美债4.929%；⑥加密：BTC 46,717(24h -3.65%)跌破4.7万，ETH 1,450(-1.47%)、SOL(-5.02%)；⑦其他：政府停摆风险临近（众议院推进停止伊朗战争决议）；法国总理强行通过预算案；Nissan投14亿美元扩产混动SUV。",
   "indices": [
     {
       "name": "标普500",
       "symbol": "^GSPC",
       "close": 7046.57,
       "change_pct": -2.91,
-      "note": "12/10收盘7,046.57（-2.91%），CPI后反弹失败、收于日内低点附近",
+      "note": "12/10收盘7,046.57（-2.91%），AI融资担忧引发全面抛售，收于日内低点附近",
       "label": "12/10收盘"
     },
     {
       "name": "纳斯达克",
       "symbol": "^IXIC",
-      "close": 23334.26,
+      "close": 23334.34,
       "change_pct": -3.03,
-      "note": "12/10收盘（-3.03%），科技股领跌",
+      "note": "12/10收盘23,334.34（-3.03%），科技股领跌，年内涨幅几乎回吐",
       "label": "12/10收盘"
     },
     {
       "name": "道指",
       "symbol": "^DJI",
-      "close": 49148.17,
+      "close": 49148.59,
       "change_pct": -3.13,
-      "note": "12/10收盘，暴跌1,587点（-3.13%）",
+      "note": "12/10收盘49,148.59（-3.13%），暴跌约1,587点",
       "label": "12/10收盘"
     },
     {
       "name": "英伟达",
       "symbol": "NVDA",
-      "close": 129.79,
-      "change_pct": -2.28,
-      "note": "12/10收跌约2.3%；自黄仁勋回归以来市值蒸发近1万亿美元（MarketWatch）",
+      "close": 125.57,
+      "change_pct": -5.46,
+      "note": "12/10收盘125.57（-5.46%），跌破126；自黄仁勋回归以来市值蒸发近1万亿美元",
+      "label": "12/10收盘"
+    },
+    {
+      "name": "苹果",
+      "symbol": "AAPL",
+      "close": 341.43,
+      "change_pct": -3.08,
+      "note": "12/10收盘341.43（-3.08%），防御性权重股亦被抛售",
       "label": "12/10收盘"
     },
     {
       "name": "VIX恐慌指数",
       "symbol": "^VIX",
-      "close": 23.9,
-      "change_pct": 13.4,
-      "note": "约23-24（12/10收盘），暴跌日避险急升",
-      "label": "12/10收盘"
+      "close": 26.03,
+      "change_pct": -0.76,
+      "note": "12/11盘前约26.03（-0.76%），较12/10飙升后小幅回落，仍处高位",
+      "label": "12/11盘前"
     },
     {
       "name": "恒生指数",
       "symbol": "^HSI",
-      "close": 22424.43,
-      "change_pct": -0.08,
-      "note": "12/10收盘22,424.43（-0.08%）",
-      "label": "12/10收盘"
+      "close": 22227.41,
+      "change_pct": -0.88,
+      "note": "12/11收盘22,227.41（-0.88%），跟随亚太情绪走弱",
+      "label": "12/11收盘"
     },
     {
       "name": "日经225",
       "symbol": "^N225",
-      "close": 59814.04,
-      "change_pct": 0.77,
-      "note": "12/10收盘59,814.04（+0.77%）",
-      "label": "12/10收盘"
+      "close": 57564.61,
+      "change_pct": -3.76,
+      "note": "12/11收盘57,564.61（-3.76%），AI硬件股重挫拖累",
+      "label": "12/11收盘"
+    },
+    {
+      "name": "上证指数",
+      "symbol": "000001.SS",
+      "close": 3629.098,
+      "change_pct": -0.65,
+      "note": "12/11收盘3,629.10（-0.65%），A股周五小幅回落",
+      "label": "12/11收盘"
     }
   ],
   "futures": [
     {
       "name": "标普500期指(ES)",
       "symbol": "ES=F",
-      "price": 6990.0,
-      "change_pct": -0.8,
-      "note": "12/11盘前（约6,990，续跌约0.8%）"
+      "price": 7059.25,
+      "change_pct": 0.09,
+      "note": "12/11盘前约7,059.2（+0.09%），技术性支撑+油价下跌帮助抹去跌幅（Bloomberg）"
     },
     {
       "name": "纳指期指(NQ)",
       "symbol": "NQ=F",
-      "price": 23610.0,
-      "change_pct": -1.88,
-      "note": "12/11盘前NQZ26 -1.88%，AI抛售延续"
-    },
-    {
-      "name": "道指期指(YM)",
-      "symbol": "YM=F",
-      "price": 48930.0,
-      "change_pct": -0.55,
-      "note": "12/11盘前（约-0.55%）"
+      "price": 26107.25,
+      "change_pct": 0.35,
+      "note": "12/11盘前NQ约26,107.2（+0.35%），抛售趋稳、期指小幅回升"
     }
   ],
   "crypto": [
     {
-      "name": "比特币 (BTC)",
+      "name": "比特币",
       "symbol": "BTC",
-      "price": 47296,
-      "change_24h": -4.68,
-      "note": "47,296美元（12/11 01:15Z，24h -4.68%），续跌、跌破4.8万"
+      "price": 46717,
+      "change_pct": -3.65,
+      "note": "跌破4.7万美元，24h续跌约3.6%，风险偏好萎缩"
     },
     {
-      "name": "以太坊 (ETH)",
+      "name": "以太坊",
       "symbol": "ETH",
-      "price": 1461.09,
-      "change_24h": -2.05,
-      "note": "1,461.09美元（24h -2.05%），跟随BTC走弱"
+      "price": 1450.0,
+      "change_pct": -1.47,
+      "note": "约1,450美元，24h跌约1.5%"
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "price": 57.39,
+      "change_pct": -5.02,
+      "note": "约57美元，24h跌约5%，山寨币跌势更重"
     }
   ],
   "commodities": [
     {
       "name": "黄金",
       "symbol": "GC=F",
-      "price": 3693.6,
-      "change_pct": -1.39,
-      "note": "3,693.60（-1.39%），鹰派Fed推动自三周高位回落，为两周多最大单日跌幅"
+      "price": 3747.9,
+      "change_pct": 0.06,
+      "note": "3,747.9（+0.06%），12/10跌1.4%后盘前企稳"
     },
     {
       "name": "白银",
       "symbol": "SI=F",
-      "price": 43.31,
-      "change_pct": -2.29,
-      "note": "43.31（-2.29%），跌幅大于黄金"
-    },
-    {
-      "name": "布伦特原油",
-      "symbol": "BZ=F",
-      "price": 90.83,
-      "change_pct": 1.26,
-      "note": "约90.8（+1.26%，延续12/10盘中反弹）"
+      "price": 44.09,
+      "change_pct": -0.53,
+      "note": "44.09（-0.53%），12/10跌2.3%后小幅续弱"
     },
     {
       "name": "WTI原油",
       "symbol": "CL=F",
-      "price": 83.07,
-      "change_pct": 1.29,
-      "note": "约83.07（+1.29%）"
+      "price": 77.92,
+      "change_pct": -4.87,
+      "note": "77.92（-4.87%），美/以政治变动提升伊朗战争降温预期，跌至四个月低位"
+    },
+    {
+      "name": "布伦特原油",
+      "symbol": "BZ=F",
+      "price": 83.8,
+      "change_pct": -4.96,
+      "note": "83.8（-4.96%），同步大跌约5%"
     },
     {
       "name": "COMEX铜",
       "symbol": "HG=F",
-      "price": 5.515,
-      "change_pct": -0.67,
-      "note": "5.515（-0.67%），需求担忧小幅回落"
+      "price": 5.535,
+      "change_pct": -0.32,
+      "note": "5.535（-0.32%），增长担忧温和压制"
     }
   ],
   "macro": [
     {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "price": 105.6,
-      "change_pct": 0.7,
-      "note": "约105.6（+0.7%），Fed加息后飙升至一年多高位（Bloomberg）"
+      "price": 105.24,
+      "change_pct": -0.41,
+      "note": "105.24（-0.41%），Fed鹰派加息后冲高，盘前小幅回落"
     },
     {
       "name": "10年期美债收益率",
       "symbol": "^TNX",
-      "price": 5.02,
-      "change_pct": 0.9,
-      "note": "约5.02%（升约9bp），Fed鹰派信号+CPI顽固推动收益率上行"
+      "price": 4.929,
+      "change_pct": 0.0,
+      "note": "4.929%（持平），仍处5%附近高位，债市涨势停滞（Bloomberg）"
     }
   ],
   "week_performance": {
-    "index": [
-      "标普500",
-      "纳斯达克",
-      "道指",
-      "费城半导体指数",
-      "VIX恐慌指数"
-    ],
-    "week_pct": [
-      0.01,
-      0.16,
-      -0.01,
-      3.29,
-      1.64
-    ],
-    "ytd": null,
-    "note": "12/9单日（vs 12/8收盘）：标普+0.01%、纳指+0.16%、道指-0.01%、费半+3.29%、VIX -5.04%；12/10 VIX回升至21.07。近5日（vs 12/4）：标普-0.53%、纳指-0.51%、道指-0.05%、费半-1.44%，指数仍在FOMC后修复中"
+    "index": {
+      "spx_close": 7046.57,
+      "spx_week_pct": -3.43,
+      "ixic_week_pct": -3.52,
+      "dji_week_pct": -3.18
+    },
+    "week_pct": {
+      "标普500": -3.43,
+      "纳斯达克": -3.52,
+      "道指": -3.18
+    },
+    "ytd": {
+      "纳斯达克": "年内涨幅几乎全部回吐（Investopedia）"
+    },
+    "note": "截至12/10（周四）本周：标普-3.43%、纳指-3.52%、道指-3.18%；纳指年内仅勉强正收益"
   },
   "overnight": [
     {
-      "title": "🔴 黑色星期四：道指暴跌1,587点",
-      "detail": "CPI数据符合预期（同比3.7%/核心2.9%）后短暂反弹未能持续，收于日内低点附近；道指-3.13%、标普-2.91%、纳指-3.03%。两大利空同时袭来：美联储紧缩周期延长＋AI融资可持续性存疑。"
+      "title": "🟢 美股盘前企稳：抛售暂停",
+      "detail": "标普期指+0.09%、纳指期指+0.35%（12/11盘前）。Bloomberg：『美股期指在技术性支撑与油价下跌帮助下抹去跌幅』；FT：『科技股在急跌后企稳』。BlackRock称抛售背后是『买家罢工』而非恐慌。"
     },
     {
-      "title": "🏦 美联储加息并暗示继续收紧",
-      "detail": "12/9加息25bp至4.00-4.25%（全票通过），为三个月内第二次；明确暗示后续仍有加息。FT：『Fed信号进一步加息后，股市下滑、美元飙升』。Dollar指数升至一年多高位。"
+      "title": "🛢️ 油价暴跌至四个月低位",
+      "detail": "布伦特83.8(-4.96%)、WTI77.92(-4.87%)。美国与以色列政治变动（以色列新总理Eisenkot上任）提升伊朗战争降级预期；能源股下跌、航空股上涨（Bloomberg）。"
     },
     {
-      "title": "💻 英伟达市值蒸发近万亿",
-      "detail": "MarketWatch：自黄仁勋回归以来NVDA市值蒸发近1万亿美元；国会闭门听证后议员抨击黄仁勋；『中国问题』因起诉书再添变数；SMH半导体承压、板块内部出现分化。"
+      "title": "🔌 AI融资链紧张未解",
+      "detail": "Nvidia支持的Nscale已签约1,000亿美元AI订单，现正艰难融资（CNBC）；私人信贷面临1,070亿美元再融资考验；MarketWatch质疑『美联储是否加息过头：AI债务与高风险信贷出现裂缝』。"
     },
     {
-      "title": "🔌 AI融资链承压",
-      "detail": "Nvidia支持的Nscale暂停数据中心建设，与Anthropic的446亿美元大单悬而未决；Bloomberg：『亚洲股市因AI担忧下挫，债券上涨』；投资者质疑AI建设者的融资能否持续。"
+      "title": "💻 英伟达继续失血",
+      "detail": "NVDA 12/10收125.57（-5.46%）；MarketWatch：自黄仁勋回归以来市值蒸发近1万亿美元；Bloomberg：『Nvidia 9,520亿美元的涨势随市场转向而消退』。"
     },
     {
-      "title": "🥇 金银重挫",
-      "detail": "黄金3,693.6(-1.39%)、白银43.31(-2.29%)：鹰派Fed信号推动无息资产从三周高位回落，金价创两周多最大单日跌幅（Kitco/Reuters）。"
+      "title": "📉 『买家罢工』席卷华尔街",
+      "detail": "MarketWatch：周四抛售中仅29只标普500成分股上涨；美银警告藏在沃尔玛、苹果、Costco的防御型投资者可能步入衰退陷阱。"
+    },
+    {
+      "title": "🏛️ 华盛顿风险",
+      "detail": "众议院推进停止伊朗战争的决议，政府停摆风险临近（CNBC）；美监管机构将缩减对非银机构的系统重要性认定（FT）；Bessent的市场干预影响力消退，投资者开始『押注庄家输』。"
+    },
+    {
+      "title": "🥇 贵金属与汇率",
+      "detail": "金3,747.9(+0.06%)、银44.09(-0.53%)：12/10因鹰派Fed重挫后盘前小幅企稳；美元指数105.24(-0.41%)自一年多高位回落，10年美债4.929%。"
     },
     {
       "title": "₿ 加密续跌",
-      "detail": "BTC 47,296(-4.68%)、ETH 1,461(-2.05%)，未能站稳4.8万，AI风险偏好回落拖累风险资产。"
-    },
-    {
-      "title": "📉 个股动态",
-      "detail": "GameStop拟将股本增逾一倍，盘后跌13%；Costco称用关税退款下调牛排/咖啡价格但红利将尽；Ingenia因第二个收购方撤回要约股价暴跌。"
-    },
-    {
-      "title": "🏛️ 美国监管松动",
-      "detail": "美国监管机构将缩减对非银机构的系统重要性认定；并推动放松华尔街记录保存规则。Rick Cook律师与白宫就证据交换相互指责，听证时钟滴答。"
+      "detail": "BTC 46,717（24h -3.65%）失守4.7万；ETH 1,450（-1.47%）；SOL（-5.02%）跌势更重。"
     }
   ],
   "news": [
     {
       "source": "CNBC Top News",
-      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-      "time": "Thu, 10 Dec 2026 12:02 GMT",
-      "summary": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
-      "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"
+      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+      "time": "Fri, 11 Dec 2026 12:59:53 GMT",
+      "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
+      "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
     },
     {
       "source": "CNBC Top News",
-      "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
-      "time": "Thu, 10 Dec 2026 12:52 GMT",
-      "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
-      "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html"
+      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "time": "Fri, 11 Dec 2026 10:43:59 GMT",
+      "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+      "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
     },
     {
       "source": "CNBC Top News",
-      "title": "Here are Thursday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Target, Five Below, Pfizer & more",
-      "time": "Thu, 10 Dec 2026 13:09 GMT",
-      "summary": "Here are Thursday's biggest calls on Wall Street.",
-      "link": "https://www.cnbc.com/2026/12/10/big-thursday-analyst-calls-like-anthropic-nvidia.html"
+      "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+      "time": "Fri, 11 Dec 2026 11:34:34 GMT",
+      "summary": "Football lovers are using the third quarter of the year to plug back into TV — and overturn historical cord-cutting trends.",
+      "link": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html"
     },
     {
       "source": "CNBC Top News",
-      "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
-      "time": "Thu, 10 Dec 2026 13:26 GMT",
-      "summary": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
-      "link": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html"
+      "title": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
+      "time": "Fri, 11 Dec 2026 13:03:12 GMT",
+      "summary": "The artificial intelligence trade came under pressure again on Thursday, with Nvidia losing more than 5%.",
+      "link": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
     },
     {
       "source": "CNBC Top News",
-      "title": "Stocks making the biggest moves premarket: Broadcom, Adobe, Target & more",
-      "time": "Thu, 10 Dec 2026 13:18 GMT",
-      "summary": "Follow along as CNBC highlights the biggest moves in the stock market.",
-      "link": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html"
+      "title": "Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds",
+      "time": "Fri, 11 Dec 2026 13:29:35 GMT",
+      "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+      "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html"
     },
     {
       "source": "CNBC Top News",
-      "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-      "time": "Thu, 10 Dec 2026 12:00 GMT",
-      "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
-      "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
+      "title": "Airbnb is having a strong 2026. Why JPMorgan sees more gains in the new year",
+      "time": "Fri, 11 Dec 2026 12:31:41 GMT",
+      "summary": "JPMorgan upgraded Airbnb to overweight and raised its price target to $225, citing short-term rental growth and product innovation.",
+      "link": "https://www.cnbc.com/2026/12/11/airbnb-jpmorgan-upgrade-2027.html"
     },
     {
       "source": "CNBC Top News",
-      "title": "Harley-Davidson's electric motorcycle business LiveWire files for bankruptcy",
-      "time": "Thu, 10 Dec 2026 12:50 GMT",
-      "summary": "LiveWire ⁠and ‌its subsidiaries, including ⁠its STACYC electric balance bike business, intend to sell substantially all of their assets, ‌the company said.",
-      "link": "https://www.cnbc.com/2026/12/10/harley-davidsons-electric-motorcycle-business-livewire-files-for-bankruptcy-.html"
+      "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+      "time": "Fri, 11 Dec 2026 12:42:27 GMT",
+      "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
+      "link": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
     },
     {
       "source": "CNBC Top News",
-      "title": "Five takeaways from Putin’s four-hour press conference. From Ukraine to Coca-Cola",
-      "time": "Thu, 10 Dec 2026 13:25 GMT",
-      "summary": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine’s eastern Donbas region “imminently.”",
-      "link": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html"
+      "title": "Stocks making the biggest moves premarket: AppLovin, Stitch Fix, RH & more",
+      "time": "Fri, 11 Dec 2026 12:51:32 GMT",
+      "summary": "Follow along as CNBC highlights the biggest stock market moves of the day.",
+      "link": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html"
     },
     {
       "source": "CNBC Top News",
-      "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
-      "time": "Thu, 10 Dec 2026 12:23 GMT",
-      "summary": "The Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026.",
-      "link": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html"
+      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+      "time": "Fri, 11 Dec 2026 13:20:05 GMT",
+      "summary": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
+      "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html"
     },
     {
       "source": "CNBC Top News",
-      "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
-      "time": "Thu, 10 Dec 2026 13:08 GMT",
-      "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
-      "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html"
+      "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+      "time": "Fri, 11 Dec 2026 09:00:01 GMT",
+      "summary": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
+      "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html"
     },
     {
       "source": "CNBC Top News",
-      "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
-      "time": "Thu, 10 Dec 2026 12:55 GMT",
-      "summary": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
-      "link": "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html"
+      "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
+      "time": "Fri, 11 Dec 2026 12:00:01 GMT",
+      "summary": "The number of last-mile delivery companies has grown as more players have entered the market in a race to get packages to doorsteps as fast as possible.",
+      "link": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html"
     },
     {
       "source": "CNBC Top News",
-      "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
-      "time": "Thu, 10 Dec 2026 09:16 GMT",
-      "summary": "U.S. Secretary of State Marco Rubio called Ukrainian President Volodymyr Zelenskyy “ungrateful” for questioning the Trump administration’s support for Kyiv.",
-      "link": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html"
+      "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+      "time": "Fri, 11 Dec 2026 06:02:14 GMT",
+      "summary": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
+      "link": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html"
     },
     {
       "source": "CNBC Top News",
-      "title": "Unemployment insurance websites down in several U.S. states after suspected cyberattack",
-      "time": "Thu, 10 Dec 2026 10:15 GMT",
-      "summary": "Labor department systems supporting unemployment benefits were unavailable in at least eight states.",
-      "link": "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html"
+      "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+      "time": "Fri, 11 Dec 2026 12:03:29 GMT",
+      "summary": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
+      "link": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html"
     },
     {
       "source": "CNBC Top News",
-      "title": "Bristol Myers strikes about $2 billion deal for Halia Therapeutics",
-      "time": "Thu, 10 Dec 2026 12:24 GMT",
-      "summary": "Bristol ⁠Myers Squibb ​said on Thursday it had agreed to buy privately held Halia Therapeutics for $1.8 billion in cash plus additional payments.",
-      "link": "https://www.cnbc.com/2026/12/10/bristol-myers-strikes-about-2-billion-deal-for-halia-therapeutics.html"
+      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+      "time": "Thu, 10 Dec 2026 22:53:34 GMT",
+      "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
+      "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
     },
     {
-      "source": "CNBC Markets",
-      "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
-      "time": "Thu, 10 Dec 2026 12:52 GMT",
-      "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
-      "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html"
+      "source": "CNBC Top News",
+      "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
+      "time": "Fri, 11 Dec 2026 00:56:16 GMT",
+      "summary": "Costco CEO Ron Vachris said a wave of panic buying in late October and early November drove increased foot traffic.",
+      "link": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html"
     },
     {
-      "source": "CNBC Markets",
-      "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-      "time": "Thu, 10 Dec 2026 12:00 GMT",
-      "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
-      "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
-    },
-    {
-      "source": "CNBC World Markets",
-      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-      "time": "Thu, 10 Dec 2026 07:24 GMT",
-      "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
-      "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
+      "source": "CNBC Top News",
+      "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+      "time": "Thu, 10 Dec 2026 21:12:47 GMT",
+      "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
+      "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Bausch Health Discloses Vanda Bid at 64% Premium in Cash",
-      "time": "Thu, 10 Dec 2026 12:30 GMT",
-      "summary": "Bausch Health Cos., seeking a stronger footing in psychiatric medications, is pursuing a hostile takeover of Vanda Pharmaceuticals Inc. Vanda’s stock rose more than 40% in early trading.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/bausch-health-is-said-to-make-hostile-vanda-bid-at-64-premium"
+      "title": "Energy Stocks Slide, Airlines Rally as Growth Concerns Hit Oil",
+      "time": "Fri, 11 Dec 2026 13:14:19 GMT",
+      "summary": "A slide in oil prices Friday weighed on energy producers’ shares, while lifting airlines and cruise line operators on hopes that they’ll see lower fuel bills.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/energy-stocks-slide-airlines-rally-as-growth-concerns-hit-oil"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "UPS Labor Talks May Repeat ‘Contentious’ 2023, JPMorgan Warns",
-      "time": "Thu, 10 Dec 2026 13:14 GMT",
-      "summary": "United Parcel Service Inc. is heading for tough union negotiations, according to JPMorgan, and risks a repeat of a 2023 labor dispute that caused some customers to jump ship.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/ups-labor-talks-may-repeat-contentious-2023-jpmorgan-warns"
+      "title": "Selloff in Tech Stocks Stalls as Oil Prices Sink: Markets Wrap",
+      "time": "Thu, 10 Dec 2026 22:22:23 GMT",
+      "summary": "A selloff in technology stocks ran out of steam, with shares tied to the artificial intelligence buildout finding respite at the end of a week dominated by worries over financing. Oil prices tumbled.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Europe’s Energy Market Has Little Room for Weather Surprises",
-      "time": "Thu, 10 Dec 2026 13:09 GMT",
-      "summary": "Unexpected fog in France and frozen wind turbines in Germany show how weather upsets can trigger big price spikes when gas supplies are tight.",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-10/europe-s-energy-market-has-little-room-for-weather-surprises"
+      "title": "US Stock Futures Erase Losses Amid Technical Support, Lower Oil",
+      "time": "Fri, 11 Dec 2026 09:11:18 GMT",
+      "summary": "US stock index futures erased earlier losses, finding technical support as dip buyers stepped in following Thursday’s selloff, while lower oil prices also offered some relief.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Jewelry Sales Boost Britain's Top Rolex Seller",
-      "time": "Thu, 10 Dec 2026 12:52 GMT",
-      "summary": "Watches of Switzerland CEO Brian Duffy tells Bloomberg's Anna Edwards and Guy Johnson that luxury jewelry outpaced growth in traditional watch sales in the first half of its fiscal year. He joins Bloomberg's \"The Opening Trade.\" (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-10/jewelry-sales-boost-britain-s-top-rolex-seller-video"
+      "title": "Stocks Ease From Global Selloff, Oil Drops on Growth Concerns",
+      "time": "Fri, 11 Dec 2026 12:37:22 GMT",
+      "summary": "US equity futures rebound after a global tech selloff fueled by AI concerns. Oil falls sharply on worries about economic growth and supply, with Brent dropping below $85 for the first time since August. Delays to AI-related projects on the Texas power grid raise questions about the durability of the AI boom. Kit Juckes of Societe Generale joins \"Bloomberg Brief\" to discuss the dollar's best weekly",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-brief-12-11-2026-video"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Carlyle Sees One More Hike and ‘Clear Guidance’ From Fed",
-      "time": "Thu, 10 Dec 2026 12:38 GMT",
-      "summary": "Jason Thomas, global research and investment strategy head at Carlyle, explains his expectations for Federal Reserve policy at the start of 2027 and how changes to corporate pricing power are impacting monetary policy. He speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-10/carlyle-sees-one-more-hike-and-clear-guidance-from-fed-video"
+      "title": "European Stocks Decline as Lower Oil Prices Hit Energy Shares",
+      "time": "Fri, 11 Dec 2026 08:20:30 GMT",
+      "summary": "European equities fell for a second day as lower oil prices hit energy stocks, with sentiment also subdued on concerns around a hawkish Federal Reserve and mounting strains in AI funding.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "US Stock Futures Slide as Neocloud Fears Weigh on Tech Trade",
-      "time": "Thu, 10 Dec 2026 08:06 GMT",
-      "summary": "US stock futures fell on renewed jitters around the outlook for artificial intelligence after Nscale Plc’s decision to pause construction on a crucial data center project that will support Anthropic PBC.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment"
+      "title": "IMF Board to Meet on Senegal $2.2 Billion Loan Before Holidays",
+      "time": "Fri, 11 Dec 2026 12:18:41 GMT",
+      "summary": "The International Monetary Fund’s executive board is preparing to meet over a $2.2 billion program for Senegal before its holiday recess, according to people familiar with the matter, potentially paving the way for the new funding for the debt-ridden West African nation.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/imf-board-to-meet-on-senegal-2-2-billion-loan-before-holidays"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Amundi, Citigroup Back South African Bonds After Rough Year",
-      "time": "Thu, 10 Dec 2026 05:00 GMT",
-      "summary": "After their worst year since 2022, South African bonds are a buy for Amundi SA, Citigroup Inc. and Vontobel Asset Management AG.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/amundi-citi-see-value-in-south-african-bonds-after-rough-year"
+      "title": "China’s Solar Power Industry Learns to Live With Supply Glut",
+      "time": "Fri, 11 Dec 2026 12:15:00 GMT",
+      "summary": "As installations drop, more downsizing and consolidation may be needed.",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-11/china-s-solar-power-industry-learns-to-live-with-supply-glut"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Nvidia Warns of ‘Material’ Fines, Nscale Highlights AI Funding Strain",
-      "time": "Thu, 10 Dec 2026 12:15 GMT",
-      "summary": "Nvidia warned in a delayed regulatory filing that it’s facing the prospect of “material” fines tied to a single unidentified customer, Taiwan deliveries and possible violations of US government export controls.  Nasdaq futures dropped 1.3%, while those for the S&amp;P 500 were 0.8% lower. Both contr",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-10/the-opening-trade-12-10-2026-video"
+      "title": "Wall Street Quant Tactics Get New Life in a Booming 24/7 Market",
+      "time": "Fri, 11 Dec 2026 12:15:00 GMT",
+      "summary": "Crypto traders are finding new ways to speculate even as the broader digital-asset market languishes: betting on South Korean memory-chip stocks while Seoul sleeps, trading crude oil through the weekend and taking leveraged positions in companies yet to go public.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-quant-tactics-get-new-life-in-a-booming-24-7-market"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "New AI Tool Aims to Foil Hackers Targeting the Crypto Industry",
-      "time": "Thu, 10 Dec 2026 12:00 GMT",
-      "summary": "BitGo Holdings Inc., which facilitates cryptocurrency transactions, is rolling out an artificial intelligence tool to help customers spot and prevent cyber-attacks.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/new-ai-tool-aims-to-foil-hackers-targeting-the-crypto-industry"
+      "title": "BlackRock Sees ‘Buyers’ Strike’ Not Panic Behind Stock Selloff",
+      "time": "Fri, 11 Dec 2026 12:13:36 GMT",
+      "summary": "BlackRock Inc. saw Thursday’s market selloff as more a reflection of investors’ reluctance to buy than a rush to sell, with thin liquidity exacerbating the decline.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/blackrock-sees-buyers-strike-not-panic-behind-stock-selloff"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "ECB Expands Bank AI Probe as Worry Over Unseen Risks Grows",
-      "time": "Thu, 10 Dec 2026 11:38 GMT",
-      "summary": "The European Central Bank is stepping up efforts to assess banks’ exposure to the artificial intelligence industry, as concern mounts that existing data doesn’t capture the full range of risks from the booming sector.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-expands-bank-ai-probe-as-worry-over-unseen-risks-grows"
+      "title": "Global Bond Rally Loses Steam as Stocks Pare Losses",
+      "time": "Fri, 11 Dec 2026 06:29:47 GMT",
+      "summary": "Benchmark Treasuries remained on track for their best week in three weeks, but Friday’s gains in sovereign debt ebbed as a selloff in stocks petered out.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Putin Moves to Revive Grain Exports Curbed by Black Sea Attacks",
-      "time": "Thu, 10 Dec 2026 11:33 GMT",
-      "summary": "Vladimir Putin said Russia isn’t planning to impose limits on grain exports in the second half of the agricultural season as he acknowledged “difficulties” with shipments.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/putin-moves-to-revive-grain-exports-curbed-by-black-sea-attacks"
+      "title": "What Israel’s Eisenkot Means for Middle East & US",
+      "time": "Fri, 11 Dec 2026 11:52:34 GMT",
+      "summary": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops.\n\nToday's guests: \nLudovic Subran, Allianz CIO & Chief Economist; Michael Hardaway, Geopolitical Strategist; Sander van ‘t Noordende, Ra",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-11/the-pulse-12-11-2026-video"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Putin Insists Russian Fuel Shortages Won’t Become Critical",
-      "time": "Thu, 10 Dec 2026 11:19 GMT",
-      "summary": "Fuel shortages in Russia won’t become critical, President Vladimir Putin said, citing swift repairs to drone-hit refineries, continued imports and increased efforts to shore up plant defenses.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/putin-insists-russian-fuel-shortages-won-t-become-critical"
+      "title": "Nvidia’s $952 Billion Rally Fades as Markets Turn",
+      "time": "Fri, 11 Dec 2026 11:41:46 GMT",
+      "summary": "Nvidia’s crisis is keeping tech stocks under water.",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-11/nvidia-s-952-billion-rally-fades-as-markets-turn"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Don’t Count on Kevin Warsh to Stop This Selloff in Stocks",
-      "time": "Thu, 10 Dec 2026 11:03 GMT",
-      "summary": "Fed chairman says he’s focused more on other measures of household wealth.",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-10/don-t-count-on-kevin-warsh-to-stop-this-selloff-in-stocks"
+      "title": "India IPO Fundraising Hits Record for Third Straight Year",
+      "time": "Fri, 11 Dec 2026 11:38:15 GMT",
+      "summary": "India’s initial public offerings have raised a record 1.97 trillion rupees ($21.3 billion) this year, marking a third consecutive annual high as companies capitalize on a sharp rebound in stocks and robust investor demand.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/india-ipo-fundraising-hits-record-for-third-straight-year"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Treasury Rally Fizzles, Fed’s Inflation Fight Faces CPI Test",
-      "time": "Thu, 10 Dec 2026 09:04 GMT",
-      "summary": "A rally in US Treasuries stalled as investors were split over whether Federal Reserve Chair Kevin Warsh’s hawkish message went far enough, with Thursday’s inflation data set to offer fresh clues on the path of interest rates.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/treasury-rally-fizzles-as-fed-s-inflation-fight-faces-cpi-test"
+      "title": "AT1 Bond Investors Are Underpricing Risk of Skipped Repayments",
+      "time": "Fri, 11 Dec 2026 11:31:41 GMT",
+      "summary": "A key metric for the riskiest type of bank debt suggests investors are dismissing the danger they won’t be repaid as expected, leaving them the most exposed to losses in years.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/at1-bond-investors-are-underpricing-risk-of-skipped-repayments"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Global Credit Markets Are Bracing for Record Debt Supply in 2027",
-      "time": "Thu, 10 Dec 2026 10:59 GMT",
-      "summary": "Competition for capital will intensify in 2027 as debt sales look set to post another record, with investors likely to demand higher risk premiums to soak up trillions of credit.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/global-credit-markets-are-bracing-for-record-debt-supply-in-2027"
+      "title": "US Dollar More Likely to Peak in Q1 2027, SocGen’s Juckes Says",
+      "time": "Fri, 11 Dec 2026 11:19:32 GMT",
+      "summary": "Kit Juckes, chief FX strategist at Societe Generale, offers his outlook for the US dollar with the currency headed for its longest weekly winning streak since President Donald Trump’s 2024 election victory. He speaks on “Bloomberg Brief.” (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-11/us-dollar-likely-peaks-in-q1-2027-socgen-s-juckes-says-video"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Abu Dhabi Fund Set for Windfall on IPO of Huawei’s $12 Billion AI Server Spinoff",
-      "time": "Thu, 10 Dec 2026 10:54 GMT",
-      "summary": "An Abu Dhabi private equity firm is in line for a windfall from the listing of a Huawei Technologies Co. spinoff, the latest example of an Emirati investor racking up gains from bets on Chinese technology companies.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/abu-dhabi-fund-set-for-windfall-on-ipo-of-huawei-s-12-billion-ai-server-spinoff"
+      "title": "EM Stocks Slump on AI Fears; Currencies Pare Losses",
+      "time": "Fri, 11 Dec 2026 03:31:14 GMT",
+      "summary": "Emerging-market currencies pared losses as the dollar weakened, even as concerns over artificial intelligence financing and the prospect of more US interest-rate hikes triggered selling in developing-nation stocks.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Tech stocks stabilise after sharp sell-off",
+      "time": "Fri, 11 Dec 2026 12:43:56 GMT",
+      "summary": "Wall Street set to open slightly higher after prospect of higher rates sparks latest bout of concern over AI trade",
+      "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Oil sinks to four-month low on Iran peace hopes",
+      "time": "Fri, 11 Dec 2026 11:21:45 GMT",
+      "summary": "Brent crude tumbles more than 5% following the ousting of Netanyahu as Israeli prime minister and US House resolution to withdraw troops",
+      "link": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1"
+    },
+    {
+      "source": "FT Markets",
+      "title": "South African envoy pitches metals deal in bid for invitation to Trump’s G20",
+      "time": "Fri, 11 Dec 2026 10:53:52 GMT",
+      "summary": "Ambassador Roelf Meyer offers Washington sweeping mineral concessions and up to $31bn worth of LNG purchases",
+      "link": "https://www.ft.com/content/3fcd023e-6dfd-4b60-ba8b-7f2ea4b99f70?syn-25a6b1a6=1"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Emerging markets aren’t what you think",
+      "time": "Fri, 11 Dec 2026 10:33:49 GMT",
+      "summary": "Just three chip stocks account for the entire return in the benchmark index this year",
+      "link": "https://www.ft.com/content/961e70ee-49ee-44bf-9d5c-062046b17938?syn-25a6b1a6=1"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Bessent’s market interventions fade as investors bet against ‘the house’",
+      "time": "Fri, 11 Dec 2026 09:45:00 GMT",
+      "summary": "The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries",
+      "link": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1"
     },
     {
       "source": "FT Markets",
       "title": "Where Trump and Democrats could compromise on US energy policy",
-      "time": "Thu, 10 Dec 2026 12:00 GMT",
+      "time": "Fri, 11 Dec 2026 08:07:44 GMT",
       "summary": "Ernest Moniz, former US energy secretary and Iran nuclear deal architect, discusses the implications of the midterm blue wave",
       "link": "https://www.ft.com/content/293169d2-7f91-4d49-b0d6-e1d0df39c964?syn-25a6b1a6=1"
     },
     {
       "source": "FT Markets",
-      "title": "FirstFT: Trump’s fury at the Fed",
-      "time": "Thu, 10 Dec 2026 11:20 GMT",
-      "summary": "Also in today’s newsletter: Nvidia’s delayed filing and Eisenkot on the cusp of forming a government in Israel",
-      "link": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1"
+      "title": "Stop worrying about stock market wealth effects",
+      "time": "Fri, 11 Dec 2026 06:30:10 GMT",
+      "summary": "A market crash could cause a recession, but consumption won’t be the crucial channel",
+      "link": "https://www.ft.com/content/4ffb332a-f9d1-4ef2-8b46-84a0a8b070be?syn-25a6b1a6=1"
     },
     {
       "source": "FT Markets",
-      "title": "US stocks set to fall as forecasts show more rate rises to come",
-      "time": "Thu, 10 Dec 2026 11:02 GMT",
-      "summary": "Futures point to Nasdaq 100 and S&amp;P 500 opening lower following hawkish interest rate projections",
+      "title": "Adventures in central bank bond buying",
+      "time": "Fri, 11 Dec 2026 06:00:10 GMT",
+      "summary": "None dare call it QE",
+      "link": "https://www.ft.com/content/c81fc290-73fb-4b20-8d41-1a7c19c4710e"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Rice prices surge as extreme weather hits global harvests",
+      "time": "Fri, 11 Dec 2026 05:00:20 GMT",
+      "summary": "Falling production and higher consumption threaten to drive up food inflation in Asia and west Africa",
+      "link": "https://www.ft.com/content/8d503533-b538-4b8b-80dd-292a5f6b0872?syn-25a6b1a6=1"
+    },
+    {
+      "source": "FT Markets",
+      "title": "The fundamental case for European equities",
+      "time": "Fri, 11 Dec 2026 05:00:12 GMT",
+      "summary": "Recent pullback in cyclical stocks comes despite better earnings growth trends and greater corporate resilience to shocks",
+      "link": "https://www.ft.com/content/0eca480f-918d-4ba4-bbf2-b80b2b6b0bab"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Stocks slide and dollar surges after Fed signals further rate rises",
+      "time": "Fri, 11 Dec 2026 01:23:09 GMT",
+      "summary": "Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation",
       "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
     },
     {
       "source": "FT Markets",
-      "title": "Lawsuit claims Kraken aided Belarus in prosecution of dissident",
-      "time": "Thu, 10 Dec 2026 11:00 GMT",
-      "summary": "US crypto exchange allegedly complied with information requests from Minsk that led to conviction in absentia",
-      "link": "https://www.ft.com/content/de98b8f4-fe04-4e30-ba65-c08b11108779?syn-25a6b1a6=1"
+      "title": "US regulators to scale back systemic risk designations for non-banks",
+      "time": "Thu, 10 Dec 2026 23:29:57 GMT",
+      "summary": "Trump administration to shift focus from individual institutions to risky practices across markets",
+      "link": "https://www.ft.com/content/a3bd3025-d6b1-4991-8272-c3a21265e5fa?syn-25a6b1a6=1"
     },
     {
       "source": "FT Markets",
-      "title": "Cantor Fitzgerald suing US-backed rare earths company in fee dispute",
-      "time": "Thu, 10 Dec 2026 11:00 GMT",
-      "summary": "ReElement Technologies has ties to the Pentagon and US commerce department",
-      "link": "https://www.ft.com/content/6404d506-999e-44b8-a981-35ca023b52f5?syn-25a6b1a6=1"
+      "title": "Unhedged Live: Lessons from 2026",
+      "time": "Thu, 10 Dec 2026 21:00:00 GMT",
+      "summary": "What we got wrong in a year of Warsh, war and the AI trade",
+      "link": "https://www.ft.com/content/ef266edc-e234-4396-ab95-48f328b62d74?syn-25a6b1a6=1"
     },
     {
       "source": "FT Markets",
-      "title": "US prosecutors lay out case against soldier who bet on Maduro raid",
-      "time": "Thu, 10 Dec 2026 11:00 GMT",
-      "summary": "Special forces operative’s $400,000 Polymarket windfall puts insider trading rules for prediction markets to the test",
-      "link": "https://www.ft.com/content/5b88d603-b0e9-4c1a-883c-184a337ef622?syn-25a6b1a6=1"
+      "title": "US regulator moves to ease Wall Street’s rules for record-keeping",
+      "time": "Thu, 10 Dec 2026 19:32:47 GMT",
+      "summary": "Securities and Exchange Commission aims to unwind restrictions on messaging apps and other communications that led to fines",
+      "link": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1"
     },
     {
       "source": "FT Markets",
-      "title": "Why Britain pays banks to sell gilts",
-      "time": "Thu, 10 Dec 2026 06:45 GMT",
-      "summary": "Syndication for the nation",
-      "link": "https://www.ft.com/content/b430a742-5392-4603-bf4f-6125f4af3c10"
+      "title": "Brazil taps low Chinese interest rates with its first ‘panda bond’",
+      "time": "Thu, 10 Dec 2026 16:23:50 GMT",
+      "summary": "Latin American government sells Rmb4.5bn in debt as part of move by President Lula to deepen ties with top trading partner",
+      "link": "https://www.ft.com/content/8af6564e-9a66-47fb-a533-36185b43224b?syn-25a6b1a6=1"
     },
     {
       "source": "FT Markets",
-      "title": "Hawks, flying in unison",
-      "time": "Thu, 10 Dec 2026 06:30 GMT",
-      "summary": "Plus, earnings are worryingly high",
-      "link": "https://www.ft.com/content/7ef50d1c-613e-4f11-9077-e7ef73b3245b?syn-25a6b1a6=1"
-    },
-    {
-      "source": "FT Markets",
-      "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
-      "time": "Thu, 10 Dec 2026 05:27 GMT",
-      "summary": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of its CEO’s affairs",
-      "link": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1"
-    },
-    {
-      "source": "FT Markets",
-      "title": "The London raider facing barbarians at its gate",
-      "time": "Thu, 10 Dec 2026 05:00 GMT",
-      "summary": "Melrose Industries received its own £8.8bn takeover offer from a private equity consortium",
-      "link": "https://www.ft.com/content/88b6732c-942b-4ba9-8015-70a6141ed398?syn-25a6b1a6=1"
-    },
-    {
-      "source": "FT Markets",
-      "title": "Lowest-rated junk issuers hit by higher borrowing costs",
-      "time": "Thu, 10 Dec 2026 05:00 GMT",
-      "summary": "Gap between triple C and double B issuers’ yields reaches widest since start of Covid-19 pandemic",
-      "link": "https://www.ft.com/content/7c4c0457-8e05-4791-999a-05945d74eb46?syn-25a6b1a6=1"
-    },
-    {
-      "source": "FT Markets",
-      "title": "Jensen Huang was not too big to fail. Neither is the AI trade",
-      "time": "Thu, 10 Dec 2026 05:00 GMT",
-      "summary": "Nvidia’s share price fall shows how easy it is to pierce the image of the indispensable CEO",
-      "link": "https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31?syn-25a6b1a6=1"
-    },
-    {
-      "source": "FT Markets",
-      "title": "Critical chemicals are the next hidden vulnerability",
-      "time": "Thu, 10 Dec 2026 05:00 GMT",
-      "summary": "There needs to be more visibility on industry data to identify risks and build resilience",
-      "link": "https://www.ft.com/content/781fbd2c-836e-41c0-aad1-be78a4606ff0"
-    },
-    {
-      "source": "FT Markets",
-      "title": "PKF accounting firms in US and UK in advanced talks to merge",
-      "time": "Wed, 09 Dec 2026 23:41 GMT",
-      "summary": "Expected deal involving PKF O’Connor Davies and PKF Littlejohn highlights how private equity is reshaping the industry",
-      "link": "https://www.ft.com/content/1c1a266e-b087-4d2f-8f2a-b3aae820f065?syn-25a6b1a6=1"
+      "title": "Wall Street banks given $60bn capital boost by final Basel rules",
+      "time": "Thu, 10 Dec 2026 15:24:23 GMT",
+      "summary": "Move marks major victory for lenders, which have lobbied regulators to loosen requirements",
+      "link": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1"
     },
     {
       "source": "MarketWatch Top",
-      "title": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
-      "time": "Thu, 10 Dec 2026 13:15 GMT",
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "time": "Fri, 11 Dec 2026 13:30:00 GMT",
+      "summary": "“My wife loves it and calls it her happy place.”",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I recover?",
+      "time": "Fri, 11 Dec 2026 13:00:00 GMT",
       "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
       "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
     },
     {
       "source": "MarketWatch Top",
+      "title": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
+      "time": "Fri, 11 Dec 2026 12:52:00 GMT",
+      "summary": "Plus, how Nvidia now plans to fight chip smuggling and when selling a losing stock can cut your tax bill.",
+      "link": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+      "time": "Fri, 11 Dec 2026 12:46:00 GMT",
+      "summary": "Recession risks are still underpriced by the market — and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on Friday.",
+      "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories"
+    },
+    {
+      "source": "MarketWatch Top",
       "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-      "time": "Thu, 10 Dec 2026 13:15 GMT",
+      "time": "Fri, 11 Dec 2026 12:30:00 GMT",
       "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
       "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
-      "time": "Thu, 10 Dec 2026 13:07 GMT",
-      "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI-chip revenue for the latest quarter.",
-      "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
+      "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+      "time": "Fri, 11 Dec 2026 12:04:00 GMT",
+      "summary": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
+      "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower.",
-      "time": "Thu, 10 Dec 2026 12:47 GMT",
-      "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
-      "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories"
+      "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+      "time": "Fri, 11 Dec 2026 11:51:00 GMT",
+      "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
+      "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories"
     },
     {
       "source": "MarketWatch Top",
-      "title": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
-      "time": "Thu, 10 Dec 2026 12:30 GMT",
-      "summary": "COVID, flu and RSV cases are all increasing right as the holiday season begins",
-      "link": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories"
+      "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+      "time": "Fri, 11 Dec 2026 11:28:00 GMT",
+      "summary": "Principal Financial has disclosed a security incident that is disrupting access for a 401(k) holders at a growing list of companies.",
+      "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
     },
     {
       "source": "MarketWatch Top",
-      "title": "One more Fed rate hike or three? Today’s inflation report could be the first test.",
-      "time": "Thu, 10 Dec 2026 12:27 GMT",
-      "summary": "The CPI report is in focus. Plus, Jensen Huang’s new $1 salary at Nvidia, Broadcom’s AI chip-sales boom and a “mega backdoor” Roth strategy for high earners.",
-      "link": "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75?mod=mw_rss_topstories"
+      "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
+      "time": "Fri, 11 Dec 2026 11:24:00 GMT",
+      "summary": "Fundstrat’s Tom Lee says investors are wary of buying stocks due to worries about AI financing, a hawkish Federal Reserve, cyberattacks and parallels with 2018.",
+      "link": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories"
     },
     {
       "source": "MarketWatch Top",
-      "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-      "time": "Thu, 10 Dec 2026 12:01 GMT",
-      "summary": "Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.",
-      "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories"
+      "title": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
+      "time": "Fri, 11 Dec 2026 10:02:00 GMT",
+      "summary": "“Jurassic World” star Chris Pratt and his wife, Katherine Schwarzenegger have sold their sprawling California megamansion for $17 million—nearly $3 million under their initial asking price.",
+      "link": "https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories"
     },
     {
-      "source": "MarketWatch Top",
-      "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
-      "time": "Thu, 10 Dec 2026 11:50 GMT",
-      "summary": "Nscale announced that it would be delaying construction of the major data center in West Virginia.",
-      "link": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories"
+      "source": "SCMP Business",
+      "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges protests",
+      "time": "Fri, 11 Dec 2026 13:02:54 +0000",
+      "summary": "Israel’s new Prime Minister Gadi Eisenkot got to work on Friday with calls to ease divisions and repair strained relations with the world, but his enraged predecessor Benjamin Netanyahu immediately urged protests to oust him.\nEisenkot, a former military chief who won parliament’s approval late on Thursday for a broad left-to-right coalition, promised to put an early priority on rehabilitating the ",
+      "link": "https://www.scmp.com/news/world/middle-east/article/3377789/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-protests"
+    },
+    {
+      "source": "SCMP Business",
+      "title": "Europe’s ineffective China policy may slip out of Brussels’ hands altogether",
+      "time": "Fri, 11 Dec 2026 12:30:08 +0000",
+      "summary": "Europe’s China policy could change from 2027 because the European Commission may lose the power to run it.\nHostility to China became European Union policy in 2019, when the commission declared Beijing a systemic rival. In 2023, it launched “de-risking”. Each subsequent frustration enlarged the economic security arsenal. The trade deficit grew regardless, while prime ministers courted Chinese inves",
+      "link": "https://www.scmp.com/opinion/world-opinion/article/3377472/europes-ineffective-china-policy-may-slip-out-brussels-hands-altogether"
+    },
+    {
+      "source": "SCMP Business",
+      "title": "French PM rams budget bill through after surviving no-confidence votes",
+      "time": "Fri, 11 Dec 2026 11:10:52 +0000",
+      "summary": "French Prime Minister Sebastien Lecornu survived two no-confidence votes on Friday and then rammed a second part of his 2027 budget through parliament in a move almost certain to trigger more votes on whether his administration survives or falls.\nLecornu has been trying to steer the budget through a deeply divided parliament, where jockeying before an April-May presidential election has snuffed ou",
+      "link": "https://www.scmp.com/news/world/europe/article/3377771/frances-government-survives-first-no-confidence-vote"
+    },
+    {
+      "source": "SCMP Business",
+      "title": "Car explosion kills 4 in central Kyiv",
+      "time": "Fri, 11 Dec 2026 10:55:56 +0000",
+      "summary": "An explosion in the centre of Kyiv on Friday left four people dead, the Ukrainian capital’s police and mayor said, in an incident that prosecutors are investigating as a “terrorist attack”.\n“Four people were killed in an explosion involving a car in the centre of Kyiv,” Mayor Vitali Klitschko said, with the police confirming the toll.\nAFP reporters at the scene saw two bodies lying next to the cha",
+      "link": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv"
+    },
+    {
+      "source": "SCMP Business",
+      "title": "A European fortress is unlikely even as EU wakes up to ‘China shock 2.0’",
+      "time": "Fri, 11 Dec 2026 08:30:08 +0000",
+      "summary": "Europe is finally waking up to the challenge of global competition and, in particular, to that posed by China’s export juggernaut.\nFor years, Europe viewed competition from within the blinkered confines of its single market. It failed to anticipate and appreciate the seismic changes taking place in the global economy, not least the scale and speed of China’s industrial transformation and the compe",
+      "link": "https://www.scmp.com/opinion/world-opinion/article/3377341/european-fortress-unlikely-even-eu-wakes-china-shock-20"
+    },
+    {
+      "source": "SCMP Business",
+      "title": "UK probes data breach after immigration flaws expose royals, tech leaders",
+      "time": "Fri, 11 Dec 2026 08:29:02 +0000",
+      "summary": "Britain said on Friday it was urgently investigating a potential breach of British nationals’ data after security flaws in immigration systems across six countries exposed records linked to Prince Harry, Meghan and millions of other travellers.\nThe vulnerabilities, disclosed by independent security researcher Eaton ‌Zveare on Thursday and since fixed, could have allowed unauthorised users to acces",
+      "link": "https://www.scmp.com/news/world/article/3377730/immigration-flaws-6-nations-exposed-passport-data-millions-including-royals"
+    },
+    {
+      "source": "SCMP Business",
+      "title": "Tiny blood spot snared Abby Choi killers, Comac wins large orders: SCMP’s 7 highlights",
+      "time": "Fri, 11 Dec 2026 04:15:06 +0000",
+      "summary": "We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting, please consider subscribing.\n1. China’s Comac wins orders for 210 C919 jets and 40 regional aircraft at air show\nComac, China’s leading civilian aircraft manufacturer",
+      "link": "https://www.scmp.com/news/world/article/3377673/tiny-blood-spot-snared-abby-choi-killers-comac-wins-large-orders-scmps-7-highlights"
+    },
+    {
+      "source": "SCMP Business",
+      "title": "From Nvidia to Jacky Liang, bias needn’t cloud truthful reporting",
+      "time": "Fri, 11 Dec 2026 01:30:07 +0000",
+      "summary": "Clarissa Ward, CNN’s chief international correspondent in London, recently appeared on the UnHerd podcast and described objectivity as a myth. She argued that journalists, like everyone else, brought biases to their work. These biases are shaped by upbringing, education, religion, ethnicity, gender, sexuality and general life experience.\nShe welcomed moving away from the old media habit of speakin",
+      "link": "https://www.scmp.com/opinion/world-opinion/article/3377454/nvidia-jacky-liang-bias-neednt-cloud-truthful-reporting"
+    },
+    {
+      "source": "SCMP Business",
+      "title": "Meghan’s father Thomas Markle pleads not guilty to child abuse material charges",
+      "time": "Thu, 10 Dec 2026 23:01:58 +0000",
+      "summary": "Thomas Wayne Markle, the estranged father of Meghan, the Duchess of Sussex, pleaded not guilty Thursday to charges that he kept child sexual abuse material, including photos where officials say Markle himself was pictured with prepubescent children.\nMarkle, 82, appeared at an arraignment hearing in federal court in Los Angeles wearing a light-coloured jail jumpsuit and seated in a wheelchair. He s",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3377657/thomas-markle-pleads-not-guilty-los-angeles-child-sexual-abuse-material-charges"
+    },
+    {
+      "source": "SCMP Business",
+      "title": "Don McLean, US singer-songwriter behind American Pie, dead at 81",
+      "time": "Thu, 10 Dec 2026 22:38:43 +0000",
+      "summary": "Don McLean, the US singer whose anthemic 1971 hit “American Pie” chronicled a generational loss of innocence with the death of Buddy Holly, has died in California. He was 81.\nThe singer-songwriter, whose heart-wrenching hit “Vincent” imagined the interior life of painter Vincent van Gogh, died of a heart attack brought on by complications from heart disease, Kirt Webster, McLean’s brand manager sa",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3377656/don-mclean-who-wrote-masterpiece-eulogy-american-pie-dies-81"
+    },
+    {
+      "source": "SCMP Business",
+      "title": "In a first, Canada has secretly launched its own overseas spy service, Carney says",
+      "time": "Thu, 10 Dec 2026 21:37:27 +0000",
+      "summary": "For the past 18 months, Canadian intelligence officials have been secretly recruiting agents and deploying them to countries around the world, where they are now operating.\nThe secret operation, code-named Arcturus after a red giant star in the northern constellation Bootes, was known to only a select group of government officials.\nOn Thursday, Prime Minister Mark Carney confirmed that Canada has ",
+      "link": "https://www.scmp.com/news/us/article/3377655/first-canada-secretly-launched-its-own-overseas-spy-service-pm-mark-carney"
+    },
+    {
+      "source": "SCMP Business",
+      "title": "France’s Le Pen says she will not speak English if president",
+      "time": "Thu, 10 Dec 2026 21:24:15 +0000",
+      "summary": "Far-right presidential front runner Marine Le Pen said she had abandoned efforts to learn English, insisting that France’s president should champion the French language.\nFrance often views French as a key component of national identity and has long fretted about the erosion of its language under English assault.\nThe Eurosceptic Le Pen, who ran for president in 2012, 2017 and 2022, is in her strong",
+      "link": "https://www.scmp.com/news/world/europe/article/3377654/frances-marine-le-pen-says-she-will-not-speak-english-if-she-wins-presidency"
+    },
+    {
+      "source": "SCMP Business",
+      "title": "Eisenkot ousts Netanyahu, takes power in Israel with fragile government",
+      "time": "Thu, 10 Dec 2026 20:43:49 +0000",
+      "summary": "Former ⁠Israeli army chief Gadi Eisenkot ousted Benjamin Netanyahu as prime minister on Thursday, winning parliamentary approval for a fragile minority government that ends the veteran leader’s grip on power but faces daunting challenges at home and abroad.\nEisenkot, 66, won by a 58-50 vote with 11 abstentions in the 120-seat parliament that points to the deep fractures running through Israeli pol",
+      "link": "https://www.scmp.com/news/world/middle-east/article/3377653/israels-gadi-eisenkot-ousts-netanyahu-takes-power-fragile-new-government"
+    },
+    {
+      "source": "SCMP Business",
+      "title": "Salman Rushdie attacker gets 10 more years in US prison on terror charges",
+      "time": "Thu, 10 Dec 2026 19:53:36 +0000",
+      "summary": "The American-Lebanese man who attacked novelist Salman Rushdie with a knife in 2022 was sentenced on Thursday to an additional 10 years in prison on federal terror charges.\nHadi Matar, 29, is already serving a 25-year sentence after he was convicted at the state level of attempted murder and assault for the stabbing, which left Rushdie blind in one eye.\nThe assault at a New York cultural festival ",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3377651/salman-rushdies-attacker-sentenced-10-years-federal-prison-over-authors-stabbing"
+    },
+    {
+      "source": "SCMP Business",
+      "title": "UN delays leadership poll as Britain opposes UAE candidate: sources",
+      "time": "Thu, 10 Dec 2026 19:17:14 +0000",
+      "summary": "An 11th informal poll to help pick the next UN secretary general will be delayed until after next week’s G20 summit, a diplomatic source and a source familiar with the plans said, pushing the global body perilously close to having no sitting leader for the first time in more than 65 years.\nThe poll ‌in the 15-member Security Council, which had been planned for Friday, will now be held on early Wed",
+      "link": "https://www.scmp.com/news/world/europe/article/3377650/un-delay-poll-next-leader-britain-holds-firm-against-uae-candidate-sources-say"
+    },
+    {
+      "source": "SCMP Business",
+      "title": "Spain seeks 28 years for man accused of letting stranger rape unconscious partner",
+      "time": "Thu, 10 Dec 2026 18:37:17 +0000",
+      "summary": "Spanish prosecutors are seeking 28 years in prison for a man who allegedly allowed a stranger to rape his mentally vulnerable partner while she was unconscious, according to an indictment seen by Agence France-Presse on Thursday.\nThe case echoes that of Dominique Pelicot in France, who enlisted dozens of men to rape his wife Gisele while she was unconscious, raising greater awareness of such crime",
+      "link": "https://www.scmp.com/news/world/europe/article/3377648/spain-seeks-28-years-man-accused-letting-stranger-rape-unconscious-partner"
     }
   ],
   "sources": [
@@ -634,7 +782,22 @@
       "name": "CoinGecko",
       "type": "JSON",
       "url": "https://api.coingecko.com/api/v3/simple/price"
+    },
+    {
+      "name": "CNBC Top",
+      "type": "RSS",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
+    },
+    {
+      "name": "SCMP Business",
+      "type": "RSS",
+      "url": "https://www.scmp.com/rss/5/feed"
+    },
+    {
+      "name": "Yahoo Finance (chart API)",
+      "type": "JSON",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/"
     }
   ],
-  "notes": "数据源：RSS(CNBC Top、Bloomberg、FT、MarketWatch，12/10-12/11) + AkShare期货（COMEX金银铜、原油）+ CoinGecko(加密) + web_search（Investopedia/MTC确认美股12/10收盘点位）。口径：indices 中美股为12/10收盘（标普7,046.57 -2.91%、道指-1,587点 -3.13%、纳指-3.03%），恒指/日经为12/10收盘；futures为12/11盘前快照；商品为12/10-12/11实时；NQ期指-1.88%为12/11盘前。11月CPI符合预期（3.7%/核心2.9%），但Fed紧缩+AI融资担忧主导抛售。A股数据见 a-shares.json。"
+  "notes": "数据源：RSS(CNBC Top、Bloomberg、FT Markets、MarketWatch、SCMP，12/11) + Yahoo Finance chart API（美股/亚太指数、期指、商品、汇率、个股）+ CoinGecko（加密）。AkShare 东方财富接口本次 SSL 报错，A股数据改用 Yahoo 000001.SS 兜底。"
 }

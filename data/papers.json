@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10",
- "date": "2026-12-10T16:00:00",
- "total_papers": 936,
- "new_papers": 10,
+ "updated": "2026-12-11",
+ "date": "2026-12-11T16:05:50",
+ "total_papers": 961,
+ "new_papers": 25,
  "papers": [
   {
    "title": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
@@ -23339,6 +23339,420 @@
    "reason": "AD/VLA/world-model 相关",
    "in_dashboard": true,
    "is_new": false
+  },
+  {
+   "arxiv_id": "2612.17126",
+   "title": "Boosting Driving World Models with LiDAR Supervision",
+   "authors": "Stéphane Eilles-Chan Way, Nicolas Sereyjol-Garros, Renaud Marlet, Nermin Samet, Victor Besnier",
+   "abstract": "Driving world models have made significant progress in generating realistic future frames conditioned on ego vehicle actions. Effective approaches rely on image-derived geometric supervision, however, overlook accurate $360^\\circ$ LiDAR measurements available in many autonomous driving settings. We introduce JoLI, to the best of our knowledge, the first open driving world model that jointly generates RGB videos and LiDAR range images. Our dual-stream architecture uses ray-based cross-modal attention to leverage LiDAR measurements for improved video generation, without requiring LiDAR observations at inference. We further propose trajectory-aligned AdaLN with raxel-based conditioning for spatially explicit motion guidance and a ray-local coordinate system for cross-modal geometric alignment. Extensive experiments show state-of-the-art video quality and trajectory adherence on nuScenes, achieving an FVD of 59 and reducing mean ADE by 43% compared with the strongest competing baseline. Our method also demonstrates strong zero-shot generalization across driving datasets, and competitive LiDAR generation. Code is available at https://github.com/stephecw/JoLI.",
+   "summary": "Driving world models have made significant progress in generating realistic future frames conditioned on ego vehicle actions. Effective approaches rely on image-derived geometric supervision, however, overlook accurate $360^\\circ$ LiDAR measurements available in many autonomous driving settings. We introduce JoLI, to t",
+   "published": "2026-12-10",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "url": "https://arxiv.org/abs/2612.17126v1",
+   "relevance": 4,
+   "relevance_note": "world-models-ad · 评分 4/5",
+   "score": 4,
+   "topic": "world-models-ad"
+  },
+  {
+   "arxiv_id": "2612.17071",
+   "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+   "authors": "Tianyi Yang, Chenjin Wang, Zexuan Wen, Tiangang Luo, Tianle Chen, Zihan Zhou, Jun Gao, Wenzheng Chen",
+   "abstract": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. However, traffic events and participant behavior remain encoded in externally supplied layouts and trajectories rather than generated autonomously as the world evolves. We introduce DriveVerse, an agentic driving world model that autonomously constructs safety-critical scenarios and supports closed-loop interaction with driving policies. Built around a shared harness, DriveVerse integrates VLM-based subagents, a traffic execution layer, and a controllable multi-view video generator. Its inner interaction loop couples event composition, online actor control, state updates, and multi-view synthesis, while its outer refinement loop uses reference-grounded solvability assessment and experience memory to guide scenario construction. Using this framework, we construct the DriveVerse Benchmark of 90 Waymo-grounded scenarios featuring compound traffic conflicts, each supported by a successful reference rollout. Across 720 closed-loop rollouts, eight driving-policy configurations achieve success rates of only 20--50%, exposing substantial capability gaps. Further experiments validate targeted online actor control, reference-policy competence, and experience-guided scenario refinement. Our pipeline and benchmark will be publicly released.",
+   "summary": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. However, traffic events and participant behavior remain encoded in externally supplied layouts and trajectories rather than generated autonomously as the world evolves. We introduce",
+   "published": "2026-12-10",
+   "categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "url": "https://arxiv.org/abs/2612.17071v1",
+   "relevance": 5,
+   "relevance_note": "world-models-ad · 评分 5/5",
+   "score": 5,
+   "topic": "world-models-ad"
+  },
+  {
+   "arxiv_id": "2612.16385",
+   "title": "DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing",
+   "authors": "Zirui Li, Zhiqi Mao, Dongming Wu, Qihang Huang, Zhan Chen, Zhidong Wang, Zitong Shan, Ziwei Liu, Chen Lv",
+   "abstract": "A driving policy that fails in a specific situation is usually repaired by fine-tuning on demonstrations, which needs expert actions where it fails and can erode behaviour that worked before. We present DriveSurgeon, to our knowledge the first application of weight-space programming (WSP) to end-to-end autonomous driving: a large language model (LLM) agent repairs a frozen driving policy by editing a few of its weights directly. The agent reads weights and recorded features, writes new values in closed form, tests them in budgeted closed-loop rollouts, and may submit only a candidate that passes retention checks on ordinary driving; it uses no backpropagation and no expert actions in the failing situation. In CARLA, the agent edits 265 of the 69 million parameters of a TransFuser v6 policy, turning a never-active neuron into a detector of a car cutting in and wiring it to the brake. On cut-in-and-brake routes in two towns the agent never drove, strict success rises from 25.0 % to 83.3 %, and to 75.0 % in a repeat pass, with no route broken, and on 141 ordinary routes it completes 93.6 % in a single pass with no reproducible regression and unchanged route times; an agent that practised only on the failing scenario instead stalled the car on 27.7 % of them. In MetaDrive, all 18 sessions significantly improve a policy under localization drift; with retention checks, drifted success doubles from 21.0 % to 42.9 % while clean success stays at 98.8 %.",
+   "summary": "A driving policy that fails in a specific situation is usually repaired by fine-tuning on demonstrations, which needs expert actions where it fails and can erode behaviour that worked before. We present DriveSurgeon, to our knowledge the first application of weight-space programming (WSP) to end-to-end autonomous drivi",
+   "published": "2026-12-10",
+   "categories": [
+    "cs.RO"
+   ],
+   "url": "https://arxiv.org/abs/2612.16385v1",
+   "relevance": 4,
+   "relevance_note": "e2e-autonomous-driving · 评分 4/5",
+   "score": 4,
+   "topic": "e2e-autonomous-driving"
+  },
+  {
+   "arxiv_id": "2612.14725",
+   "title": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
+   "authors": "Ying Yuan, Wenze Zhang, Chunmian Lin, Lei Yang, Chuang Zhang, Kan Guo, Zhanwen Liu",
+   "abstract": "Multimodal Large Language Models (MLLMs) have opened a new frontier for individual-vehicle intelligence, yet their potential in vehicle-infrastructure cooperation remains conspicuously untapped. At the core of this gap lies the absence of a rigorous benchmark tailored for the coupled demand of cross-view understanding and trajectory generation. To this end, we introduce CoVL-Bench, the first vision-language reasoning and planning benchmark for cooperative driving. Specifically, a human-in-the-loop pipeline is developed for heterogeneous-view alignment, enrichment, annotation and verification, resulting in CoVL-QA dataset with more than 10K viewpoint-specific scene description and 164K Q&A pairs. On the top of it, we propose CoVL-Drive, an open-ended scene comprehension and end-to-end motion planning framework that incorporates cross-view grounding (CVG) for spatially-valid correspondence with adaptive interaction modeling (AIM) for jointly spatial-temporal association across multimodal tokens. Empirical studies demonstrate that CoVL-Drive achieves the state-of-the-art reasoning and planning performance against all counterparts, with particularly substantial relative reductions in average L2 error and collision rate by 35.8% and 95.0%, respectively.",
+   "summary": "Multimodal Large Language Models (MLLMs) have opened a new frontier for individual-vehicle intelligence, yet their potential in vehicle-infrastructure cooperation remains conspicuously untapped. At the core of this gap lies the absence of a rigorous benchmark tailored for the coupled demand of cross-view understanding ",
+   "published": "2026-12-09",
+   "categories": [
+    "cs.AI",
+    "cs.RO"
+   ],
+   "url": "https://arxiv.org/abs/2612.14725v1",
+   "relevance": 4,
+   "relevance_note": "vla-autonomous-driving · 评分 4/5",
+   "score": 4,
+   "topic": "vla-autonomous-driving"
+  },
+  {
+   "arxiv_id": "2612.14504",
+   "title": "InteractVLA: Self-Improving Autonomous Driving through Imagined Interaction",
+   "authors": "Pin Tang, Guoqing Wang, Xiangxuan Ren, Haoyu Zhao, Guodongfang Zhao, Liping Hou, Chao Ma",
+   "abstract": "Vision-Language-Action (VLA) models have shown strong potential for autonomous driving, yet their learning remains largely confined to fixed offline demonstrations. Such offline training provides little supervision from the states and consequences induced by the policy's own decisions, limiting continual self-improvement. We present InteractVLA, a framework for self-improving autonomous driving through imagined interaction. Rather than using predicted futures only for reasoning or action evaluation, InteractVLA converts action-conditioned future transitions into multi-step policy-induced experience for policy optimization. To enable efficient imagined interaction, we introduce an Asymmetric Action-Transition Dual Transformer that jointly performs action generation and transition modeling within a single forward pass, while compact transition tokens capture action-induced changes without reconstructing complete future observations. We further propose interaction-aware feedback to maintain reliable supervision as imagined states deviate from logged traffic, together with an interaction-specific return-to-go objective for temporal credit assignment under GRPO. On NAVSIM v1, NAVHARD, and Bench2Drive, InteractVLA achieves 93.2 PDMS, 41.2 EPDMS, and a Driving Score of 91.13, respectively. Under 5-second continued planning on NAVSIM, it achieves 88.3 PDMS, outperforming DynVLA by 8.4 points. These results demonstrate the effectiveness of learning from imagined interactions for self-improving autonomous driving.",
+   "summary": "Vision-Language-Action (VLA) models have shown strong potential for autonomous driving, yet their learning remains largely confined to fixed offline demonstrations. Such offline training provides little supervision from the states and consequences induced by the policy's own decisions, limiting continual self-improveme",
+   "published": "2026-12-09",
+   "categories": [
+    "cs.CV"
+   ],
+   "url": "https://arxiv.org/abs/2612.14504v1",
+   "relevance": 5,
+   "relevance_note": "vla-autonomous-driving · 评分 5/5",
+   "score": 5,
+   "topic": "vla-autonomous-driving"
+  },
+  {
+   "arxiv_id": "2612.12541",
+   "title": "DriveMoT: A Mixture of Transformers with Plug-in Visual Experts for Driving World Action Modeling",
+   "authors": "Jiaming Liu, Xin Ye, Philip Jacobson, Sungheon Park, Liam Merino, Zhen Li, Yimeng Zhang, Burhan Yaman",
+   "abstract": "Despite the promising results of world action models (WAMs) for planning in autonomous driving, their training objectives mainly target the generated video and trajectories. The semantic and geometric content of their intermediate features, which is crucial for planning, typically receives no direct supervision. We introduce DriveMoT, a unified framework that efficiently incorporates additional visual supervision into planning-oriented WAMs. Its mixture-of-transformers (MoT) backbone jointly denoises future video latents and ego trajectories. A plug-in visual expert explicitly supervises the future representations used for planning with the outputs of a frozen teacher, either DINOv3 features or metric depth. Because the backbone never reads the visual expert, such an expert is needed only during training. It can be omitted at inference without introducing any planning latency. Under matched NAVSIM-only training conditions, both instantiations improve planning on NAVSIM and NAVSIM-v2. On navhard, DriveMoT-DINO reaches 41.0 EPDMS, 7.6% above the strongest compared driving WAM. Scaling to 1,000 additional hours of driving videos without human annotations or trajectory supervision further raises this score by 7.1% to 43.9. Further evaluations demonstrate zero-shot planning on nuScenes and in closed-loop HUGSIM driving, as well as robust planning under visual corruptions.",
+   "summary": "Despite the promising results of world action models (WAMs) for planning in autonomous driving, their training objectives mainly target the generated video and trajectories. The semantic and geometric content of their intermediate features, which is crucial for planning, typically receives no direct supervision. We int",
+   "published": "2026-12-08",
+   "categories": [
+    "cs.CV"
+   ],
+   "url": "https://arxiv.org/abs/2612.12541v1",
+   "relevance": 5,
+   "relevance_note": "world-models-ad · 评分 5/5",
+   "score": 5,
+   "topic": "world-models-ad"
+  },
+  {
+   "arxiv_id": "2612.07060",
+   "title": "Reason Slowly, Drive Fast: Distilling Explicit Reasoning into Latent Tokens for End-to-End Driving",
+   "authors": "Yifeng Xiong, Chenxi Lin, Feng Qiao, Wei Liu, Yikai Wang, Xiaohui Xie, Xianming Liu, Hang Zhang",
+   "abstract": "Reasoning can improve end-to-end driving in rare and ambiguous scenarios, but placing explicit reasoning on the inference path introduces sequential computation that is undesirable for latency-sensitive deployment. We present RIDE (Reasoning Internalization through Distillation for Efficient Driving), a framework that internalizes explicit reasoning into latent decision tokens, preserving its benefits for planning without generating reasoning traces at inference. RIDE employs two structurally identical VLM paths that differ in their access to reasoning. The slow path processes driving context together with verified reasoning text, compressing this information into latent decision tokens that serve as the semantic interface to the lightweight downstream modules. We then freeze the slow path and initialize the fast path from its weights. Through self-distillation, the fast path learns to match the slow path's latent decision tokens using driving inputs alone. At inference, the fast path requires only one serial VLM backbone pass, while lightweight downstream modules reuse the latent state for trajectory generation. On WOD-E2E, our 2B model achieves a test Rater Feedback Score of 8.0163, placing it among the strongest reported methods while maintaining substantially lower inference latency. Controlled analyses further show that explicit reasoning improves planning and the effectiveness of reasoning internalization. These results suggest that explicit reasoning need not remain on the inference path to benefit long-tail driving.",
+   "summary": "Reasoning can improve end-to-end driving in rare and ambiguous scenarios, but placing explicit reasoning on the inference path introduces sequential computation that is undesirable for latency-sensitive deployment. We present RIDE (Reasoning Internalization through Distillation for Efficient Driving), a framework that ",
+   "published": "2026-12-04",
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+   ],
+   "url": "https://arxiv.org/abs/2612.07060v1",
+   "relevance": 5,
+   "relevance_note": "e2e-autonomous-driving · 评分 5/5",
+   "score": 5,
+   "topic": "e2e-autonomous-driving"
+  },
+  {
+   "arxiv_id": "2612.16123",
+   "title": "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies",
+   "authors": "Ruoyu Wang, Mingyu Ma, Xintong Liu, Shengyao Zhou, Ying Wang, Rui Qian, Dawen Tian, Wenqi Ren",
+   "abstract": "In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities. However, longer action chunks slow the model's response to new information, whereas shorter chunks are more prone to motion discontinuities due to mode switching. Therefore, selecting the optimal chunk length remains a major challenge. Existing methods based on empirically selected chunk lengths constrain the performance and scalability of VLA models across different manipulation tasks during inference. To address this issue, we propose Interaction-Guided Action Chunking (IGAC), an adaptive action chunking strategy. This strategy determines the initial execution horizon based on the degree of disagreement among candidate actions and uses gripper feedback and wrist-view visual observations to drive a hidden semi-Markov model that adaptively adjusts the execution horizon. Results across multiple simulation environments and real robots demonstrate that our method significantly outperforms existing state-of-the-art methods. The source code and pretrained models will be publicly released upon acceptance.",
+   "summary": "In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities. However, longer action chunks slow the model's response to new information, whereas shorter chunks are more prone to motion discontinuities due to mode switching. Therefore, selecting the optimal ",
+   "published": "2026-12-10",
+   "categories": [
+    "cs.RO"
+   ],
+   "url": "https://arxiv.org/abs/2612.16123v1",
+   "relevance": 3,
+   "relevance_note": "vla-autonomous-driving · 评分 3/5",
+   "score": 3,
+   "topic": "vla-autonomous-driving"
+  },
+  {
+   "arxiv_id": "2612.12293",
+   "title": "RAPID: Route-Conditioned Diffusion for Controllable Motion Generation",
+   "authors": "Wenxing Lan, Qingquan Zhang, Jialin Liu, Bo Yuan, Huanhuan Chen, Xin Yao",
+   "abstract": "Simulation-based testing of autonomous driving systems requires realistic, topology-aware, and controllable multi-vehicle motion generation. However, existing diffusion-based generators typically operate in Cartesian or control spaces, leaving road topology implicit and often producing map-infeasible trajectories. Furthermore, existing control mechanisms either require costly inference-time optimization and carefully designed guidance objectives or are restricted to semantic behaviors predefined during training. We propose RAPID, a route-conditioned diffusion framework for topology-consistent multi-vehicle motion generation with flexible route-level control. RAPID aligns the diffusion space with road topology through a compact incremental Fren{é}t representation. A complementary route-informed Gaussian prior derived from lightweight motion prototypes initializes finite-step sampling in route- and motion-consistent regions. RAPID then jointly denoises the future motions of all vehicles while conditioning on scene context, motion histories, and vehicle-specific reference routes, enabling scene-adaptive lane-sequence control without inference-time optimization or restriction to predefined semantic modes. On Argoverse~2 and WOMD, RAPID achieves the best kinematic realism and topology compliance, reducing off-road rates by 88\\% and 94\\%, respectively, relative to the strongest baselines, with over 99\\% road compliance. It also achieves competitive interaction realism and top-two performance in both displacement metrics. It attains a 0.998 control success rate at 1.4~s generation latency. Furthermore, its applications to closed-loop simulation and predictor-targeted hard-case generation highlight its potential for autonomous driving system testing.",
+   "summary": "Simulation-based testing of autonomous driving systems requires realistic, topology-aware, and controllable multi-vehicle motion generation. However, existing diffusion-based generators typically operate in Cartesian or control spaces, leaving road topology implicit and often producing map-infeasible trajectories. Furt",
+   "published": "2026-12-08",
+   "categories": [
+    "cs.RO"
+   ],
+   "url": "https://arxiv.org/abs/2612.12293v1",
+   "relevance": 4,
+   "relevance_note": "Planning · 评分 4/5",
+   "score": 4,
+   "topic": "Planning"
+  },
+  {
+   "arxiv_id": "2612.13021",
+   "title": "Retrospection, Inspection and Prospection: Holistic Temporal Modeling for Vision-and-Language Navigation",
+   "authors": "Nan Song, Bozhou Zhang, Xiatian Zhu, Jiankang Deng, Li Zhang",
+   "abstract": "Large vision-language models (VLMs) have shown promising capabilities in scene understanding, enhancing the explainability of driving behaviors and interactivity with users. Existing methods primarily fine-tune general-purpose VLMs on multi-view images and driving-related text, or integrate them with end-to-end (E2E) driving systems. However, these approaches often lack effective cross-view interaction, task-specific adaptation, and structured spatial and motion priors required for complex driving scenarios. To address these limitations, we propose a novel vision-language framework tailored for autonomous driving, called TriPNav. Our framework emulates modern E2E driving paradigms by incorporating holistic scene understanding and a task-specialized structure into VLMs. Specifically, we introduce a Preliminary Interaction (PI) encoder to capture cross-view scene relationships through alternating attention, and Parallel LoRA (P-LoRA) to enable specialized reasoning across perception, prediction, and planning tasks. Furthermore, we integrate intermediate features from a pretrained E2E driving model, enriched with numerical and textual prompts, to enhance spatial awareness and motion understanding. Extensive experiments on DriveLM demonstrate that TriPNav consistently improves three representative VLM backbones, achieving absolute Final Score gains of 1.57, 1.58, and 1.72 points, respectively. On nuScenes-QA, TriPNav achieves 51.8% overall accuracy, outperforming the strongest compared baseline by 1.3 percentage points.",
+   "summary": "Large vision-language models (VLMs) have shown promising capabilities in scene understanding, enhancing the explainability of driving behaviors and interactivity with users. Existing methods primarily fine-tune general-purpose VLMs on multi-view images and driving-related text, or integrate them with end-to-end (E2E) d",
+   "published": "2026-12-08",
+   "categories": [
+    "cs.RO"
+   ],
+   "url": "https://arxiv.org/abs/2612.13021v1",
+   "relevance": 4,
+   "relevance_note": "vla-autonomous-driving · 评分 4/5",
+   "score": 4,
+   "topic": "vla-autonomous-driving"
+  },
+  {
+   "arxiv_id": "2612.06567",
+   "title": "SirenScene: Evaluating Video World Models in Emergency-Vehicle Scenarios",
+   "authors": "Yang Chen, Yicheng Zhu, Tianmu Zhao, Fan Zuo, Zhenning Li, Tao Li, Zilin Bian",
+   "abstract": "Recent video world models can generate visually convincing driving scenes, but their ability to reproduce realistic traffic interactions remains uncertain. In particular, it is unclear whether these models can capture how surrounding vehicles adapt their behavior when an event changes their driving obligations. We investigate this question through emergency-vehicle (EMV) encounters, where appropriate responses depend on warning signals, road geometry, and the positions of nearby vehicles. We introduce SirenScene, an image-to-video benchmark containing eight CARLA scenarios with controlled emergency conditions and simulation-grounded road geometry. For conditions involving an EMV, matched inputs share the same initial frame and differ only in the description of its lights and siren without specifying how surrounding vehicles should respond. We develop a map-based evaluation pipeline that reconstructs vehicle movements from generated videos and assesses three dimensions: visual plausibility, traffic realism, and physical consistency. The evaluation is validated using scripted CARLA trajectories and supported by reference interactions from SUMO-CARLA co-simulation. Across ten open-weight models and 1,160 generated videos, activating the EMV's lights and siren produces no statistically distinguishable improvement in strict yielding in the chase-camera view (paired difference -0.004, 95% CI [-0.026, 0.017]). These results reveal a gap between generating emergency-vehicle scenes and generating the corresponding traffic responses.",
+   "summary": "Recent video world models can generate visually convincing driving scenes, but their ability to reproduce realistic traffic interactions remains uncertain. In particular, it is unclear whether these models can capture how surrounding vehicles adapt their behavior when an event changes their driving obligations. We inve",
+   "published": "2026-12-03",
+   "categories": [
+    "cs.CV"
+   ],
+   "url": "https://arxiv.org/abs/2612.06567v1",
+   "relevance": 4,
+   "relevance_note": "world-models-ad · 评分 4/5",
+   "score": 4,
+   "topic": "world-models-ad"
+  },
+  {
+   "arxiv_id": "2612.13933",
+   "title": "Scalable Rollout Generation for Generative Driving Simulators",
+   "authors": "Shashanka Venkataramanan, Davide Abati, Fatih Porikli, Amirhossein Habibian",
+   "abstract": "Generative simulators are emerging as a promising foundation for post-training of autonomous driving policies. However, scaling training in these environments is limited by the cost of sensor simulation and the sequential dependency between observation rendering and policy inference. The simulator waits for the policy to predict the next ego pose, while the policy waits for the resulting observation before replanning. This ordering introduces idle time and limits rollout throughput. Inspired by speculative decoding, we introduce Speculative Rendering, a rollout generation framework that speculates future simulation states ahead of planner execution. Our approach renders future observations in parallel with the planner, and employs a verifier to determine whether the speculated state remains sufficiently close to the realized state. When the divergence exceeds an acceptance threshold, the speculated renders are discarded and the simulator state is resynchronized with the target planner. We evaluate Speculative Rendering for GRPO post-training of AutoVLA using WorldEngine, a generative driving simulator. Speculative Rendering reduces mean simulation-step latency from 364 to 138 ms and lowers rollout-generation cost from 840 to 488 H100 GPU-hours, a 42% reduction. The resulting policy trained on speculative rollouts improves PDMS on the challenging navtest-failure benchmark by 12.66% and remain within 1% of the performance obtained using standard sequential rendering.",
+   "summary": "Generative simulators are emerging as a promising foundation for post-training of autonomous driving policies. However, scaling training in these environments is limited by the cost of sensor simulation and the sequential dependency between observation rendering and policy inference. The simulator waits for the policy ",
+   "published": "2026-12-08",
+   "categories": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "url": "https://arxiv.org/abs/2612.13933v1",
+   "relevance": 4,
+   "relevance_note": "world-models-ad · 评分 4/5",
+   "score": 4,
+   "topic": "world-models-ad"
+  },
+  {
+   "arxiv_id": "2612.12136",
+   "title": "AGT: Amodal 4D Reconstruction from Obstructed Driving Videos",
+   "authors": "Bodong Bi, Nuo Chen, Hongyu Xu, Xiaoqiang Kong, Baoru Huang, Anh Nguyen, Yang Zhou, Zhiwen Fan",
+   "abstract": "With the recent advancement of 4D Gaussian Splatting (4DGS) reconstruction, autonomous driving policies are increasingly trained and evaluated in reconstructed simulation worlds. However, these reconstructions rely on clean, curated data from dedicated autonomous driving datasets, which limits their scale. In-the-wild driving videos are abundant on the web, but they carry no annotations and are obstructed by occluders, reflections and watermarks. To bridge this gap, we present Amodal Gaussian Transformer (AGT), a feed-forward model for amodal 4D reconstruction. It reconstructs the full 4D scene from obstructed driving videos, including the parts that camera-attached occluders hide. As the camera moves, other frames observe part of each occluded region, and no input frame observes the rest. AGT therefore reconstructs the observed part from the input frames in a single forward pass and fills only the unobserved part with generative completion. To train and evaluate the model, we build AmodalDrive, a dataset synthesized from dashcam videos and curated driving datasets. Trained only on the Waymo part of AmodalDrive, AGT outperforms prior feed-forward and per-scene optimization methods by 3 dB in PSNR on its test split. It also transfers to other datasets without fine-tuning and to real in-the-wild driving videos. In closed-loop simulation, scenes reconstructed by AGT are more consistent with a clean reference world than those of the baseline method.",
+   "summary": "With the recent advancement of 4D Gaussian Splatting (4DGS) reconstruction, autonomous driving policies are increasingly trained and evaluated in reconstructed simulation worlds. However, these reconstructions rely on clean, curated data from dedicated autonomous driving datasets, which limits their scale. In-the-wild ",
+   "published": "2026-12-07",
+   "categories": [
+    "cs.CV"
+   ],
+   "url": "https://arxiv.org/abs/2612.12136v1",
+   "relevance": 3,
+   "relevance_note": "world-models-ad · 评分 3/5",
+   "score": 3,
+   "topic": "world-models-ad"
+  },
+  {
+   "arxiv_id": "2612.16599",
+   "title": "SL-MAP: Leveraging Subjective Logic for Hierarchical HD Map Assessment in Autonomous Driving",
+   "authors": "Stefan Orf, Oliver Conder, Sven Ochs, Marc René Zofka, J. Marius Zöllner",
+   "abstract": "Among the most crucial components of autonomous driving (AD) are high-definition (HD) maps. HD maps can be feature-based or rasterized, each with its own advantages. Many elements of the AD system rely on their functionality. Failures there could lead to efficiency loss or, worse, to reduced safety. Thus, the AD system must be aware of faults within the map. This article presents a method for recognizing different faults in feature-based maps and for deriving an overall functionality statement. Three different fault categories, each with a different detection technique, are presented. Topological faults refer to failures that concern the structure and connection of map elements. Geometrical faults in map elements are recognized through their unusual shape. By using external data in the form of grid maps, contextual faults are detected. Subjective logic (SL) plays an essential role in the presented method, as it allows for modelling opinions by explicitly defining an uncertainty via the absence of knowledge. This article shows that different methods for deriving opinions can be used to reflect HD map functionality. Special emphasis is placed on the novel determination of uncertainties via bootstrap resampling. By application of SL operators, an overall functionality statement is hierarchically derived from the individual assessments for the different fault classes. Evaluation on public and local datasets demonstrates the feasibility of this approach by analyzing individual fault detections separately and examining them collectively within a hierarchical framework.",
+   "summary": "Among the most crucial components of autonomous driving (AD) are high-definition (HD) maps. HD maps can be feature-based or rasterized, each with its own advantages. Many elements of the AD system rely on their functionality. Failures there could lead to efficiency loss or, worse, to reduced safety. Thus, the AD system",
+   "published": "2026-12-10",
+   "categories": [
+    "cs.RO"
+   ],
+   "url": "https://arxiv.org/abs/2612.16599v1",
+   "relevance": 3,
+   "relevance_note": "e2e-autonomous-driving · 评分 3/5",
+   "score": 3,
+   "topic": "e2e-autonomous-driving"
+  },
+  {
+   "arxiv_id": "2612.15629",
+   "title": "OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering",
+   "authors": "Yiran Zhang, Hui Shi, Shanhe Lou, Chen Lv",
+   "abstract": "Data-driven approaches demonstrate significant potential in comprehending complex traffic scenarios and endowing driving with advanced intelligence. However, deploying agents trained exclusively on clean datasets, without sufficient exposure to critical or hazardous situations, poses significant safety risks. Collecting balanced, diverse, and safety-critical data remains prohibitively expensive in practice. Furthermore, learning-based models often struggle with out-of-distribution scenarios, leading to overconfident and unreliable predictions despite extensive training. To address these challenges, we propose a prediction and planning framework that uses Stackelberg-inspired sequential optimization and diffusion models to generate counterfactual samples. The encoder is trained on both positive and generated counterfactual samples, while the decoder is trained to reconstruct the anchors from the real dataset. During inference, joint prediction-and-planning candidates are filtered using their contrastive similarity scores and reconstruction errors, and a contingency plan is used when no candidate satisfies the filtering criteria. We trained our agent using the Argoverse 2 dataset and evaluated its performance across diverse datasets, including the Argoverse 2 test set, HighD, RounD, NGSIM, and NuScenes, under log replay, cooperative, hybrid cooperative, and adversarial environments in a closed-loop fashion. The best-performing variant achieves an overall successful-accomplishment rate of 85.3% in the aggregated evaluation results. A limitation of the current contingency mechanism is that it may respond conservatively to OOD cases and cause unnecessary stops.",
+   "summary": "Data-driven approaches demonstrate significant potential in comprehending complex traffic scenarios and endowing driving with advanced intelligence. However, deploying agents trained exclusively on clean datasets, without sufficient exposure to critical or hazardous situations, poses significant safety risks. Collectin",
+   "published": "2026-12-09",
+   "categories": [
+    "cs.RO"
+   ],
+   "url": "https://arxiv.org/abs/2612.15629v1",
+   "relevance": 4,
+   "relevance_note": "Planning · 评分 4/5",
+   "score": 4,
+   "topic": "Planning"
+  },
+  {
+   "arxiv_id": "2612.16215",
+   "title": "Enhancing Reinforcement Learning for Autonomous Driving with Outcome-Related Reward Shaping",
+   "authors": "Siyuan Chen, Lei Ma",
+   "abstract": "Designing effective reward functions for autonomous driving remains a major challenge since high-level human driving concepts are difficult to translate into precise numerical signals. While current approaches attempt to address this using expert-designed rewards or semantic signals from language models, these approximations often fail to align with the actual physical outcomes of the driving task. To address this, we propose a reward shaping method utilizing empirical environment outcomes as the evaluation target. Our approach introduces Outcome-Derived State Evaluation (ODSE), a state evaluator learned from reference trajectories by using trajectory-level terminal outcomes as supervised targets for visited states. By integrating these evaluations through the potential-difference formulation of Potential-Based Reward Shaping (PBRS), we derive a dense shaping signal that improves sample efficiency while deliberately adding an explicitly characterized outcome term to the learning objective. Evaluations on the VLM-RL benchmark show that our method outperforms state-of-the-art reward models, thereby demonstrating that outcome-related signals can successfully enhance training effectiveness and establish a more robust driving strategy across diverse scenarios.",
+   "summary": "Designing effective reward functions for autonomous driving remains a major challenge since high-level human driving concepts are difficult to translate into precise numerical signals. While current approaches attempt to address this using expert-designed rewards or semantic signals from language models, these approxim",
+   "published": "2026-12-10",
+   "categories": [
+    "cs.LG"
+   ],
+   "url": "https://arxiv.org/abs/2612.16215v1",
+   "relevance": 3,
+   "relevance_note": "e2e-autonomous-driving · 评分 3/5",
+   "score": 3,
+   "topic": "e2e-autonomous-driving"
+  },
+  {
+   "arxiv_id": "2612.14275",
+   "title": "R2V-LiDARGen: Cross-Embodiment LiDAR Generation from Roadside Infrastructure to Vehicles",
+   "authors": "Runyi Huang, Yuheng Shi, Yichen Zhang, Miao Liu, Lei He, Keqiang Li",
+   "abstract": "Large-scale and diverse LiDAR data are crucial for autonomous driving, but collecting vehicle-side LiDAR at scale requires repeated deployment of instrumented vehicles, resulting in substantial acquisition costs. Roadside sensors provide elevated, broad-coverage observations that can be reused to synthesize LiDAR from multiple target-vehicle viewpoints. Existing geometry-based roadside-to-vehicle (R2V) methods, however, are limited to transforming observed measurements and cannot reliably recover weakly observed structures or reproduce the sampling characteristics of real vehicle-mounted LiDAR. To address these limitations, we propose R2V-LiDARGen, a generative framework that converts synchronized roadside observations into vehicle-side LiDAR. R2V-LiDARGen combines geometry-aware pseudo-image projection with pseudo-to-camera latent adaptation and leverages a vehicle-domain generative prior to preserve scene correspondence while modeling target-sensor characteristics. To the best of our knowledge, R2V-LiDARGen is the first generative framework specifically designed for roadside-to-vehicle LiDAR generation. Experiments on the R2V-Dataset show that R2V-LiDARGen achieves state-of-the-art performance among the evaluated roadside-to-vehicle LiDAR generation methods, with an overall Chamfer Distance (CD) of 1.7035, reducing CD by 2.56% relative to geometry-based RS2AD-LiDAR and 30.34% relative to an adapted RangeLDM, demonstrating the effectiveness of the proposed method.",
+   "summary": "Large-scale and diverse LiDAR data are crucial for autonomous driving, but collecting vehicle-side LiDAR at scale requires repeated deployment of instrumented vehicles, resulting in substantial acquisition costs. Roadside sensors provide elevated, broad-coverage observations that can be reused to synthesize LiDAR from ",
+   "published": "2026-12-09",
+   "categories": [
+    "cs.CV"
+   ],
+   "url": "https://arxiv.org/abs/2612.14275v1",
+   "relevance": 3,
+   "relevance_note": "BEV Perception · 评分 3/5",
+   "score": 3,
+   "topic": "BEV Perception"
+  },
+  {
+   "arxiv_id": "2612.15289",
+   "title": "Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts",
+   "authors": "Klara Reichard, Nikolas Brasch, Nassir Navab, Federico Tombari",
+   "abstract": "The ability to instantaneously adapt out-of-distribution segmentation models to entirely new domains at inference time remains a critical bottleneck for robust computer vision. Current state-of-the-art methods require extensive retraining when deployed in distinct settings and struggle significantly with domain generalization, particularly under class-specific subpopulation shifts (such as encountering dirt roads instead of paved highways). To overcome this, we propose an open-vocabulary anomaly segmentation framework designed explicitly for zero-shot domain adaptation. By preserving the broad CLIP~\\cite{CLIP} semantic space during out-of-distribution (OOD) training, our unconstrained representation allows the model to perform zero-shot anomaly segmentation in radically different environments, including transitioning from autonomous driving to indoor scenes, simply by dynamically switching the target class vocabulary at inference time. Furthermore, because this approach prevents feature overfitting to the training region, it simultaneously guarantees strong domain generalization, maintaining high robustness to geographic distribution changes and localized per-class appearance shifts.",
+   "summary": "The ability to instantaneously adapt out-of-distribution segmentation models to entirely new domains at inference time remains a critical bottleneck for robust computer vision. Current state-of-the-art methods require extensive retraining when deployed in distinct settings and struggle significantly with domain general",
+   "published": "2026-12-09",
+   "categories": [
+    "cs.CV"
+   ],
+   "url": "https://arxiv.org/abs/2612.15289v1",
+   "relevance": 3,
+   "relevance_note": "BEV Perception · 评分 3/5",
+   "score": 3,
+   "topic": "BEV Perception"
+  },
+  {
+   "arxiv_id": "2612.15134",
+   "title": "Scorer-Constrained Residual Feature Adaptation for LiDAR Out-of-Distribution Detection",
+   "authors": "Yuxing Liu, Yong Liu",
+   "abstract": "Point-wise 3D LiDAR out-of-distribution (OOD) detection identifies unknown hazards for safe autonomous driving, yet improving pretrained detectors without degrading semantic segmentation or duplicating feature extraction remains challenging. Freezing the backbone and semantic head preserves semantics, but leaves adaptation facing sensing-induced geometric incompleteness and covariate shortcuts from biased synthetic Outlier Exposure (OE). We propose Residual Feature Adaptation (RFA), a scorer-constrained framework that also freezes the OOD scorer, refining anomaly detection solely via zero-initialized feature residuals at the scorer's input. RFA couples a Context Adapter---aggregating multi-scale 3D context via parallel dilated sparse convolutions---with Debiased OE, which uses range-aware placement, distance scaling, and reflectance resampling to suppress spatial and attribute shortcuts. Across NDP and LIDO, RFA adds only 0.27--0.35\\,M parameters with strictly zero semantic degradation ($Δ\\mathrm{mIoU}=0.00$), reducing STU test FPR@95 by 43.9\\% (to 1.85\\%) and 33.3\\% (to 22.87\\%) to achieve state-of-the-art FPR@95 on STU alongside consistent gains on SemanticKITTI-OOD.",
+   "summary": "Point-wise 3D LiDAR out-of-distribution (OOD) detection identifies unknown hazards for safe autonomous driving, yet improving pretrained detectors without degrading semantic segmentation or duplicating feature extraction remains challenging. Freezing the backbone and semantic head preserves semantics, but leaves adapta",
+   "published": "2026-12-09",
+   "categories": [
+    "cs.LG"
+   ],
+   "url": "https://arxiv.org/abs/2612.15134v1",
+   "relevance": 3,
+   "relevance_note": "BEV Perception · 评分 3/5",
+   "score": 3,
+   "topic": "BEV Perception"
+  },
+  {
+   "arxiv_id": "2612.14576",
+   "title": "SRCE: Sensor-Relative Context Encoding for Ultra-Sparse LiDAR Object Detection",
+   "authors": "Xin Zhao, Kun Jiang, Mengmeng Yang, Diange Yang",
+   "abstract": "Reliable detection of distant obstacles is essential for autonomous driving, as it enables timely hazard assessment and motion planning. However, limited spatial sampling at long range and partial occlusion can leave road users represented by only a few LiDAR returns, making them difficult to distinguish from surrounding clutter. We propose Sensor-Relative Context Encoding (SRCE), which organizes surrounding returns using the sensor origin and nearby observed surfaces as geometric references, encoding local support, inward-outward distributions, and relative height. A shared encoder and conditional residual fusion module integrate this context into detection features at distant, sparsely sampled locations, complementing the limited geometry of the target itself. In a matched-budget ten-class nuScenes experiment, SRCE increased correct car and pedestrian detections by 3.06% and 10.98%, respectively, over an advanced sparse baseline for targets at 40-50 m with one to five returns. Their false positives per frame decreased from 0.275 to 0.256 and from 0.565 to 0.518; ten-class sparse mean center-distance AP increased from 7.66% to 8.07%. Car and pedestrian detections also increase with fewer realized false positives across all five evaluated development-budget settings, showing that the improvement is not confined to a single operating point. Separate training and evaluation on Waymo road scenes and STF data containing adverse weather examined applicability across sensor configurations and environmental conditions, with improvements for some distant ultra-sparse targets. These findings show that explicitly representing the geometry of surrounding measurements can complement learned object features under sparse sampling, improving the use of available LiDAR observations for long-range perception.",
+   "summary": "Reliable detection of distant obstacles is essential for autonomous driving, as it enables timely hazard assessment and motion planning. However, limited spatial sampling at long range and partial occlusion can leave road users represented by only a few LiDAR returns, making them difficult to distinguish from surroundi",
+   "published": "2026-12-09",
+   "categories": [
+    "cs.CV"
+   ],
+   "url": "https://arxiv.org/abs/2612.14576v1",
+   "relevance": 3,
+   "relevance_note": "BEV Perception · 评分 3/5",
+   "score": 3,
+   "topic": "BEV Perception"
+  },
+  {
+   "arxiv_id": "2612.12930",
+   "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment",
+   "authors": "Ziming Liu, Quanjie Xiang, Yun Wang, Yiting Wang, Wen Chao, Zhuanjian Xu, Leichen Wang, Hao Sun, Guangyu Gao",
+   "abstract": "Standard-definition (SD) maps are widely used in autonomous driving, but accurate ego-centric SD map retrieval typically relies on costly RTK-GNSS joint localization. In contrast, low-cost GNSS introduces meter-level 3-DoF pose offsets with high variance, yielding misaligned local maps that can degrade downstream planning and control. Prior visual re-localization methods mostly rely on dense rasterized BEV representations, which are computation-heavy and easily distracted by scene content irrelevant to road geometry. We propose VectorReLoc, the first sparse re-localization framework that directly aligns vectorized SD maps with online-constructed vectorized visual maps to estimate the 3-DoF pose offset. VectorReLoc further introduces a feature alignment objective that structures the embedding space for accurate offset regression, together with a reliability predictor to identify potentially unreliable corrections and mitigate silent failures. To enable realistic training and evaluation, we additionally present a large-scale dataset with paired RTK-retrieved and GNSS-retrieved SD maps, providing real pose-offset labels rather than simulated noise used in prior work. Experiments on public benchmarks and the proposed dataset demonstrate improved accuracy, robustness, and efficiency over previous approaches.",
+   "summary": "Standard-definition (SD) maps are widely used in autonomous driving, but accurate ego-centric SD map retrieval typically relies on costly RTK-GNSS joint localization. In contrast, low-cost GNSS introduces meter-level 3-DoF pose offsets with high variance, yielding misaligned local maps that can degrade downstream plann",
+   "published": "2026-12-08",
+   "categories": [
+    "cs.CV",
+    "cs.RO"
+   ],
+   "url": "https://arxiv.org/abs/2612.12930v1",
+   "relevance": 3,
+   "relevance_note": "BEV Perception · 评分 3/5",
+   "score": 3,
+   "topic": "BEV Perception"
+  },
+  {
+   "arxiv_id": "2612.13518",
+   "title": "OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams",
+   "authors": "Jianxin Zhao, Mohammad Khoshkdahan, Jiawen Meng, Lei Wan, Jon Crowcroft, Alexey Vinel",
+   "abstract": "Vision-language models are becoming the reasoning core of autonomous driving, e.g., in trajectory planning programs. However, serving these VLM programs efficiently on a vehicle in real time is challenging. Unlike a traditional batch-oriented model serving scenario, a driving program handles a continuous stream of camera frames, each potentially affecting the vehicle's immediate actions. This adds strict latency requirements and makes frame dropping or batching strategies inadequate. Though there is already work on optimizing specific VLM models, the heterogeneity of different driving programs means hand-written optimizations for one program are not applicable across all. Moreover, optimizing the inference latency of VLM involves many interacting techniques and configurations, making it challenging to find good optimizations without careful analysis and search. Thus we present the OverDrive system. It describes each driving program in a common language and derives from it which work every frame must do. Offline, OverDrive uses this structure to search for a faster implementation that stays faithful to the original. Online, it produces a schedule that keeps the vehicle's trajectory fresh. OverDrive achieves single-frame speedups of 1.5-1.9x on four driving programs, and 1.20x over expert optimization on another. Compared to a standard autotuner, OverDrive finds an optimized program that runs 1.41x faster. It also raises the fraction of time the vehicle holds a fresh enough trajectory from at most 3% to 49-63%.",
+   "summary": "Vision-language models are becoming the reasoning core of autonomous driving, e.g., in trajectory planning programs. However, serving these VLM programs efficiently on a vehicle in real time is challenging. Unlike a traditional batch-oriented model serving scenario, a driving program handles a continuous stream of came",
+   "published": "2026-12-08",
+   "categories": [
+    "cs.LG",
+    "cs.DC",
+    "cs.RO"
+   ],
+   "url": "https://arxiv.org/abs/2612.13518v1",
+   "relevance": 4,
+   "relevance_note": "vla-autonomous-driving · 评分 4/5",
+   "score": 4,
+   "topic": "vla-autonomous-driving"
+  },
+  {
+   "arxiv_id": "2612.07204",
+   "title": "CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving",
+   "authors": "Jianxun Cui, Ping Wu, Tianhao Yang",
+   "abstract": "End-to-end driving planners and latent world-action models (WAMs) achieve strong open-loop accuracy in nominal traffic, yet suffer severe safety degradation under closed-loop out-of-distribution (OOD) shifts such as dense traffic, sensor blindspots, and actuator degradation. A real-world audit on paired 3D semantic occupancy reveals a primary failure mode: learned clearance predictors exhibit overconfident hallucination when perception degrades, while iterative quadratic-programming (QP) safety filters incur high tail latency and fail under unmodeled OOD dynamics. We propose CS-WAM, a Conformal Safety-Shielded Latent World-Action Model equipping compact latent WAMs with distribution-free online safety envelopes and millisecond-level longitudinal shielding. CS-WAM couples unclipped Online Adaptive Conformal Inference (ACI) over max-over-horizon optimistic residuals with an exact closed-form box-constrained longitudinal KKT shield via batched gradient-free rollouts. We prove a delayed-feedback O(H/(T gamma)) miscoverage bound under arbitrary non-stationary OOD shifts, zero intervention during nominal safe cruise, and O(H) complexity without a QP solver. Across five seeds on Occ3D-nuScenes and OccStress-nuScenes, CS-WAM maintains 89.8%-90.5% coverage where static conformal prediction collapses to 42.5%-51.4%; across 2,400 closed-loop MetaDrive episodes, CS-WAM eliminates collisions across all four ID/OOD suites (49.0% to 0.0% in OOD traffic, cutting total violations from 59.0% to 31.0%) at 1.59 ms median latency (618 Hz, 3.56x lower P99 than CBF-QP). By uniting distribution-free online uncertainty quantification with exact closed-form control projection, CS-WAM establishes a verifiable, real-time blueprint for deploying learned WAMs on safety-critical vehicles.",
+   "summary": "End-to-end driving planners and latent world-action models (WAMs) achieve strong open-loop accuracy in nominal traffic, yet suffer severe safety degradation under closed-loop out-of-distribution (OOD) shifts such as dense traffic, sensor blindspots, and actuator degradation. A real-world audit on paired 3D semantic occ",
+   "published": "2026-12-04",
+   "categories": [
+    "cs.RO",
+    "cs.LG"
+   ],
+   "url": "https://arxiv.org/abs/2612.07204v1",
+   "relevance": 3,
+   "relevance_note": "Planning · 评分 3/5",
+   "score": 3,
+   "topic": "Planning"
+  },
+  {
+   "arxiv_id": "2612.13812",
+   "title": "C-WARP: Confidence-Aware World-Action-Reward Prediction for Long-Range Visual Servoing on Nonholonomic Robots",
+   "authors": "Sumin Hu, Yukang Cao, Rahul Moorthy Mahesh, Volkan Isler",
+   "abstract": "Imagine a mobile robot equipped with a camera is given a single image and must drive to the pose implicitly specified by the image. As the robot moves, the scene in the image can go out of sight, and non-holonomic motion constraints make this problem hard for classical visual servoing methods. We present C-WARP (Confidence-Aware World-Action-Reward Prediction), a long-range visual servoing method that decides when to pursue an estimated goal pose, when to seek better visual evidence, and when to stop. C-WARP localizes the goal image in a visual SLAM map, so the estimate survives visibility loss and improves as views accumulate. Early estimates can be wrong, however, and neither match count nor pose covariance tells the robot which ones to trust. We therefore learn a model that predicts the probability that an estimate lies within a given distance of the goal. The robot pursues an estimate when it is confident of the goal pose. When no estimate qualifies, the robot uses monocular depth from the goal image as a world model to predict the information-gain reward of each candidate action, and takes the most informative one. In contrast to existing methods which focus solely on the target-pose covariance, C-WARP actively seeks out poses which simultaneously improve feature quality and reduce goal-pose uncertainty. Across 1,200 start-goal pairs in two Gaussian Splatting scenes, C-WARP succeeds 15.0 percentage points (pp) (84.3% vs. 69.3%) and 16.7 pp (77.7% vs. 61.0%) more often than our baseline method. We also deploy C-WARP on a 1/5-scale car-like robot with all computation onboard and demonstrate its practical applicability.",
+   "summary": "Imagine a mobile robot equipped with a camera is given a single image and must drive to the pose implicitly specified by the image. As the robot moves, the scene in the image can go out of sight, and non-holonomic motion constraints make this problem hard for classical visual servoing methods. We present C-WARP (Confid",
+   "published": "2026-12-08",
+   "categories": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "url": "https://arxiv.org/abs/2612.13812v1",
+   "relevance": 3,
+   "relevance_note": "vla-autonomous-driving · 评分 3/5",
+   "score": 3,
+   "topic": "vla-autonomous-driving"
+  },
+  {
+   "arxiv_id": "2612.14021",
+   "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+   "authors": "Xinyu Zhang, Tobias Jülg, Naman Shah, Max Argus, Jason Lee, Winson Han, Sumeet Batra, Rohun Tripathi, Jiafei Duan, Dieter Fox",
+   "abstract": "Simulation is fundamental to scaling robot learning, yet images rendered in simulation differ significantly from real images. This visual sim-to-real gap limits the use of simulated data. No standardized sim-to-real rendering technique yet exists for robotics. Existing methods generalize poorly beyond specific scenarios, have weak geometric consistency, and lack flexibility across robotics applications. We present RobotDLSS, a one-step diffusion renderer inspired by DLSS for video games. Given simulated images and a few reference real images of target scenes and objects, RobotDLSS synthesizes photorealistic, pixel-aligned video frames grounded in the references. RobotDLSS outperforms existing image-editing, video-generation, and neural-rendering methods on image quality for static and moving cameras over diverse robots, while running at 14.5 FPS on a single H100. We demonstrate two robotics applications: (i) RobotDLSS generates realistic training data. We train diffusion policy, $π_{0.5}$ and MolmoBot entirely on simulated data. They generalize to real-robot manipulation tasks and improve significantly over ray-tracing with texture-swap augmentation. (ii) RobotDLSS enables accurate evaluation of real robot policies in simulation, outperforming hand-tuned visual matching in SIMPLER. Code and models: https://allenai.github.io/RobotDLSS",
+   "summary": "Simulation is fundamental to scaling robot learning, yet images rendered in simulation differ significantly from real images. This visual sim-to-real gap limits the use of simulated data. No standardized sim-to-real rendering technique yet exists for robotics. Existing methods generalize poorly beyond specific scenario",
+   "published": "2026-12-08",
+   "categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+   ],
+   "url": "https://arxiv.org/abs/2612.14021v1",
+   "relevance": 3,
+   "relevance_note": "world-models-ad · 评分 3/5",
+   "score": 3,
+   "topic": "world-models-ad"
   }
  ]
 }

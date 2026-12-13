@@ -1,0 +1,95 @@
+{
+  "week_of": "2026-12-06",
+  "week_end": "2026-12-12",
+  "generated_at": "2026-12-12 18:00 PST",
+  "title": "论文周报 · 2026-12-06 → 2026-12-12",
+  "report_path": "~/projects/knowledge-base/weekly-reports/2026-12-12.md",
+  "trend_note": "本周主线是「别再往模型外面挂东西——让它自己学会、自己管住」。GeoAuto 用消融给出硬证据：输入层喂深度/LiDAR、特征层接冻结 3D 基础模型，规划都没涨还多付 37–62% 延迟，只有「VLM 自己从 visual token 预测 point map、训练后拆掉几何头」才有效。Self-Regulated Online Adaptation 指出在线自适应缺的不是目标函数，而是「更新多大」与「要不要提交」两个治理决策（NAVSIM 规划 L2 恢复 46.1%）。Seoul Drive Model 把世界模型接地从街景外观扩到城市交通流，从「长得像首尔」变成「开得像首尔」。工程侧两条清晰进展：GlanceDrive 的 AlpaSim 实时协议把延迟评测变成协议（慢基线在实时下退化、快方法不退化），BATPriors 用 VLM 隐空间承载横纵行为 query 把「多候选打分」转向「行为先验条件化」（NAVSIM v1 92.7 PDMS / v2 89.3 EPDMS）。",
+  "top_papers": [
+    {
+      "id": "2612.15210",
+      "title": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
+      "authors": "Feng Qiao, Wei Liu, Mingdian Liu, …, Xianming Liu, Hang Zhang",
+      "relevance": 5,
+      "date": "2026-12-09",
+      "topic": "vla-autonomous-driving",
+      "tags": [
+        "VLA",
+        "geometry-supervision",
+        "camera-only",
+        "occupancy",
+        "output-level"
+      ],
+      "summary_cn": "不让 VLM「收到几何」而是「学会几何」：从自身 visual token 预测 metric point map，与占据专家做输出层对齐，训练后把几何头全部移除，推理仍是纯视觉、零额外延迟。消融是关键证据——输出层监督零成本提升规划；输入层（深度/LiDAR）与特征层（冻结 3D 基础模型）注入规划均无提升，却增加 37–62% 延迟、显存近翻倍。nuScenes（无 ego status）规划第一、Bench2Drive 驾驶分数第一、NAVSIM PDMS 第一。有效前提：class-agnostic 目标 + 梯度能到达已充分训练的视觉编码器。",
+      "url": "https://arxiv.org/abs/2612.15210"
+    },
+    {
+      "id": "2612.13257",
+      "title": "BATPriors: Learning Behavior-Aware Trajectory Priors for End-to-End Autonomous Driving",
+      "authors": "Haojie Gui, Kai Yang, Yuansheng Lian, …, Meng Li, Shen Li",
+      "relevance": 5,
+      "date": "2026-12-08",
+      "topic": "e2e-autonomous-driving",
+      "tags": [
+        "multimodal-planning",
+        "behavior-query",
+        "VLM-latent",
+        "trajectory-prior",
+        "NAVSIM"
+      ],
+      "summary_cn": "用可学习 behavior query（横向×纵向机动组合）attend VLM 多层隐表征，生成场景条件化的行为轨迹先验，再在车辆几何感知区域采样局部 BEV 精修。绕开单专家轨迹下 WTA 的模式分配难题与固定 anchor 的场景覆盖/在线成本二难。NAVSIM v1 PDMS 92.7、v2 EPDMS 89.3，双双刷新。仅 NAVSIM 评测，缺 CARLA 类闭环。",
+      "url": "https://arxiv.org/abs/2612.13257"
+    },
+    {
+      "id": "2612.12009",
+      "title": "Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving",
+      "authors": "Arash Akbari, Nirav Savaliya, Vikrant Nagpure, …, Yanzhi Wang, Nakul Agarwal",
+      "relevance": 5,
+      "date": "2026-12-07",
+      "topic": "vla-autonomous-driving",
+      "tags": [
+        "latency",
+        "delta-token",
+        "gaze-policy",
+        "real-time-eval",
+        "AlpaSim"
+      ],
+      "summary_cn": "GlanceDrive 把驾驶 VLA 延迟拆成「看多少」（Look/Glance/Hold 动态调度）与「说多少」（候选决策短语单次前向打分、从缓存表征直出规划）。open-loop 单步计算提速 9.3–10.1×（Alpamayo 1.5）/ 2.0–2.2×（FlashDrive）/ 6.1–8.6×（Qwen-Drive-1.0），minADE 持平或更低。标准闭环驾驶质量相当而步延迟低 4.5×；在实时 AlpaSim 协议下自身质量不降、慢基线明显退化——协议的方法论价值高于加速本身。",
+      "url": "https://arxiv.org/abs/2612.12009"
+    },
+    {
+      "id": "2612.09568",
+      "title": "Self-Regulated Online Adaptation for End-to-End Driving",
+      "authors": "Shiyu Fang, Yiming Cui, Qihang Huang, …, Peng Hang, Chen Lv, Jian Sun",
+      "relevance": 5,
+      "date": "2026-12-06",
+      "topic": "e2e-autonomous-driving",
+      "tags": [
+        "test-time-adaptation",
+        "online-adaptation",
+        "update-gating",
+        "nuScenes",
+        "NAVSIM"
+      ],
+      "summary_cn": "不只问「怎么更新」，而问「更新多大」和「这次要不要提交」：反馈校准的更新缩放 + 证据引导的更新承诺（历史轨迹误差上升趋势 + 当前规划偏移），无标签、自监督。8 个 nuScenes 模型 + 5 个 NAVSIM 规划器，高斯相机噪声下规划 L2 平均恢复 46.1%、PDMS 恢复 6.4%；雾/雪/亮度/GPS 扰动与 Bench2Drive pilot 进一步验证。L2 与 PDMS 恢复率落差提示安全子项可能拖累。",
+      "url": "https://arxiv.org/abs/2612.09568"
+    },
+    {
+      "id": "2612.11222",
+      "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+      "authors": "Hyunwook Choi, Jungho Lee, Hyunsung Kim, …, Dongyoon Han, Sangdoo Yun",
+      "relevance": 5,
+      "date": "2026-12-07",
+      "topic": "world-models-ad",
+      "tags": [
+        "world-model",
+        "traffic-simulation",
+        "programmable",
+        "multi-agent",
+        "consistency"
+      ],
+      "summary_cn": "把城市「街道」与「交通流」同时接地的可编程驾驶世界模型：城市级交通仿真（车道级路网+信号配时+实测车流）+ LLM server agent 把自然语言 what-if 编译成程序并自我修正 + client agent 只对可观测信息反应 + 条件视频生成 + Consensus Cache 多视角一致。可从任意车辆、任意时刻渲染，回答「救护车接近时车流如何让行」。摘要未给出定量指标，为主要短板。",
+      "url": "https://arxiv.org/abs/2612.11222"
+    }
+  ]
+}

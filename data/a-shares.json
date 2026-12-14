@@ -1,143 +1,225 @@
 {
  "date": "2026-12-14",
- "time": "noon",
- "fetched_at": "2026-12-14T03:38:49Z",
- "source": "Yahoo Finance (东方财富/新浪/腾讯接口当日不可达)",
+ "time": "close",
+ "fetched_at": "2026-12-14T07:05:39Z",
  "indices": {
   "上证指数": {
    "code": "000001",
-   "price": 3632.92,
+   "price": 3632.23,
    "prev_close": 3629.1,
-   "change": 3.82,
-   "change_pct": 0.1,
-   "open": null,
+   "change": 3.13,
+   "change_pct": 0.09,
+   "open": 3630.06,
    "high": 3648.41,
-   "low": 3630.06,
-   "volume": 2936068228
+   "low": 3622.7,
+   "volume": 2203123944
   },
   "深证成指": {
    "code": "399001",
-   "price": 10776.85,
+   "price": 10753.45,
    "prev_close": 10684.36,
-   "change": 92.49,
-   "change_pct": 0.87,
-   "open": null,
+   "change": 69.09,
+   "change_pct": 0.65,
+   "open": 10753.41,
    "high": 10859.45,
-   "low": 10753.41,
-   "volume": 2810145582
+   "low": 10681.53,
+   "volume": 3986919353
   },
   "创业板指": {
    "code": "399006",
-   "price": 2328.88,
+   "price": 2323.6,
    "prev_close": 2316.96,
-   "change": 11.93,
-   "change_pct": 0.51,
-   "open": null,
+   "change": 6.64,
+   "change_pct": 0.29,
+   "open": 2333.09,
    "high": 2352.91,
-   "low": 2326.97,
-   "volume": 1618923691
+   "low": 2303.17,
+   "volume": 2336174933
   },
   "沪深300": {
    "code": "000300",
-   "price": 4003.9,
+   "price": 3998.17,
    "prev_close": 3989.75,
-   "change": 14.15,
-   "change_pct": 0.35,
-   "open": null,
+   "change": 8.42,
+   "change_pct": 0.21,
+   "open": 3993.1,
    "high": 4021.09,
-   "low": 3993.1,
-   "volume": 3051850208
+   "low": 3986.73,
+   "volume": 731969216
   },
   "上证50": {
    "code": "000016",
-   "price": 2798.4,
+   "price": 2796.19,
    "prev_close": 2799.54,
-   "change": -1.14,
-   "change_pct": -0.04,
-   "open": null,
+   "change": -3.35,
+   "change_pct": -0.12,
+   "open": 2794.07,
    "high": 2806.18,
-   "low": 2791.99,
-   "volume": 2525716900
+   "low": 2792.0,
+   "volume": 3994370400
   },
   "中证500": {
-   "code": "399905",
-   "price": 6543.63,
+   "code": "000905",
+   "price": 6525.76,
    "prev_close": 6486.88,
-   "change": 56.75,
-   "change_pct": 0.88,
-   "open": null,
+   "change": 38.88,
+   "change_pct": 0.6,
+   "open": 6522.17,
    "high": 6606.75,
-   "low": 6522.17,
-   "volume": 1626084908
+   "low": 6479.77,
+   "volume": 2338375912
   },
   "科创50": {
    "code": "000688",
-   "price": 1334.58,
+   "price": 1334.71,
    "prev_close": 1347.97,
-   "change": -13.39,
-   "change_pct": -0.99,
-   "open": null,
+   "change": -13.26,
+   "change_pct": -0.98,
+   "open": 1354.92,
    "high": 1355.63,
-   "low": 1330.74,
-   "volume": 843639700
+   "low": 1317.94,
+   "volume": 1369385400
+  },
+  "中证1000": {
+   "code": "000852",
+   "price": 6176.15,
+   "prev_close": 6135.91,
+   "change": 40.24,
+   "change_pct": 0.66,
+   "open": 6185.61,
+   "high": 6247.36,
+   "low": 6115.7,
+   "volume": 2522673916
   }
  },
- "sectors": [
+ "breadth": {
+  "error": "Expecting value: line 1 column 1 (char 0)",
+  "stale_from": "2026-12-14"
+ },
+ "hang_seng": {
+  "name": "恒生指数",
+  "price": 22349.02,
+  "prev_close": 22227.41,
+  "change": 121.61,
+  "change_pct": 0.55,
+  "open": 22388.17,
+  "high": 22391.32,
+  "low": 22231.65,
+  "volume": 0
+ },
+ "sectors": {
+  "error": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "southbound": [],
+ "northbound": {
+  "date": "2026-12-14",
+  "net": null,
+  "items": [],
+  "note": "北向资金自 2024-08 起停止实时披露净流入, 无可用数据"
+ },
+ "note": "2026-12-14 A股收盘。上证指数 3632.23 (+0.09%), 深证成指 10753.45 (+0.65%), 创业板指 2323.60 (+0.29%), 沪深300 3998.17 (+0.21%), 上证50 2796.19 (-0.12%), 中证500 6525.76 (+0.60%), 科创50 1334.71 (-0.98%), 中证1000 6176.15 (+0.66%)。恒指 22349.02 (+0.55%)。板块/涨跌家数/个股榜单接口(东方财富 push2 及腾讯/新浪)全部网络不可达, 沿用 2026-12-14 快照。北向资金已停止实时披露。数据源: Yahoo Finance chart API。",
+ "updated_at": "2026-12-14T07:05:39Z",
+ "indices_list": [
   {
-   "name": "光伏ETF",
-   "proxy_etf": "515790.SS",
-   "change_pct": 1.71,
-   "source": "ETF代理"
+   "name": "上证指数",
+   "code": "000001",
+   "price": 3632.23,
+   "prev_close": 3629.1,
+   "change": 3.13,
+   "change_pct": 0.09,
+   "open": 3630.06,
+   "high": 3648.41,
+   "low": 3622.7,
+   "volume": 2203123944
   },
   {
-   "name": "新能源ETF",
-   "proxy_etf": "516160.SS",
-   "change_pct": 1.15,
-   "source": "ETF代理"
+   "name": "深证成指",
+   "code": "399001",
+   "price": 10753.45,
+   "prev_close": 10684.36,
+   "change": 69.09,
+   "change_pct": 0.65,
+   "open": 10753.41,
+   "high": 10859.45,
+   "low": 10681.53,
+   "volume": 3986919353
   },
   {
-   "name": "医药ETF",
-   "proxy_etf": "512170.SS",
+   "name": "创业板指",
+   "code": "399006",
+   "price": 2323.6,
+   "prev_close": 2316.96,
+   "change": 6.64,
    "change_pct": 0.29,
-   "source": "ETF代理"
+   "open": 2333.09,
+   "high": 2352.91,
+   "low": 2303.17,
+   "volume": 2336174933
   },
   {
-   "name": "金融ETF",
-   "proxy_etf": "510050.SS",
-   "change_pct": -0.07,
-   "source": "ETF代理"
+   "name": "沪深300",
+   "code": "000300",
+   "price": 3998.17,
+   "prev_close": 3989.75,
+   "change": 8.42,
+   "change_pct": 0.21,
+   "open": 3993.1,
+   "high": 4021.09,
+   "low": 3986.73,
+   "volume": 731969216
   },
   {
-   "name": "科技ETF",
-   "proxy_etf": "515000.SS",
-   "change_pct": -0.11,
-   "source": "ETF代理"
+   "name": "上证50",
+   "code": "000016",
+   "price": 2796.19,
+   "prev_close": 2799.54,
+   "change": -3.35,
+   "change_pct": -0.12,
+   "open": 2794.07,
+   "high": 2806.18,
+   "low": 2792.0,
+   "volume": 3994370400
   },
   {
-   "name": "半导体ETF",
-   "proxy_etf": "512480.SS",
-   "change_pct": -1.24,
-   "source": "ETF代理"
+   "name": "中证500",
+   "code": "000905",
+   "price": 6525.76,
+   "prev_close": 6486.88,
+   "change": 38.88,
+   "change_pct": 0.6,
+   "open": 6522.17,
+   "high": 6606.75,
+   "low": 6479.77,
+   "volume": 2338375912
   },
   {
-   "name": "芯片ETF",
-   "proxy_etf": "159995.SZ",
-   "change_pct": -1.25,
-   "source": "ETF代理"
+   "name": "科创50",
+   "code": "000688",
+   "price": 1334.71,
+   "prev_close": 1347.97,
+   "change": -13.26,
+   "change_pct": -0.98,
+   "open": 1354.92,
+   "high": 1355.63,
+   "low": 1317.94,
+   "volume": 1369385400
+  },
+  {
+   "name": "中证1000",
+   "code": "000852",
+   "price": 6176.15,
+   "prev_close": 6135.91,
+   "change": 40.24,
+   "change_pct": 0.66,
+   "open": 6185.61,
+   "high": 6247.36,
+   "low": 6115.7,
+   "volume": 2522673916
   }
  ],
- "northbound": {
-  "status": "数据缺失",
-  "note": "东方财富沪深股通接口 SSL 失败，股港通实时净流入数据源不可用"
- },
- "market_breadth": {
-  "status": "数据缺失",
-  "note": "涨跌家数数据源不可达",
-  "external_reference": "界面新闻快讯：半日两市成交额约4940亿元，北向净卖出超7亿元（非权威源，仅供参考）"
- },
- "data_quality": {
-  "indices": "real-time (Yahoo Finance)",
-  "sectors": "ETF proxy only, 行业板块明细缺失",
-  "northbound": "missing"
- }
+ "sectors_top5": [],
+ "sectors_bottom5": [],
+ "northbound_fallback": true,
+ "amount_total_yi": null,
+ "source": "Yahoo Finance chart API (东财/腾讯/新浪不可达)"
 }

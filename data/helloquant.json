@@ -1,69 +1,69 @@
 {
   "source": "OKX 公共行情 + alternative.me (scripts/build_helloquant_live.py)",
-  "updated": "2026-12-11 09:02 UTC",
-  "updated_at": "2026-12-11T09:02:33Z",
+  "updated": "2026-12-14 07:05 UTC",
+  "updated_at": "2026-12-14T07:05:58Z",
   "status": "success",
   "last_run": {
-    "date": "2026-12-11",
-    "timestamp": "2026-12-11T09:02:33",
+    "date": "2026-12-14",
+    "timestamp": "2026-12-14T07:05:58",
     "success": true,
     "note": "本脚本直连 OKX 采集 (BTC/ETH 现价 + 1H/4H/1D 指标 + 8 策略信号); ~/trading/helloquant 原始管线自 2026-11-19 后未更新。A股波动率切片仍为 2026-11-18 QVIX 快照; 新闻/论文沿用上次采集。"
   },
   "crypto": {
     "status": "success",
     "btc": {
-      "price": 46491.1,
-      "open24h": 47561.8,
-      "high_24h": 48824.9,
-      "low_24h": 46205.4,
-      "change_24h": -2.25,
-      "volume_24h": 545672935.68,
-      "rsi_1h": 32.72,
-      "rsi_4h": 44.83,
+      "price": 47548.8,
+      "open24h": 48407.8,
+      "high_24h": 48692.6,
+      "low_24h": 47129.7,
+      "change_24h": -1.77,
+      "volume_24h": 266416745.24,
+      "rsi_1h": 39.92,
+      "rsi_4h": 56.37,
       "macd_1h": "死叉",
-      "macd_4h": "死叉",
-      "trend_1h": "偏空",
+      "macd_4h": "金叉",
+      "trend_1h": "偏多",
       "trend_4h": "偏空"
     },
     "eth": {
-      "price": 1439.47,
-      "open24h": 1454.26,
-      "high_24h": 1494.21,
-      "low_24h": 1429.26,
-      "change_24h": -1.02,
-      "volume_24h": 135443701.28,
-      "rsi_1h": 31.37,
-      "rsi_4h": 53.17,
-      "macd_1h": "死叉",
-      "macd_4h": "死叉",
-      "trend_1h": "偏空",
-      "trend_4h": "偏空"
+      "price": 1487.07,
+      "open24h": 1487.51,
+      "high_24h": 1496.74,
+      "low_24h": 1457.18,
+      "change_24h": -0.03,
+      "volume_24h": 266103926.23,
+      "rsi_1h": 55.39,
+      "rsi_4h": 64.91,
+      "macd_1h": "金叉",
+      "macd_4h": "金叉",
+      "trend_1h": "偏多",
+      "trend_4h": "偏多"
     },
     "eth_signals": {
       "1h": {
-        "DoubleMa": "做空",
-        "TripleMa": "做空",
-        "Supertrend": "做空",
+        "DoubleMa": "做多",
+        "TripleMa": "做多",
+        "Supertrend": "做多",
         "RSI": "观望",
-        "MACD": "做空",
-        "Bollinger": "观望",
+        "MACD": "做多",
+        "Bollinger": "做空",
         "Momentum": "观望",
         "MeanReversion": "观望"
       },
       "4h": {
-        "DoubleMa": "做空",
-        "TripleMa": "做空",
-        "Supertrend": "做空",
+        "DoubleMa": "做多",
+        "TripleMa": "做多",
+        "Supertrend": "做多",
         "RSI": "观望",
-        "MACD": "做空",
+        "MACD": "做多",
         "Bollinger": "观望",
-        "Momentum": "做空",
+        "Momentum": "做多",
         "MeanReversion": "观望"
       },
       "1d": {
         "DoubleMa": "做空",
         "TripleMa": "做空",
-        "Supertrend": "做空",
+        "Supertrend": "做多",
         "RSI": "观望",
         "MACD": "做多",
         "Bollinger": "观望",
@@ -73,76 +73,76 @@
     },
     "eth_indicators": {
       "1h": {
-        "ma5": 1441.16,
-        "ma10": 1447.68,
-        "ma20": 1454.94,
-        "ma60": 1463.94,
-        "atr10": 15.59,
-        "supertrend": "空头",
-        "st_upper": 1494.44,
-        "st_lower": 1400.92,
-        "trend": "偏空",
-        "rsi14": 31.37,
-        "macd": -8.25,
-        "macd_signal": -6.58,
-        "macd_status": "死叉",
-        "bb_lower": 1433.12,
-        "bb_mid": 1454.94,
-        "bb_upper": 1476.75,
-        "bb_pctb": 14.98,
-        "mom10_pct": -0.65,
-        "z40": -1.48
+        "ma5": 1479.11,
+        "ma10": 1475.67,
+        "ma20": 1476.55,
+        "ma60": 1469.12,
+        "atr10": 13.77,
+        "supertrend": "多头",
+        "st_upper": 1516.97,
+        "st_lower": 1434.37,
+        "trend": "偏多",
+        "rsi14": 55.39,
+        "macd": 2.05,
+        "macd_signal": 1.26,
+        "macd_status": "金叉",
+        "bb_lower": 1464.35,
+        "bb_mid": 1476.55,
+        "bb_upper": 1488.75,
+        "bb_pctb": 95.07,
+        "mom10_pct": 0.78,
+        "z40": 1.53
       },
       "4h": {
-        "ma5": 1448.73,
-        "ma10": 1464.67,
-        "ma20": 1457.38,
-        "ma60": 1497.92,
-        "atr10": 32.96,
-        "supertrend": "空头",
-        "st_upper": 1563.54,
-        "st_lower": 1365.81,
-        "trend": "偏空",
-        "rsi14": 53.17,
-        "macd": -4.93,
-        "macd_signal": -2.75,
-        "macd_status": "死叉",
-        "bb_lower": 1399.15,
-        "bb_mid": 1457.38,
-        "bb_upper": 1515.61,
-        "bb_pctb": 34.52,
-        "mom10_pct": -3.61,
-        "z40": 0.07
+        "ma5": 1477.59,
+        "ma10": 1474.9,
+        "ma20": 1463.83,
+        "ma60": 1451.08,
+        "atr10": 21.37,
+        "supertrend": "多头",
+        "st_upper": 1539.01,
+        "st_lower": 1410.79,
+        "trend": "偏多",
+        "rsi14": 64.91,
+        "macd": 4.83,
+        "macd_signal": 2.85,
+        "macd_status": "金叉",
+        "bb_lower": 1433.17,
+        "bb_mid": 1463.83,
+        "bb_upper": 1494.5,
+        "bb_pctb": 87.73,
+        "mom10_pct": 1.01,
+        "z40": 1.12
       },
       "1d": {
-        "ma5": 1461.82,
-        "ma10": 1487.0,
-        "ma20": 1584.89,
-        "ma60": 1992.29,
-        "atr10": 133.73,
-        "supertrend": "空头",
-        "st_upper": 1888.19,
-        "st_lower": 1085.81,
-        "trend": "偏空",
-        "rsi14": 38.15,
-        "macd": -130.52,
-        "macd_signal": -137.3,
+        "ma5": 1467.59,
+        "ma10": 1447.45,
+        "ma20": 1548.45,
+        "ma60": 1943.19,
+        "atr10": 108.9,
+        "supertrend": "多头",
+        "st_upper": 1774.16,
+        "st_lower": 1120.74,
+        "trend": "偏多",
+        "rsi14": 42.43,
+        "macd": -109.62,
+        "macd_signal": -126.84,
         "macd_status": "金叉",
-        "bb_lower": 1334.88,
-        "bb_mid": 1584.89,
-        "bb_upper": 1834.91,
-        "bb_pctb": 20.97,
-        "mom10_pct": -15.27,
-        "z40": -1.27
+        "bb_lower": 1321.83,
+        "bb_mid": 1548.45,
+        "bb_upper": 1775.08,
+        "bb_pctb": 36.51,
+        "mom10_pct": -4.5,
+        "z40": -0.99
       }
     },
-    "note": "OKX 正常; BTC 46,491.10 (-2.25%) / ETH 1,439.47 (-1.02%) 24h"
+    "note": "OKX 正常; BTC 47,548.80 (-1.77%) / ETH 1,487.07 (-0.03%) 24h"
   },
   "sentiment": {
     "crypto_fear_greed": {
-      "value": 5,
+      "value": 6,
       "classification": "Extreme Fear",
-      "yesterday_value": 5
+      "yesterday_value": 7
     }
   },
   "stocks": {
@@ -159,7 +159,7 @@
     "1h": {
       "DoubleMa": "做空",
       "TripleMa": "做空",
-      "Supertrend": "做空",
+      "Supertrend": "做多",
       "RSI": "观望",
       "MACD": "做空",
       "Bollinger": "观望",
@@ -167,11 +167,11 @@
       "MeanReversion": "观望"
     },
     "4h": {
-      "DoubleMa": "做空",
-      "TripleMa": "做空",
+      "DoubleMa": "做多",
+      "TripleMa": "做多",
       "Supertrend": "做空",
       "RSI": "观望",
-      "MACD": "做空",
+      "MACD": "做多",
       "Bollinger": "观望",
       "Momentum": "做空",
       "MeanReversion": "观望"
@@ -179,9 +179,9 @@
     "1d": {
       "DoubleMa": "做空",
       "TripleMa": "做空",
-      "Supertrend": "做空",
+      "Supertrend": "做多",
       "RSI": "观望",
-      "MACD": "做空",
+      "MACD": "做多",
       "Bollinger": "观望",
       "Momentum": "做空",
       "MeanReversion": "观望"
@@ -189,74 +189,74 @@
   },
   "indicators": {
     "1h": {
-      "ma5": 46555.24,
-      "ma10": 46749.16,
-      "ma20": 47061.52,
-      "ma60": 48224.35,
-      "atr10": 473.99,
-      "supertrend": "空头",
-      "st_upper": 48171.13,
-      "st_lower": 45327.19,
-      "trend": "偏空",
-      "rsi14": 32.72,
-      "macd": -479.95,
-      "macd_signal": -467.46,
+      "ma5": 47429.12,
+      "ma10": 47516.2,
+      "ma20": 47707.17,
+      "ma60": 47715.89,
+      "atr10": 400.63,
+      "supertrend": "多头",
+      "st_upper": 48718.09,
+      "st_lower": 46314.31,
+      "trend": "偏多",
+      "rsi14": 39.92,
+      "macd": -116.2,
+      "macd_signal": -81.62,
       "macd_status": "死叉",
-      "bb_lower": 46206.2,
-      "bb_mid": 47061.52,
-      "bb_upper": 47916.84,
-      "bb_pctb": 17.02,
-      "mom10_pct": -0.9,
-      "z40": -1.26
+      "bb_lower": 47213.07,
+      "bb_mid": 47707.17,
+      "bb_upper": 48201.26,
+      "bb_pctb": 34.48,
+      "mom10_pct": -0.73,
+      "z40": -0.99
     },
     "4h": {
-      "ma5": 46773.06,
-      "ma10": 47716.88,
-      "ma20": 47942.04,
-      "ma60": 49850.42,
-      "atr10": 1042.89,
+      "ma5": 47674.3,
+      "ma10": 47808.01,
+      "ma20": 47452.51,
+      "ma60": 47184.9,
+      "atr10": 701.42,
       "supertrend": "空头",
-      "st_upper": 50845.55,
-      "st_lower": 44588.21,
+      "st_upper": 49912.27,
+      "st_lower": 45703.75,
       "trend": "偏空",
-      "rsi14": 44.83,
-      "macd": -428.26,
-      "macd_signal": -236.51,
-      "macd_status": "死叉",
-      "bb_lower": 45478.83,
-      "bb_mid": 47942.04,
-      "bb_upper": 50405.25,
-      "bb_pctb": 20.69,
-      "mom10_pct": -6.87,
-      "z40": -0.14
+      "rsi14": 56.37,
+      "macd": -43.28,
+      "macd_signal": -60.96,
+      "macd_status": "金叉",
+      "bb_lower": 46312.67,
+      "bb_mid": 47452.51,
+      "bb_upper": 48592.35,
+      "bb_pctb": 55.07,
+      "mom10_pct": -1.12,
+      "z40": -0.21
     },
     "1d": {
-      "ma5": 47663.44,
-      "ma10": 49253.16,
-      "ma20": 54726.72,
-      "ma60": 68709.27,
-      "atr10": 4747.99,
-      "supertrend": "空头",
-      "st_upper": 63497.13,
-      "st_lower": 35009.19,
-      "trend": "偏空",
-      "rsi14": 32.05,
-      "macd": -5583.01,
-      "macd_signal": -5328.73,
-      "macd_status": "死叉",
-      "bb_lower": 41787.72,
-      "bb_mid": 54726.72,
-      "bb_upper": 67665.72,
-      "bb_pctb": 18.2,
-      "mom10_pct": -23.81,
-      "z40": -1.58
+      "ma5": 47496.04,
+      "ma10": 47073.82,
+      "ma20": 52738.47,
+      "ma60": 66979.99,
+      "atr10": 3606.44,
+      "supertrend": "多头",
+      "st_upper": 57893.14,
+      "st_lower": 36254.5,
+      "trend": "偏多",
+      "rsi14": 34.86,
+      "macd": -4958.59,
+      "macd_signal": -5228.48,
+      "macd_status": "金叉",
+      "bb_lower": 40350.27,
+      "bb_mid": 52738.47,
+      "bb_upper": 65126.66,
+      "bb_pctb": 29.05,
+      "mom10_pct": -7.04,
+      "z40": -1.31
     }
   },
   "strategies": [
     {
       "name": "DoubleMa",
       "signal_1h": "做空",
-      "signal_4h": "做空",
+      "signal_4h": "做多",
       "signal_1d": "做空",
       "daily_return": null,
       "weekly_return": null,
@@ -266,7 +266,7 @@
     {
       "name": "TripleMa",
       "signal_1h": "做空",
-      "signal_4h": "做空",
+      "signal_4h": "做多",
       "signal_1d": "做空",
       "daily_return": null,
       "weekly_return": null,
@@ -275,9 +275,9 @@
     },
     {
       "name": "Supertrend",
-      "signal_1h": "做空",
+      "signal_1h": "做多",
       "signal_4h": "做空",
-      "signal_1d": "做空",
+      "signal_1d": "做多",
       "daily_return": null,
       "weekly_return": null,
       "max_drawdown": null,
@@ -296,8 +296,8 @@
     {
       "name": "MACD",
       "signal_1h": "做空",
-      "signal_4h": "做空",
-      "signal_1d": "做空",
+      "signal_4h": "做多",
+      "signal_1d": "做多",
       "daily_return": null,
       "weekly_return": null,
       "max_drawdown": null,
@@ -410,302 +410,5 @@
         "Francesca Medda"
       ]
     }
-  ],
-  "weekly": {
-    "report_type": "weekly",
-    "week_of": "2026-12-07",
-    "week_end": "2026-12-11",
-    "generated_at": "2026-12-11 09:02 UTC",
-    "source": "~/trading/helloquant",
-    "pipeline": {
-      "status": "success",
-      "last_run": "2026-12-11T09:02:33",
-      "note": "本脚本直连 OKX 采集 (BTC/ETH 现价 + 1H/4H/1D 指标 + 8 策略信号); ~/trading/helloquant 原始管线自 2026-11-19 后未更新。A股波动率切片仍为 2026-11-18 QVIX 快照; 新闻/论文沿用上次采集。"
-    },
-    "market": {
-      "crypto": {
-        "btc": {
-          "price": 46491.1,
-          "change_24h": -2.25
-        },
-        "eth": {
-          "price": 1439.47,
-          "change_24h": -1.02
-        },
-        "note": "OKX 数据正常；BTC 1H 偏空 / 4H 偏空（RSI 1H 42.6）；恐贪 5 (Extreme Fear)"
-      },
-      "sentiment": {
-        "fear_greed": 5,
-        "classification": "Extreme Fear"
-      },
-      "stocks": {
-        "上证指数": {
-          "close": 3628.54,
-          "change_pct": 0.12,
-          "daily_pct": -0.66
-        },
-        "深证成指": {
-          "close": 10702.14,
-          "change_pct": -0.23,
-          "daily_pct": -0.86
-        },
-        "创业板指": {
-          "close": 2323.71,
-          "change_pct": -1.65,
-          "daily_pct": -0.67
-        }
-      },
-      "hang_seng": {
-        "close": 22244.51,
-        "change_pct": -0.8
-      }
-    },
-    "week_returns": [
-      {
-        "name": "上证指数",
-        "start": 3624.17,
-        "end": 3628.54,
-        "change_pct": 0.12
-      },
-      {
-        "name": "深证成指",
-        "start": 10726.28,
-        "end": 10702.14,
-        "change_pct": -0.23
-      },
-      {
-        "name": "创业板指",
-        "start": 2362.65,
-        "end": 2323.71,
-        "change_pct": -1.65
-      },
-      {
-        "name": "沪深300",
-        "start": 4015.32,
-        "end": 3988.5,
-        "change_pct": -0.67
-      },
-      {
-        "name": "上证50",
-        "start": 2828.84,
-        "end": 2797.54,
-        "change_pct": -1.11
-      },
-      {
-        "name": "中证500",
-        "start": 6429.33,
-        "end": 6494.91,
-        "change_pct": 1.02
-      },
-      {
-        "name": "科创50",
-        "start": 1369.69,
-        "end": 1346.9,
-        "change_pct": -1.66
-      },
-      {
-        "name": "中证1000",
-        "start": 6078.22,
-        "end": 6148.91,
-        "change_pct": 1.16
-      },
-      {
-        "name": "BTC/USDT",
-        "start": 51165.7,
-        "end": 46491.1,
-        "change_pct": -9.14
-      },
-      {
-        "name": "ETH/USDT",
-        "start": 1551.81,
-        "end": 1439.47,
-        "change_pct": -7.24
-      },
-      {
-        "name": "沪金主力",
-        "start": null,
-        "end": null,
-        "as_of": null,
-        "change_pct": null
-      },
-      {
-        "name": "沪银主力",
-        "start": null,
-        "end": null,
-        "as_of": null,
-        "change_pct": null
-      },
-      {
-        "name": "沪铜主力",
-        "start": null,
-        "end": null,
-        "as_of": null,
-        "change_pct": null
-      },
-      {
-        "name": "螺纹钢主力",
-        "start": null,
-        "end": null,
-        "as_of": null,
-        "change_pct": null
-      },
-      {
-        "name": "沪深300期货",
-        "start": null,
-        "end": null,
-        "as_of": null,
-        "change_pct": null
-      },
-      {
-        "name": "中证500期货",
-        "start": null,
-        "end": null,
-        "as_of": null,
-        "change_pct": null
-      }
-    ],
-    "equity_curve": [
-      {
-        "date": "2026-12-04",
-        "value": 100.0
-      },
-      {
-        "date": "2026-12-07",
-        "value": 98.63
-      },
-      {
-        "date": "2026-12-08",
-        "value": 100.35
-      },
-      {
-        "date": "2026-12-09",
-        "value": 99.88
-      },
-      {
-        "date": "2026-12-10",
-        "value": 100.76
-      },
-      {
-        "date": "2026-12-11",
-        "value": 99.62
-      }
-    ],
-    "strategies": [
-      {
-        "name": "DoubleMa",
-        "signal_1h": "做空",
-        "signal_4h": "做空",
-        "daily_return": 0.0,
-        "weekly_return": null,
-        "max_drawdown": null,
-        "sharpe": null
-      },
-      {
-        "name": "TripleMa",
-        "signal_1h": "做空",
-        "signal_4h": "做空",
-        "daily_return": 0.0,
-        "weekly_return": null,
-        "max_drawdown": null,
-        "sharpe": null
-      },
-      {
-        "name": "Supertrend",
-        "signal_1h": "做空",
-        "signal_4h": "做空",
-        "daily_return": 0.0,
-        "weekly_return": null,
-        "max_drawdown": null,
-        "sharpe": null
-      },
-      {
-        "name": "RSI",
-        "signal_1h": "观望",
-        "signal_4h": "观望",
-        "daily_return": 0.0,
-        "weekly_return": null,
-        "max_drawdown": null,
-        "sharpe": null
-      },
-      {
-        "name": "MACD",
-        "signal_1h": "做空",
-        "signal_4h": "做空",
-        "daily_return": 0.0,
-        "weekly_return": null,
-        "max_drawdown": null,
-        "sharpe": null
-      },
-      {
-        "name": "Bollinger",
-        "signal_1h": "观望",
-        "signal_4h": "观望",
-        "daily_return": 0.0,
-        "weekly_return": null,
-        "max_drawdown": null,
-        "sharpe": null
-      },
-      {
-        "name": "Momentum",
-        "signal_1h": "观望",
-        "signal_4h": "做空",
-        "daily_return": 0.0,
-        "weekly_return": null,
-        "max_drawdown": null,
-        "sharpe": null
-      },
-      {
-        "name": "MeanReversion",
-        "signal_1h": "观望",
-        "signal_4h": "观望",
-        "daily_return": 0.0,
-        "weekly_return": null,
-        "max_drawdown": null,
-        "sharpe": null
-      }
-    ],
-    "signals": {
-      "1h": {
-        "DoubleMa": "做空",
-        "TripleMa": "做空",
-        "Supertrend": "做空",
-        "RSI": "观望",
-        "MACD": "做空",
-        "Bollinger": "观望",
-        "Momentum": "观望",
-        "MeanReversion": "观望"
-      },
-      "4h": {
-        "DoubleMa": "做空",
-        "TripleMa": "做空",
-        "Supertrend": "做空",
-        "RSI": "观望",
-        "MACD": "做空",
-        "Bollinger": "观望",
-        "Momentum": "做空",
-        "MeanReversion": "观望"
-      },
-      "1d": {
-        "DoubleMa": "做空",
-        "TripleMa": "做空",
-        "Supertrend": "做空",
-        "RSI": "观望",
-        "MACD": "做空",
-        "Bollinger": "观望",
-        "Momentum": "做空",
-        "MeanReversion": "观望"
-      }
-    },
-    "highlights": [
-      "A股本周反弹：上证 +0.12%、深成指 -0.23%、创业板指 -1.65%；等权8大指数基准 -0.38%（周内区间 98.63–100.76，最低 @ 2026-12-07）",
-      "风格：成长股领涨，科创50 -1.66% 最强（科创50 -1.66%、中证1000 +1.16%、中证500 +1.02%；上证50 -1.11%、沪深300 -0.67%）",
-      "最大单日波动 2026-12-08：等权基准单日 +1.75%，为周内最大单日涨幅",
-      "周内节奏：4 个交易日中 2 天上涨 / 2 天下跌",
-      "港股：恒生指数 22,244.51（-0.80%）；末个交易日涨跌家数数据源不可用",
-      "加密横盘：BTC $46,491（周 -9.14%、24h -2.25%），ETH $1,439（周 -7.24%）；恐惧贪婪 5 (Extreme Fear)",
-      "策略信号（1H/4H）：8 个策略中 3 个观望——做空 5 个（DoubleMa, TripleMa, Supertrend, MACD, Momentum）、纯做多 0 个（无）、1H/4H 多空分歧 0 个（无）；偏空信号占优",
-      "采集管线：最近运行 2026-12-11；本脚本直连 OKX 采集 (BTC/ETH 现价 + 1H/4H/1D 指标 + 8 策略信号); ~/trading/helloquant 原始管线自 2026-11-19 后未更新。A股波动率切片仍为 2026-11-18 QVIX 快照; 新闻/论文沿用上次采集。"
-    ],
-    "note": "HelloQuant 仓库为量化学习框架，未维护策略级实盘盈亏/Sharpe/回撤数据；本报告以策略信号与市场周度表现为核心，equity_curve 为等权 8 大指数基准组合（上周五=100）。"
-  }
+  ]
 }

@@ -1,635 +1,633 @@
 {
- "updated_at": "2026-12-14T13:34:20Z",
- "as_of": "Dec 14 2026 05:30 PT（北京12/14 21:30）— 美股12/14盘中：ES 7,144（+1.06%）、YM 49,530（+1.02%）、RTY 2,675.7（+1.11%）、NQ 26,322.75（持平）；VIX 23.77（+2.24%）。12/11收盘：标普7,066.17（+0.28%）、纳指23,587.96（+1.09%）、道指48,993.88（-0.31%），全周-3.49%/-3.30%/-3.03%。亚太12/14收盘：日经58,683.56（+1.94%）、KOSPI 5,131.24（+1.32%）、恒生22,332.37（+0.47%）、国企指数7,587.75（+0.72%）、上证3,632.58（+0.10%）、深证成指10,748.88（+0.60%）。商品（12/14盘中）：WTI $77.79（+0.76%）、布伦特$85.43（+0.78%）、黄金$3,722.1（-0.58%）、白银$43.13（-0.37%）。汇率/利率：美元指数105.78（+0.25%）、USDJPY 161.86（+0.19%）、EURUSD 1.08（21个月新低）、10Y 4.88%（12/11）。加密（12/14 13:30 UTC）：BTC $46,907（-1.43%）、ETH $1,452.4（-1.17%）、SOL $57.48（持平）；总市值$1.719万亿（-5.69%），恐惧贪婪指数6。",
- "session_label": "12/14 晚间：G20开幕日 + 美伊局势升级 + 亚太超跌反弹 + 加密续跌",
- "generated_at": "2026-12-14T13:34:20Z",
- "generated_at_local": "2026-12-14 13:34 UTC / 洛杉矶 12/14 05:34 / 北京 12/14 21:34",
- "headline": "①特朗普放话可能对伊朗「转入进攻」（“finish it all up”）并威胁否决限制对伊军事行动的法案，伊朗再称油轮在霍尔木兹触雷（美方否认）——WTI反弹+0.76%至$77.79、布伦特$85.43。②G20迈阿密峰会今日开幕，特朗普主持，普京视频参会、泽连斯基被排除；白宫已压低「习特会」预期，越南协议预计签署。③美股早盘反弹但动能消退：ES +1.06%、YM +1.02%、RTY +1.11%，纳指期指转平；VIX 23.77（+2.24%）；上周三大指数全周齐跌（-3.49%/-3.30%/-3.03%）。④亚太收盘反弹：日经+1.94%、KOSPI+1.32%、恒生+0.47%、上证+0.10%、深成指+0.60%（指数样本调整生效）。⑤宏观：美元指数105.78、欧元/美元创21个月新低、日元161.86；10Y美债4.88%。⑥加密续跌：BTC $46,907（-1.43%），总市值-5.69%，恐惧贪婪指数6（极度恐惧）。⑦供给端：沙特11月产量降12%、俄产量续降；小麦近10个月低位。⑧风险点：FT称hyperscaler估值偏高、Bloomberg警告走势像2018年末；Meta/微软同日大故障凸现平台集中度风险。",
- "indices": [
-  {
-   "name": "标普500",
-   "symbol": "^GSPC",
-   "close": 7066.17,
-   "change_pct": 0.28,
-   "label": "12/11收盘",
-   "note": "12/11收盘7,066.17（+0.28%）；周线-3.49%，连续第二周下跌。12/14盘前反弹，ES期指+1.06%"
-  },
-  {
-   "name": "纳斯达克",
-   "symbol": "^IXIC",
-   "close": 23587.96,
-   "change_pct": 1.09,
-   "label": "12/11收盘",
-   "note": "12/11收盘23,587.96（+1.09%），科技股领反弹；全周-3.30%"
-  },
-  {
-   "name": "道指",
-   "symbol": "^DJI",
-   "close": 48993.88,
-   "change_pct": -0.31,
-   "label": "12/11收盘",
-   "note": "12/11收盘48,993.88（-0.31%）；全周-3.03%"
-  },
-  {
-   "name": "费城半导体指数",
-   "symbol": "^SOX",
-   "close": 9167.84,
-   "change_pct": 4.24,
-   "label": "12/11收盘",
-   "note": "12/11收9,167.84（+4.24%），AI硬件股反弹"
-  },
-  {
-   "name": "VIX恐慌指数",
-   "symbol": "^VIX",
-   "close": 23.77,
-   "change_pct": 2.24,
-   "label": "12/14盘中",
-   "note": "12/14盘中23.77（+2.24%），上周五23.25；仍高于20，风险溢价未消（Bloomberg：This Stock Market Looks Worryingly Like the Gloomy End to 2018）"
-  },
-  {
-   "name": "日经225",
-   "symbol": "^N225",
-   "close": 58683.56,
-   "change_pct": 1.94,
-   "label": "12/14收盘",
-   "note": "12/14收58,683.56（+1.94%），上周-3.76%后超跌反弹"
-  },
-  {
-   "name": "韩国KOSPI",
-   "symbol": "^KS11",
-   "close": 5131.24,
-   "change_pct": 1.32,
-   "label": "12/14收盘",
-   "note": "12/14收5,131.24（+1.32%），盘中最高5,192.72；上周-5.36%"
-  },
-  {
-   "name": "恒生指数",
-   "symbol": "^HSI",
-   "close": 22332.37,
-   "change_pct": 0.47,
-   "label": "12/14收盘",
-   "note": "12/14收22,332.37（+0.47%）；国企指数7,587.75（+0.72%）"
-  },
-  {
-   "name": "国企指数",
-   "symbol": "^HSCE",
-   "close": 7587.75,
-   "change_pct": 0.72,
-   "label": "12/14收盘",
-   "note": "12/14收7,587.75（+0.72%）"
-  },
-  {
-   "name": "上证指数",
-   "symbol": "000001.SS",
-   "close": 3632.58,
-   "change_pct": 0.1,
-   "label": "12/14收盘",
-   "note": "12/14收3,632.58（+0.10%），高3,648.41/低3,622.70，窄幅整理"
-  },
-  {
-   "name": "深证成指",
-   "symbol": "399001.SZ",
-   "close": 10748.88,
-   "change_pct": 0.6,
-   "label": "12/14收盘",
-   "note": "12/14收10,748.88（+0.60%），高10,859.45；指数样本调整今日生效"
-  },
-  {
-   "name": "创业板指",
-   "symbol": "399006.SZ",
-   "close": 2316.96,
-   "change_pct": -0.96,
-   "label": "12/11收盘",
-   "note": "12/11收2,316.96（-0.96%）；12/14数据源缺口未更新"
-  }
- ],
- "futures": [
-  {
-   "name": "标普500期指(ES)",
-   "symbol": "ES=F",
-   "price": 7144.0,
-   "change_pct": 1.06,
-   "note": "12/14盘中7,144（+1.06%），夜盘一度触及7,134；风险偏好修复"
-  },
-  {
-   "name": "纳指期指(NQ)",
-   "symbol": "NQ=F",
-   "price": 26322.75,
-   "change_pct": 0.0,
-   "note": "12/14盘中26,322.75（持平），日内高26,560后回吐——科技股未能延续开盘涨幅"
-  },
-  {
-   "name": "道指期指(YM)",
-   "symbol": "YM=F",
-   "price": 49530.0,
-   "change_pct": 1.02,
-   "note": "12/14盘中49,530（+1.02%），价值/周期股领涨"
-  },
-  {
-   "name": "罗素2000期指(RTY)",
-   "symbol": "RTY=F",
-   "price": 2675.7,
-   "change_pct": 1.11,
-   "note": "12/14盘中2,675.7（+1.11%），小盘股弹性最大"
-  }
- ],
- "crypto": [
-  {
-   "name": "比特币",
-   "symbol": "BTC",
-   "price": 46907,
-   "change_pct": -1.43,
-   "note": "BTC $46,907（24h -1.43%，12/14 13:30 UTC）— 跌破$47k，日内低$46,736；CoinGecko口径-1.82%"
-  },
-  {
-   "name": "以太坊",
-   "symbol": "ETH",
-   "price": 1452.4,
-   "change_pct": -1.17,
-   "note": "ETH $1,452（-1.17%）— 再次下探$1,450，黄氏/空头压制"
-  },
-  {
-   "name": "Solana",
-   "symbol": "SOL",
-   "price": 57.48,
-   "change_pct": 0.01,
-   "note": "SOL $57.48（持平）— 横盘"
-  },
-  {
-   "name": "加密总市值",
-   "symbol": "TOTAL",
-   "price": null,
-   "change_pct": -5.69,
-   "note": "总市值$1.719万亿（24h -5.69%，CoinGecko global）；BTC占比54.9%，ETH 10.3%；恐惧贪婪指数6 — Extreme Fear（创局部新低）"
-  }
- ],
- "commodities": [
-  {
-   "name": "WTI原油",
-   "symbol": "CL=F",
-   "price": 77.79,
-   "change_pct": 0.76,
-   "note": "WTI $77.79（+0.76%，12/14盘中）— 特朗普称可能对伊朗\"go offensive\"后小幅反弹，收复部分上周五-5.75%跌幅"
-  },
-  {
-   "name": "布伦特原油",
-   "symbol": "BZ=F",
-   "price": 85.43,
-   "change_pct": 0.78,
-   "note": "布伦特 $85.43（+0.78%）— 地缘溢价回升，但Bloomberg：OPEC称沙特11月产量降12%、俄罗斯产量续降；小麦近10个月低位（停火信号）"
-  },
-  {
-   "name": "COMEX黄金",
-   "symbol": "GC=F",
-   "price": 3722.1,
-   "change_pct": -0.58,
-   "note": "$3,722.1（-0.58%，12/14盘中），高3,770.5/低3,696.5；USA Today报$3,680.69（-1.53%）— 美元走强压制，避险未流向金"
-  },
-  {
-   "name": "COMEX白银",
-   "symbol": "SI=F",
-   "price": 43.13,
-   "change_pct": -0.37,
-   "note": "$43.13（-0.37%）— 工业属性承压"
-  }
- ],
- "macro": [
-  {
-   "name": "美元指数",
-   "symbol": "DX-Y.NYB",
-   "price": 105.78,
-   "change_pct": 0.25,
-   "note": "105.78（+0.25%，12/14盘中）— 站稳105上方；Investing：欧元/美元创21个月新低"
-  },
-  {
-   "name": "10年期美债收益率",
-   "symbol": "^TNX",
-   "price": 4.88,
-   "change_pct": -0.93,
-   "note": "4.88%（12/11收盘，-0.93bp）— 仍处高位"
-  },
-  {
-   "name": "美元/日元",
-   "symbol": "USDJPY=X",
-   "price": 161.86,
-   "change_pct": 0.19,
-   "note": "161.86（+0.19%）— 日元续弱，日经反弹支撑"
-  },
-  {
-   "name": "欧元/美元",
-   "symbol": "EURUSD=X",
-   "price": 1.08,
-   "change_pct": -0.08,
-   "note": "1.08附近（-0.08%）— Investing：欧元/美元触及21个月新低"
-  },
-  {
-   "name": "美国11月CPI",
-   "symbol": "CPI",
-   "price": null,
-   "change_pct": null,
-   "note": "12/10公布：11月CPI环比-0.1%，同比+3.7%；11月预算赤字同比+28%"
-  },
-  {
-   "name": "Fed政策",
-   "symbol": "FOMC",
-   "price": null,
-   "change_pct": null,
-   "note": "12/9 FOMC加息25bp至4.00-4.25%；CNBC：Lisa Cook听证现反转——司法部无对其案件；Warsh（白宫）可能无法再回避Cook案"
-  },
-  {
-   "name": "印度11月CPI",
-   "symbol": "INCPI",
-   "price": null,
-   "change_pct": null,
-   "note": "6.17%（高于预期），CNBC：通胀跳升但低于市场预估"
-  }
- ],
- "week_performance": {
-  "index": {
-   "spx_close": 7066.17,
-   "spx_week_pct": -3.49,
-   "ixic_week_pct": -3.3,
-   "dji_week_pct": -3.03
-  },
-  "week_pct": {
-   "标普500": -3.49,
-   "纳斯达克": -3.3,
-   "道指": -3.03
-  },
-  "ytd": {
-   "纳斯达克": "CNBC：本周暴跌令年底反弹希望转淡"
-  },
-  "note": "截至12/11（周五）本周：标普-3.49%、纳指-3.30%、道指-3.03%（连续第二周下跌）"
- },
- "overnight": [
-  {
-   "title": "🛢️ 特朗普放话对伊朗「转入进攻」：油价反弹，国防授权法案成焦点",
-   "detail": "特朗普在佛州与沙特防长Khalid bin Salman共同亮相（G20前）称美国可能对伊朗「go offensive and just finish it all up」，并称若国防授权法案含限制对伊军事行动条款将予以否决；伊朗称5艘油轮在霍尔木兹海峡触雷起火，美军中央司令部否认。战争进入第10个月，众议院上周四以213-208通过战争权力决议（4名共和党人支持）；特朗普上周六签署临时拨款法案避免政府停摆。WTI +0.76%、布伦特+0.78%。"
-  },
-  {
-   "title": "🏛️ G20迈阿密峰会今日开幕：特朗普主持，普京视频参会",
-   "detail": "Bloomberg：特朗普确认普京将「Zoom in」参加为期两天的G20峰会，泽连斯基被排除在外（Sidelining Zelenskyy）；Bloomberg Brief：Trump Hosts G20。白宫此前已下调「习特会」预期（无公告的即兴晚宴），对越南贸易协议预计周一签署，并称美印接近达成协议。"
-  },
-  {
-   "title": "📉 美股早盘反弹但动能消退：ES +1.06%，NQ 一度转平",
-   "detail": "12/14盘中：ES 7,144（+1.06%）、YM 49,530（+1.02%）、RTY 2,675.7（+1.11%），但NQ 26,322.75（持平，日内高26,560后回吐）；VIX 23.77（+2.24%）仍高。Investing：Stock rebound fades, euro/dollar hits fresh 21-month low, oil up。FT：Stocks rise as traders hold out hope for 'Santa rally'；Bloomberg：This Stock Market Looks Worryingly Like the Gloomy End to 2018。上周五收盘标普7,066.17（+0.28%）、纳指23,587.96（+1.09%）、道指48,993.88（-0.31%），全周分别-3.49%/-3.30%/-3.03%。"
-  },
-  {
-   "title": "🌏 亚太收盘：日经+1.94%、KOSPI+1.32%、恒生+0.47%、A股微涨",
-   "detail": "12/14收盘：日经225 58,683.56（+1.94%，盘中高59,053.59）、KOSPI 5,131.24（+1.32%，高5,192.72）、恒生22,332.37（+0.47%）、国企指数7,587.75（+0.72%）、上证3,632.58（+0.10%）、深证成指10,748.88（+0.60%）。上周重挫后的超跌修复，科技股领涨；深证成指等指数样本调整今日生效。"
-  },
-  {
-   "title": "🌐 宏观：美元指数105.78、欧元/美元创21个月新低、日元161.86",
-   "detail": "12/14盘中：美元指数105.78（+0.25%）、USDJPY 161.86（+0.19%）、EUR/USD 1.08（Investing：fresh 21-month low）。10年期美债4.88%（12/11收盘）。印度11月CPI 6.17%跳升但低于预期。CNBC：Lisa Cook听证会出现反转——司法部并无针对她的案件；Warsh可能无法再回避Cook案（Fed独立性风波）。"
-  },
-  {
-   "title": "🛢️ 供给端异动：沙特11月产量降12%、俄罗斯产量续降，小麦贴近10个月低位",
-   "detail": "Bloomberg：Saudis Tell OPEC That Crude Production Retreated 12% Last Month；Russian Crude Oil Output Resumed Decline in November, OPEC Says；Predictions of a Looming Oil Glut May Once Again Be Premature。Wheat Wavers Near 10-Month Low on Ceasefire, Harvest Signals。黄金$3,722.1（-0.58%）未获避险买盘、白银$43.13（-0.37%）。"
-  },
-  {
-   "title": "🪙 加密续跌：BTC跌破$47k，24h -1.43%，恐惧贪婪指数6（极度恐惧）",
-   "detail": "BTC $46,907（-1.43%）、ETH $1,452.4（-1.17%）、SOL $57.48（持平）；全市场总市值$1.719万亿（24h -5.69%），BTC占比54.9%。alternative.me恐惧贪婪指数6，处于Extreme Fear。加密未跟随股市反弹。"
-  },
-  {
-   "title": "🖥️ 云/平台集中度风险：Meta大宕机 + 微软全球故障致印度最大航司取消数百航班",
-   "detail": "CNBC：Meta outage disrupts Instagram, Facebook and WhatsApp；India's largest airline cancels hundreds of flights amid global Microsoft outage。同日：AJ Bell疑遭网络攻击（股价下滑）、Kodak因网络安全担忧涨13%（旧技术获新生）。"
-  },
-  {
-   "title": "🏷️ 个股与行业：FT称hyperscaler估值「不OK」、力拓募资70亿美元投铜、HP遭小摩下调",
-   "detail": "FT：Hyperscaler valuations are not OK、Markets are not scared enough（专栏）；Rio Tinto raises $7bn to turbocharge copper investment。CNBC：AI is not making hedge funds better investors（高盛）——但削减后台人员。HP受JPMorgan警告PC/打印市场更弱而下挫；Cabaletta Bio因试验患者死亡跌40%；AJ Bell跌；Costco、Anthropic等在异动名单。"
-  }
- ],
- "news": [
-  {
-   "source": "CNBC Top News",
-   "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-   "time": "Mon, 14 Dec 2026 13:10:49 GMT",
-   "summary": "听证会最后一刻曝出：司法部并无针对Lisa Cook的案件，此前白宫施压叙事受挫。",
-   "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html"
-  },
-  {
-   "source": "CNBC Top News",
-   "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-   "time": "Mon, 14 Dec 2026 04:25:20 GMT",
-   "summary": "特朗普在佛州（G20前）称可能对伊朗转「进攻」并要「finish it all up」，并威胁否决限制对伊军事行动的法案；伊朗称5艘油轮在霍尔木兹触雷起火，美军中央司令部否认。战争进入第10个月，国防授权法案成战场。",
-   "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"
-  },
-  {
-   "source": "CNBC Top News",
-   "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-   "time": "Mon, 14 Dec 2026 13:08:19 GMT",
-   "summary": "Meta旗下Instagram/Facebook/WhatsApp大规模宕机；同日微软全球故障致印度最大航空公司取消数百航班——云与平台集中度风险再现。",
-   "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
-  },
-  {
-   "source": "CNBC Top News",
-   "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
-   "time": "Mon, 14 Dec 2026 13:13:39 GMT",
-   "summary": "周一异动股：Anthropic、Costco等；分析师上调名单含Anthropic/SpaceX/Nvidia/Meta/Amazon/Apple。",
-   "link": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html"
-  },
-  {
-   "source": "CNBC Top News",
-   "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
-   "time": "Mon, 14 Dec 2026 13:14:07 GMT",
-   "summary": "高盛研究：AI未让对冲基金成为更好的投资者，但显著削减后台人员。",
-   "link": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html"
-  },
-  {
-   "source": "CNBC Top News",
-   "title": "Here are Monday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Meta, Amazon, Apple, Abbott Labs & more",
-   "time": "Mon, 14 Dec 2026 13:28:05 GMT",
-   "summary": "周一分析师评级/目标价调整汇总：覆盖Anthropic、SpaceX、Nvidia、Meta、Amazon、Apple、Abbott Labs等。",
-   "link": "https://www.cnbc.com/2026/12/14/big-monday-wall-street-analyst-calls-like-anthropic.html"
-  },
-  {
-   "source": "CNBC Top News",
-   "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-   "time": "Mon, 14 Dec 2026 08:57:27 GMT",
-   "summary": "微软全球宕机致印度最大航司取消数百航班。",
-   "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
-  },
-  {
-   "source": "CNBC Top News",
-   "title": "Stock futures rise following a losing week for traders: Live updates",
-   "time": "Mon, 14 Dec 2026 13:11:26 GMT",
-   "summary": "三大指数上周齐跌后周一期指反弹（ES +1.06%），但早盘涨幅随后回吐（Investing：stock rebound fades）。",
-   "link": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
-  },
-  {
-   "source": "CNBC Markets",
-   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-   "time": "Mon, 14 Dec 2026 11:07:32 GMT",
-   "summary": "印度11月CPI跳升至6.17%，低于市场预估。",
-   "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
-  },
-  {
-   "source": "CNBC Markets",
-   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "time": "Mon, 14 Dec 2026 13:08:20 GMT",
-   "summary": "CNBC：Warsh（白宫经济顾问）恐难再回避Cook案，Fed人事与独立性风波持续。",
-   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"
-  },
-  {
-   "source": "CNBC Markets",
-   "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-   "time": "Fri, 11 Dec 2026 20:37:45 GMT",
-   "summary": "CNBC民调：禁止国会议员炒股是选民首要诉求之一。",
-   "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html"
-  },
-  {
-   "source": "CNBC Markets",
-   "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-   "time": "Thu, 10 Dec 2026 19:51:51 GMT",
-   "summary": "美国11月赤字同比+28%，债务融资成本上升。",
-   "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
-  },
-  {
-   "source": "CNBC Markets",
-   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "time": "Thu, 10 Dec 2026 22:57:36 GMT",
-   "summary": "11月CPI环比-0.1%，同比+3.7%。",
-   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
-  },
-  {
-   "source": "CNBC Markets",
-   "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
-   "time": "Thu, 10 Dec 2026 12:52:50 GMT",
-   "summary": "CNBC/NRF监测：零售销售增速创18个月新低，但假日消费仍在推进。",
-   "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html"
-  },
-  {
-   "source": "CNBC Markets",
-   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-   "time": "Thu, 10 Dec 2026 16:51:27 GMT",
-   "summary": "报告：AI导致的入门岗位流失或使美国每年损失110亿美元。",
-   "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
-  },
-  {
-   "source": "Bloomberg Markets",
-   "title": "This Stock Market Looks Worryingly Like the Gloomy End to 2018",
-   "time": "Mon, 14 Dec 2026 07:33:20 GMT",
-   "summary": "Bloomberg：当前股市走势与2018年末的悲观结尾「令人不安地相似」。",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/this-looks-worryingly-like-the-gloomy-end-to-2018-taking-stock"
-  },
-  {
-   "source": "Bloomberg Markets",
-   "title": "UK Homebuilders at Cheapest Since 2006 Yet Few Investors Want In",
-   "time": "Mon, 14 Dec 2026 13:24:32 GMT",
-   "summary": "英国房屋建筑商估值2006年以来最便宜，但少有投资人问津。",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/uk-homebuilders-at-cheapest-since-2006-yet-few-investors-want-in"
-  },
-  {
-   "source": "Bloomberg Markets",
-   "title": "Data Center Insurers Weigh Catastrophe Bonds to Offload Risks",
-   "time": "Mon, 14 Dec 2026 13:20:41 GMT",
-   "summary": "数据中心保险商考虑用巨灾债券分散AI基建风险——集中度隐忧。",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/data-center-insurers-weigh-catastrophe-bonds-to-offload-risks"
-  },
-  {
-   "source": "Bloomberg Markets",
-   "title": "Wheat Wavers Near 10-Month Low on Ceasefire, Harvest Signals",
-   "time": "Mon, 14 Dec 2026 05:03:38 GMT",
-   "summary": "小麦期货在10个月低位徘徊，受停火与丰收信号压制。",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/wheat-extends-drop-on-argentina-outlook-ukraine-holiday-truce"
-  },
-  {
-   "source": "Bloomberg Markets",
-   "title": "Russian Crude Oil Output Resumed Decline in November, OPEC Says",
-   "time": "Mon, 14 Dec 2026 13:00:00 GMT",
-   "summary": "OPEC：俄罗斯11月原油产量再度下滑。",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/russian-crude-oil-output-resumed-decline-in-november-opec-says"
-  },
-  {
-   "source": "Bloomberg Markets",
-   "title": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month",
-   "time": "Mon, 14 Dec 2026 13:00:00 GMT",
-   "summary": "沙特告知OPEC：上月原油产量下降12%——供给端收缩与油价走势背离。",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-tell-opec-that-crude-production-retreated-12-last-month"
-  },
-  {
-   "source": "Bloomberg Markets",
-   "title": "Predictions of a Looming Oil Glut May Once Again Be Premature",
-   "time": "Mon, 14 Dec 2026 12:45:02 GMT",
-   "summary": "Bloomberg：关于石油供应过剩的预测可能再次为时过早。",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-14/predictions-of-a-looming-oil-glut-may-once-again-be-premature"
-  },
-  {
-   "source": "Bloomberg Markets",
-   "title": "Stocks Rise Ahead of Busy Week; OpenAI’s New Model Wins Praise; Trump Hosts G20",
-   "time": "Mon, 14 Dec 2026 12:32:06 GMT",
-   "summary": "Bloomberg Brief：繁忙一周前股市上涨；OpenAI新模型获好评；特朗普主持G20。",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-14/bloomberg-brief-12-14-2026-video"
-  },
-  {
-   "source": "FT Markets",
-   "title": "Stocks rise as traders hold out hope for ‘Santa rally’",
-   "time": "Mon, 14 Dec 2026 10:36:26 GMT",
-   "summary": "FT：交易员押注「圣诞行情」，股市上涨。",
-   "link": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1"
-  },
-  {
-   "source": "FT Markets",
-   "title": "Rio Tinto raises $7bn to turbocharge copper investment",
-   "time": "Mon, 14 Dec 2026 07:59:59 GMT",
-   "summary": "力拓募资70亿美元加速铜投资——铜/电气化叙事升温。",
-   "link": "https://www.ft.com/content/ae7c9005-435a-445a-8f85-6f9682b3294c?syn-25a6b1a6=1"
-  },
-  {
-   "source": "FT Markets",
-   "title": "Watchdog warns private equity not to interfere in auditors’ work",
-   "time": "Mon, 14 Dec 2026 07:00:08 GMT",
-   "summary": "监管警告私募股权基金勿干预审计师工作。",
-   "link": "https://www.ft.com/content/09dad2bf-b8bb-4bd9-b1bb-cd2f5d6a3079?syn-25a6b1a6=1"
-  },
-  {
-   "source": "FT Markets",
-   "title": "Markets are not scared enough",
-   "time": "Mon, 14 Dec 2026 06:30:09 GMT",
-   "summary": "FT专栏：市场「还不够害怕」。",
-   "link": "https://www.ft.com/content/3bac88d9-d504-4993-a8c6-8f86d4f58540?syn-25a6b1a6=1"
-  },
-  {
-   "source": "FT Markets",
-   "title": "How rating agencies raised grades",
-   "time": "Mon, 14 Dec 2026 06:00:10 GMT",
-   "summary": "FT：评级机构如何上调评级。",
-   "link": "https://www.ft.com/content/bec17da3-9c66-4251-a1e6-48d1f7f8e517?syn-25a6b1a6=1"
-  },
-  {
-   "source": "FT Markets",
-   "title": "Hyperscaler valuations are not OK",
-   "time": "Mon, 14 Dec 2026 06:00:10 GMT",
-   "summary": "FT：超大规模云厂商（hyperscaler）估值「不OK」。",
-   "link": "https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff"
-  },
-  {
-   "source": "FT Markets",
-   "title": "Global regulators intensify scrutiny of hedge fund trading in government bonds",
-   "time": "Mon, 14 Dec 2026 06:00:10 GMT",
-   "summary": "全球监管加强对冲基金国债交易的审查。",
-   "link": "https://www.ft.com/content/00792056-c554-4dae-8ec5-12309e6fc409?syn-25a6b1a6=1"
-  },
-  {
-   "source": "FT Markets",
-   "title": "Pipeline politics weigh on Carney’s plans for Canada’s oil sands",
-   "time": "Mon, 14 Dec 2026 05:00:19 GMT",
-   "summary": "管道政治拖累卡尼的加拿大油砂计划。",
-   "link": "https://www.ft.com/content/4edce59e-7db6-45f3-80a6-0fde6a2d6e68?syn-25a6b1a6=1"
-  },
-  {
-   "source": "Investing.com",
-   "title": "AJ Bell shares slide after suspected cyberattack hits customer data",
-   "time": "2026-12-14 13:23:49",
-   "summary": "英国AJ Bell疑遭网络攻击波及客户数据，股价下滑。",
-   "link": "https://www.investing.com/news/stock-market-news/aj-bell-shares-slide-after-suspected-cyberattack-hits-customer-data-93CH-5085329"
-  },
-  {
-   "source": "Investing.com",
-   "title": "TSX futures muted amid cautious trade ahead of jam-packed week",
-   "time": "2026-12-14 13:18:10",
-   "summary": "多伦多期指持平，等待密集事件周。",
-   "link": "https://www.investing.com/news/stock-market-news/tsx-futures-muted-amid-cautious-trade-ahead-of-jampacked-week-5085151"
-  },
-  {
-   "source": "Investing.com",
-   "title": "Why is HP stock sliding today?",
-   "time": "2026-12-14 13:15:54",
-   "summary": "HP股价下滑。",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-hp-stock-sliding-today-93CH-5085309"
-  },
-  {
-   "source": "Investing.com",
-   "title": "Stock rebound fades, euro/dollar hits fresh 21-month low, oil up",
-   "time": "2026-12-14 13:12:56",
-   "summary": "Investing：股市反弹消退，欧元/美元创21个月新低，油价上涨。",
-   "link": "https://www.investing.com/news/stock-market-news/asia-stocks-bounce-eyes-on-central-banks-and-nvidia-5084159"
-  },
-  {
-   "source": "Investing.com",
-   "title": "HP stock falls as JPMorgan warns of tougher PC, print markets",
-   "time": "2026-12-14 13:10:13",
-   "summary": "摩根大通警告PC与打印市场更艰难，HP下跌。",
-   "link": "https://www.investing.com/news/stock-market-news/hp-stock-falls-as-jpmorgan-warns-of-tougher-pc-print-markets-5085286"
-  },
-  {
-   "source": "Investing.com",
-   "title": "Kodak stock jumps 13% as cyberattack fears give new life to an old technology",
-   "time": "2026-12-14 13:07:42",
-   "summary": "网络攻击担忧令柯达股价跳涨13%。",
-   "link": "https://www.investing.com/news/stock-market-news/kodak-stock-jumps-13-as-cyberattack-fears-give-new-life-to-an-old-technology-5085283"
-  },
-  {
-   "source": "Investing.com",
-   "title": "Cabaletta Bio shares drop 40% after patient death in trial",
-   "time": "2026-12-14 13:00:41",
-   "summary": "试验中患者死亡，Cabaletta Bio暴跌40%。",
-   "link": "https://www.investing.com/news/stock-market-news/cabaletta-bio-shares-drop-40-after-patient-death-in-trial-93CH-5085243"
-  },
-  {
-   "source": "Investing.com",
-   "title": "Australia’s corporate regulator proposes tougher rules for private credit funds",
-   "time": "2026-12-14 12:54:52",
-   "summary": "澳洲公司监管机构拟收紧私人信贷基金规则。",
-   "link": "https://www.investing.com/news/stock-market-news/australias-corporate-regulator-proposes-tougher-rules-for-private-credit-funds-5084185"
-  }
- ],
- "sources": [
-  {
-   "name": "CNBC Top News",
-   "type": "RSS",
-   "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
-  },
-  {
-   "name": "CNBC Markets",
-   "type": "RSS",
-   "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"
-  },
-  {
-   "name": "Bloomberg Markets",
-   "type": "RSS",
-   "url": "https://feeds.bloomberg.com/markets/news.rss"
-  },
-  {
-   "name": "FT Markets",
-   "type": "RSS",
-   "url": "https://www.ft.com/markets?format=rss"
-  },
-  {
-   "name": "Investing.com",
-   "type": "RSS",
-   "url": "https://www.investing.com/rss/news_25.rss"
-  },
-  {
-   "name": "Yahoo Finance (yfinance)",
-   "type": "API",
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/"
-  },
-  {
-   "name": "CoinGecko",
-   "type": "API",
-   "url": "https://api.coingecko.com/api/v3/simple/price"
-  },
-  {
-   "name": "Alternative.me Fear&Greed",
-   "type": "API",
-   "url": "https://api.alternative.me/fng/"
-  }
- ],
- "notes": "数据源：RSS(feedparser: CNBC Top/Markets、Bloomberg Markets、FT Markets、Investing.com，抓取时间 12/14 13:25-13:30 UTC) + yfinance（指数/期指/商品/汇率/加密，12/14 盘中或收盘，视各市场时区） + CoinGecko global/fear&greed + web_search（CNBC 原文核对伊朗与G20口径）。⚠️ 说明：WSJ Markets RSS 数据陈旧（最新条目停留在2025-01，疑似源停更）已剔除；AkShare（东方财富/新浪）接口仍不可用（502/TLS错误）；创业板指12/14数据缺口，沿用12/11收盘；美股现货12/14为盘中读数，指数板块收盘价为12/11。",
- "news_window": "2026-12-14 04:00 ~ 2026-12-14 13:30 UTC",
- "analysis": {
-  "key_themes": [
-   "美伊冲突再升级预期：特朗普称可能对伊「go offensive」并威胁否决限制法案，霍尔木兹「触雷」说法遭美方否认——油价短线反弹但仍受供给收缩（沙特-12%、俄续降）与地缘溢价拉扯",
-   "G20迈阿密峰会（12/14-15）核心变量：普京视频参会、泽连斯基缺席；「习特会」预期已被压低（无公告晚宴）、越南协议待签、美印接近协议——预期差双向",
-   "美股反弹乏力：期指涨、纳指期指转平，VIX 23.77仍高；FT/Bloomberg双警告（超大规模云厂商估值、像2018年末）——反弹属技术性修复而非趋势翻转",
-   "亚太超跌反弹（日经+1.94%、KOSPI+1.32%）领先美股，港股/ A股温和跟涨；A股指数样本调整今日生效，被动资金再平衡",
-   "美元强势再确认：美元指数105.78、欧元/美元21个月新低、日元161.86；黄金未获避险买盘（-0.58%），避险更多流向美元与美债",
-   "加密独立走弱：BTC跌破$47k、总市值-5.69%、恐惧贪婪6（极度恐惧），与股市反弹背离",
-   "集中度/技术风险：Meta大宕机 + 微软全球故障致印度航司大面积取消，平台与云单一故障的外部性放大",
-   "宏观数据偏弱：印度CPI 6.17%跳升、美11月CPI同比3.7%、零售销售18个月低、赤字+28%；CNBC：AI冲击入门岗位"
+  "updated_at": "2026-12-15T01:20:00Z",
+  "as_of": "12/14 美股收盘（12/15 01:00 UTC）+ 12/15 亚洲盘前（北京 09:20，A股尚未开盘）",
+  "session_label": "12/15 早盘预览：美股尾盘跳水(纳指-1.21%) + 甲骨文云收入+80%仍难安抚AI忧虑 + 美印签$5000亿贸易协议 + 加密再挫5%",
+  "generated_at": "2026-12-15T01:20:00Z",
+  "generated_at_local": "2026-12-15 01:20 UTC / 洛杉矶 12/14 17:20 / 北京 12/15 09:20",
+  "headline": "①美股12/14 高开低走全线收跌：标普-1.15%至6,984.58、纳指-1.18%至23,308.75、道指-1.01%至48,499.55(-494点)、纳指100 -1.37%逼近「死亡交叉」，VIX 24.61(+5.85%)；FT：「圣诞行情」熄火，WSJ：纳指年内仅+0.3%。②甲骨文Q2云收入+80%、营收+38%超预期且指引强劲，股价盘后+1.37%，但RPO(合同储备)降至$6,380亿、环比下滑，Bloomberg：亚洲股市因AI忧虑未解而下跌。③特朗普与莫迪在迈阿密G20签署美印临时贸易协议，称至少$5000亿（五年采购），美对印关税自50%峰值降至17-18%。④澳洲联储(RBA)近30年来首次抛售黄金：卖出约36吨(约占持仓一半)、套现约A$72亿，金价-1.23%至$3,698、白银-2.65%。⑤加密续挫：BTC $45,628(24h -4.03%，低$45,259)、ETH $1,390.7(-5.43%)，总市值$1.706万亿(-4.81%)，恐惧贪婪指数5(极度恐惧)。",
+  "indices": [
+    {
+      "name": "标普500",
+      "symbol": "^GSPC",
+      "close": 6984.58,
+      "change_pct": -1.15,
+      "label": "12/14收盘",
+      "note": "12/14收6,984.58（-1.15%）— 高开低走，跌破7,000；FT：US stocks sink as 'Santa rally' fades"
+    },
+    {
+      "name": "纳斯达克",
+      "symbol": "^IXIC",
+      "close": 23308.75,
+      "change_pct": -1.18,
+      "label": "12/14收盘",
+      "note": "12/14收23,308.75（-1.18%）；纳指100收25,951.63（-1.37%），逼近50日均线下穿200日均线的「死亡交叉」；WSJ：纳指年内涨幅仅约0.3%"
+    },
+    {
+      "name": "道指",
+      "symbol": "^DJI",
+      "close": 48499.55,
+      "change_pct": -1.01,
+      "label": "12/14收盘",
+      "note": "12/14收48,499.55（-1.01%，-494点）；WSJ口径近500点"
+    },
+    {
+      "name": "费城半导体指数",
+      "symbol": "^SOX",
+      "close": 8886.08,
+      "change_pct": -3.07,
+      "label": "12/14收盘",
+      "note": "12/14收8,886.08（-3.07%）— 回吐上周五+4.24%反弹幅度的七成，AI硬件再遭抛售"
+    },
+    {
+      "name": "VIX恐慌指数",
+      "symbol": "^VIX",
+      "close": 24.61,
+      "change_pct": 5.85,
+      "label": "12/14收盘",
+      "note": "12/14收24.61（+5.85%，前收23.25）— 站上24，风险溢价快速回升"
+    },
+    {
+      "name": "日经225",
+      "symbol": "^N225",
+      "close": 58683.56,
+      "change_pct": 1.94,
+      "label": "12/14收盘",
+      "note": "12/14收58,683.56（+1.94%，超跌反弹）；Bloomberg：12/15亚洲股市低开，甲骨文未能缓解AI忧虑"
+    },
+    {
+      "name": "韩国KOSPI",
+      "symbol": "^KS11",
+      "close": 5131.24,
+      "change_pct": 1.32,
+      "label": "12/14收盘",
+      "note": "12/14收5,131.24（+1.32%）；12/15亚洲盘跟随美股低开"
+    },
+    {
+      "name": "恒生指数",
+      "symbol": "^HSI",
+      "close": 22332.37,
+      "change_pct": 0.47,
+      "label": "12/14收盘",
+      "note": "12/14收22,332.37（+0.47%，+104.96点）；恒生科技3,632.82（+2.04%）、国企指数+0.72%；南向净买入50.69亿港元；Bloomberg：港股综合企业股大涨后或后劲不足"
+    },
+    {
+      "name": "国企指数",
+      "symbol": "^HSCE",
+      "close": 7587.75,
+      "change_pct": 0.72,
+      "label": "12/14收盘",
+      "note": "12/14收7,587.75（+0.72%）"
+    },
+    {
+      "name": "上证指数",
+      "symbol": "000001.SS",
+      "close": 3632.58,
+      "change_pct": 0.1,
+      "label": "12/14收盘",
+      "note": "12/14收3,632.58（+0.10%）；全市场3,743涨/1,673跌、51只涨停；央行7天逆回购操作利率1.25%、投放3,190亿；12/15 09:30开盘"
+    },
+    {
+      "name": "深证成指",
+      "symbol": "399001.SZ",
+      "close": 10748.88,
+      "change_pct": 0.6,
+      "label": "12/14收盘",
+      "note": "12/14收10,748.88（+0.60%）；汽车整车/电网设备/电力领涨，半导体/旅游酒店/软件开发领跌"
+    },
+    {
+      "name": "创业板指",
+      "symbol": "399006.SZ",
+      "close": 2322.64,
+      "change_pct": 0.25,
+      "label": "12/14收盘",
+      "note": "12/14收2,322.64（+0.25%，新浪/腾讯口径）"
+    }
   ],
-  "risk_level": "high",
-  "outlook": "晚间/次日关注：①G20开幕日特朗普与习、越南、印度等双边口径与协议落地；②美伊是否恢复打击、国防授权法案表决与战争权力决议后续（油价/VIX双向风险）；③美股周一收盘能否守住早盘涨幅（纳指期指转平是警号）；④美元强势持续性（欧元21个月新低、日元161.86）对非美市场与黄金的压制；⑤加密能否止跌（恐惧贪婪6）；⑥本周央行与英伟达等事件（本周为密集事件周，FT/Investing均提及）。数据缺口：创业板指12/14、A股/港股分时明细。"
- }
+  "futures": [
+    {
+      "name": "标普500期指(ES)",
+      "symbol": "ES=F",
+      "price": 7071.0,
+      "change_pct": 0.03,
+      "note": "12/14 结算7,071.0（+0.03%）；12/15 亚洲时段盘前窄幅整理"
+    },
+    {
+      "name": "纳指期指(NQ)",
+      "symbol": "NQ=F",
+      "price": 26328.0,
+      "change_pct": 0.02,
+      "note": "12/14 结算26,328.0（+0.02%）"
+    },
+    {
+      "name": "道指期指(YM)",
+      "symbol": "YM=F",
+      "price": 49004.0,
+      "change_pct": -0.06,
+      "note": "12/14 结算49,004.0（-0.06%）"
+    },
+    {
+      "name": "罗素2000期指(RTY)",
+      "symbol": "RTY=F",
+      "price": 2645.8,
+      "change_pct": -0.02,
+      "note": "12/14 结算2,645.8（-0.02%）"
+    }
+  ],
+  "crypto": [
+    {
+      "name": "比特币",
+      "symbol": "BTC",
+      "price": 45628,
+      "change_pct": -4.03,
+      "note": "BTC $45,628（24h -4.03%，12/15 01:15 UTC，CoinGecko）— 日内低$45,259，跌破$46k"
+    },
+    {
+      "name": "以太坊",
+      "symbol": "ETH",
+      "price": 1390.7,
+      "change_pct": -5.43,
+      "note": "ETH $1,390.7（-5.43%）— 失守$1,400"
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "price": 55.68,
+      "change_pct": -3.22,
+      "note": "SOL $55.68（-3.22%）— 连续下行"
+    },
+    {
+      "name": "加密总市值",
+      "symbol": "TOTAL",
+      "price": 1705690304091,
+      "change_pct": -4.81,
+      "note": "总市值$1.706万亿（24h -4.81%）；BTC占比53.9%、ETH 10.0%；恐惧贪婪指数5 — Extreme Fear（再创新低）"
+    }
+  ],
+  "commodities": [
+    {
+      "name": "WTI原油",
+      "symbol": "CL=F",
+      "price": 77.02,
+      "change_pct": -0.23,
+      "note": "WTI $77.02（-0.23%，12/14收盘；前收$77.20）— 上周五-5.75%后弱势整理；FT：OPEC称中东主要产油国产量已恢复至战前水平"
+    },
+    {
+      "name": "布伦特原油",
+      "symbol": "BZ=F",
+      "price": 84.18,
+      "change_pct": -0.7,
+      "note": "布伦特 $84.18（-0.70%）— 供给恢复压制地缘溢价"
+    },
+    {
+      "name": "COMEX黄金",
+      "symbol": "GC=F",
+      "price": 3698.3,
+      "change_pct": -1.23,
+      "note": "$3,698.3（-1.23%，12/14收盘）— RBA近30年首次抛金36吨+美元走强，跌破$3,700"
+    },
+    {
+      "name": "COMEX白银",
+      "symbol": "SI=F",
+      "price": 42.15,
+      "change_pct": -2.65,
+      "note": "$42.15（-2.65%）— 工业+贵金属双杀"
+    }
+  ],
+  "macro": [
+    {
+      "name": "美元指数",
+      "symbol": "DX-Y.NYB",
+      "price": 105.96,
+      "change_pct": 0.42,
+      "note": "105.96（+0.42%，12/14收盘）— 续创阶段新高，站上105.9"
+    },
+    {
+      "name": "10年期美债收益率",
+      "symbol": "^TNX",
+      "price": 4.86,
+      "change_pct": -0.49,
+      "note": "4.86%（12/14收盘，-0.49%）— 高位小幅回落；FT：英国10年期借贷成本跌穿5%"
+    },
+    {
+      "name": "美元/日元",
+      "symbol": "USDJPY=X",
+      "price": 161.85,
+      "change_pct": 0.27,
+      "note": "161.85（+0.27%，12/15 01:20 UTC）— 日元续弱"
+    },
+    {
+      "name": "欧元/美元",
+      "symbol": "EURUSD=X",
+      "price": 1.07,
+      "change_pct": -0.4,
+      "note": "1.07（-0.40%，12/15 01:20 UTC）— 逼近21个月低位"
+    },
+    {
+      "name": "美国11月CPI",
+      "symbol": "CPI",
+      "price": null,
+      "change_pct": null,
+      "note": "12/10公布：11月CPI环比-0.1%，同比+3.7%；11月预算赤字同比+28%"
+    },
+    {
+      "name": "Fed政策",
+      "symbol": "FOMC",
+      "price": null,
+      "change_pct": null,
+      "note": "12/9 FOMC加息25bp至4.00-4.25%；Bloomberg：「像2018年末」——鹰派联储+科技抛售；Lisa Cook听证反转（司法部无案件）"
+    },
+    {
+      "name": "美印贸易协议",
+      "symbol": "TRADE",
+      "price": null,
+      "change_pct": null,
+      "note": "12/14 特朗普与莫迪于迈阿密G20签署临时双边贸易协议：五年内印度采购$5000亿、美对印关税自50%峰值降至17-18%；印度11月CPI 6.17%"
+    },
+    {
+      "name": "澳洲联储抛金",
+      "symbol": "RBA",
+      "price": null,
+      "change_pct": null,
+      "note": "12/14-15 RBA助理行长Kent宣布：卖出约36吨黄金（约占持仓一半），近30年来首次，套现约A$72亿转为外汇储备"
+    }
+  ],
+  "week_performance": {
+    "index": {
+      "spx_close": 6984.58,
+      "spx_week_pct": -1.15,
+      "ixic_week_pct": -1.18,
+      "dji_week_pct": -1.01
+    },
+    "week_pct": {
+      "标普500": -1.15,
+      "纳斯达克": -1.18,
+      "道指": -1.01
+    },
+    "note": "12/14单日：标普-1.15%、纳指-1.18%、道指-1.01%（三连跌延续，上周全周分别-3.49%/-3.30%/-3.03%）；纳指年内涨幅仅约0.3%（WSJ）"
+  },
+  "overnight": [
+    {
+      "title": "📉 美股高开低走全线收跌，「圣诞行情」熄火 + 纳指100逼近死亡交叉",
+      "detail": "12/14：标普7,023→6,984.58（-1.15%）、纳指-1.18%、道指-1.01%(-494点)；标普失守7,000。FT：US stocks sink as 'Santa rally' fades；Bloomberg：This Looks Worryingly Like the Gloomy End to 2018。纳指100收25,951.63（-1.37%），50日均线逼近下穿200日均线（CNBC：Don't look now: Nasdaq-100 nears 'death cross'）。VIX 24.61(+5.85%)。费半-3.07%回吐上周五+4.24%。"
+    },
+    {
+      "title": "☁️ 甲骨文Q2：云收入+80%、营收+38%，但RPO环比下滑",
+      "detail": "FY27Q2营收$221亿(+38%)，云收入$143亿(+80%)，RPO合同储备$6,380亿、环比下滑；公司称本季新增约$420亿订单，预计现金流转正。盘后股价+1.37%至$99.95（盘中+1.46%收$98.60）。Bloomberg：Asian Stocks Drop as Oracle Fails to Ease AI Woes — 亚洲股市12/15低开。FT：Hyperscaler valuations are not OK。"
+    },
+    {
+      "title": "🤝 美印签署临时贸易协议：号称$5000亿，关税自50%降至17-18%",
+      "detail": "12/14 迈阿密G20峰会期间，特朗普与莫迪签署美印临时双边贸易协议（Interim Bilateral Trade Agreement）：五年内印度采购美国商品「至少$5000亿」，美对印关税从50%峰值降至17-18%；乳制品与主食不在谈判范围。特朗普称「史上最大贸易协议」（News18专访）。同期：美方称与越南贸易协议待签。"
+    },
+    {
+      "title": "🪙 澳洲联储近30年首次抛售黄金约36吨",
+      "detail": "RBA助理行长Christopher Kent 12/15演讲披露：已卖出约36吨黄金（略少于其持仓一半），套现约A$72亿(约合$48亿)转为外汇储备，将黄金在外汇储备中占比调回2020年前十年均值；并设10%黄金配置基准。金价12/14收$3,698.3（-1.23%）、白银-2.65%。"
+    },
+    {
+      "title": "🛢️ 油价弱势：OPEC称中东产油国产量已恢复至战前水平",
+      "detail": "FT：Biggest Middle Eastern oil producers lift output to prewar levels, says Opec — 供给恢复压制地缘溢价。WTI $77.02（-0.23%）、布伦特$84.18（-0.70%），上周末段已分别单周-5.75%。此前特朗普称可能对伊朗「go offensive」的溢价被抵消。"
+    },
+    {
+      "title": "🪙 加密续挫：BTC跌至$45.6k，恐惧贪婪指数5",
+      "detail": "BTC $45,628（24h -4.03%，日内低$45,259）；ETH $1,390.7（-5.43%，失守$1,400）；SOL $55.68（-3.22%）；总市值$1.706万亿（-4.81%）；恐惧贪婪指数5（极度恐惧，再创局部新低）。"
+    },
+    {
+      "title": "🌏 亚洲12/15开盘：低开，跟随美股",
+      "detail": "Bloomberg：Asian stocks dropped as Oracle's better-than-expected revenue growth failed to ease AI concerns；美元持稳高位。12/14亚太收盘全涨：日经+1.94%、KOSPI +1.32%、恒指+0.47%、恒生科技+2.04%、A股上证+0.10%/深成+0.60%/创业板+0.25%。"
+    },
+    {
+      "title": "📊 其他隔夜要闻",
+      "detail": "①A股12/14：3,743涨/1,673跌，51只涨停，汽车整车/电网设备/电力领涨，半导体/旅游酒店/软件开发领跌；央行7天逆回购3,190亿、利率1.25%；②港股南向净买入50.69亿港元，长城汽车涨超14%（海外税收补贴41.74亿元，占上年度归母净利42.31%）；③FT：英国10年期借贷成本跌穿5%；Rio Tinto募资$70亿加码铜矿；④CNBC：11月美国预算赤字同比+28%；零售增速创18个月新低；⑤美伊：国防授权法案vs战争权力决议仍悬；⑥G20迈阿密峰会12/14-15举行，普京视频参会、泽连斯基缺席。"
+    }
+  ],
+  "news": [
+    {
+      "source": "CNBC Top News",
+      "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+      "time": "Mon, 14 Dec 2026 13:10:49 GMT",
+      "summary": "听证会最后一刻曝出：司法部并无针对Lisa Cook的案件，此前白宫施压叙事受挫。",
+      "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html"
+    },
+    {
+      "source": "CNBC Top News",
+      "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+      "time": "Mon, 14 Dec 2026 04:25:20 GMT",
+      "summary": "特朗普在佛州（G20前）称可能对伊朗转「进攻」并要「finish it all up」，并威胁否决限制对伊军事行动的法案；伊朗称5艘油轮在霍尔木兹触雷起火，美军中央司令部否认。战争进入第10个月，国防授权法案成战场。",
+      "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"
+    },
+    {
+      "source": "CNBC Top News",
+      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+      "time": "Mon, 14 Dec 2026 13:08:19 GMT",
+      "summary": "Meta旗下Instagram/Facebook/WhatsApp大规模宕机；同日微软全球故障致印度最大航空公司取消数百航班——云与平台集中度风险再现。",
+      "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+    },
+    {
+      "source": "CNBC Top News",
+      "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
+      "time": "Mon, 14 Dec 2026 13:13:39 GMT",
+      "summary": "周一异动股：Anthropic、Costco等；分析师上调名单含Anthropic/SpaceX/Nvidia/Meta/Amazon/Apple。",
+      "link": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html"
+    },
+    {
+      "source": "CNBC Top News",
+      "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+      "time": "Mon, 14 Dec 2026 13:14:07 GMT",
+      "summary": "高盛研究：AI未让对冲基金成为更好的投资者，但显著削减后台人员。",
+      "link": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html"
+    },
+    {
+      "source": "CNBC Top News",
+      "title": "Here are Monday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Meta, Amazon, Apple, Abbott Labs & more",
+      "time": "Mon, 14 Dec 2026 13:28:05 GMT",
+      "summary": "周一分析师评级/目标价调整汇总：覆盖Anthropic、SpaceX、Nvidia、Meta、Amazon、Apple、Abbott Labs等。",
+      "link": "https://www.cnbc.com/2026/12/14/big-monday-wall-street-analyst-calls-like-anthropic.html"
+    },
+    {
+      "source": "CNBC Top News",
+      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+      "time": "Mon, 14 Dec 2026 08:57:27 GMT",
+      "summary": "微软全球宕机致印度最大航司取消数百航班。",
+      "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
+    },
+    {
+      "source": "CNBC Top News",
+      "title": "Stock futures rise following a losing week for traders: Live updates",
+      "time": "Mon, 14 Dec 2026 13:11:26 GMT",
+      "summary": "三大指数上周齐跌后周一期指反弹（ES +1.06%），但早盘涨幅随后回吐（Investing：stock rebound fades）。",
+      "link": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+      "time": "Mon, 14 Dec 2026 11:07:32 GMT",
+      "summary": "印度11月CPI跳升至6.17%，低于市场预估。",
+      "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+      "time": "Mon, 14 Dec 2026 13:08:20 GMT",
+      "summary": "CNBC：Warsh（白宫经济顾问）恐难再回避Cook案，Fed人事与独立性风波持续。",
+      "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+      "time": "Fri, 11 Dec 2026 20:37:45 GMT",
+      "summary": "CNBC民调：禁止国会议员炒股是选民首要诉求之一。",
+      "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+      "time": "Thu, 10 Dec 2026 19:51:51 GMT",
+      "summary": "美国11月赤字同比+28%，债务融资成本上升。",
+      "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "time": "Thu, 10 Dec 2026 22:57:36 GMT",
+      "summary": "11月CPI环比-0.1%，同比+3.7%。",
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+      "time": "Thu, 10 Dec 2026 12:52:50 GMT",
+      "summary": "CNBC/NRF监测：零售销售增速创18个月新低，但假日消费仍在推进。",
+      "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+      "time": "Thu, 10 Dec 2026 16:51:27 GMT",
+      "summary": "报告：AI导致的入门岗位流失或使美国每年损失110亿美元。",
+      "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "This Stock Market Looks Worryingly Like the Gloomy End to 2018",
+      "time": "Mon, 14 Dec 2026 07:33:20 GMT",
+      "summary": "Bloomberg：当前股市走势与2018年末的悲观结尾「令人不安地相似」。",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-14/this-looks-worryingly-like-the-gloomy-end-to-2018-taking-stock"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "UK Homebuilders at Cheapest Since 2006 Yet Few Investors Want In",
+      "time": "Mon, 14 Dec 2026 13:24:32 GMT",
+      "summary": "英国房屋建筑商估值2006年以来最便宜，但少有投资人问津。",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-14/uk-homebuilders-at-cheapest-since-2006-yet-few-investors-want-in"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Data Center Insurers Weigh Catastrophe Bonds to Offload Risks",
+      "time": "Mon, 14 Dec 2026 13:20:41 GMT",
+      "summary": "数据中心保险商考虑用巨灾债券分散AI基建风险——集中度隐忧。",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-14/data-center-insurers-weigh-catastrophe-bonds-to-offload-risks"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Wheat Wavers Near 10-Month Low on Ceasefire, Harvest Signals",
+      "time": "Mon, 14 Dec 2026 05:03:38 GMT",
+      "summary": "小麦期货在10个月低位徘徊，受停火与丰收信号压制。",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-14/wheat-extends-drop-on-argentina-outlook-ukraine-holiday-truce"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Russian Crude Oil Output Resumed Decline in November, OPEC Says",
+      "time": "Mon, 14 Dec 2026 13:00:00 GMT",
+      "summary": "OPEC：俄罗斯11月原油产量再度下滑。",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-14/russian-crude-oil-output-resumed-decline-in-november-opec-says"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month",
+      "time": "Mon, 14 Dec 2026 13:00:00 GMT",
+      "summary": "沙特告知OPEC：上月原油产量下降12%——供给端收缩与油价走势背离。",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-tell-opec-that-crude-production-retreated-12-last-month"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Predictions of a Looming Oil Glut May Once Again Be Premature",
+      "time": "Mon, 14 Dec 2026 12:45:02 GMT",
+      "summary": "Bloomberg：关于石油供应过剩的预测可能再次为时过早。",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-14/predictions-of-a-looming-oil-glut-may-once-again-be-premature"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Stocks Rise Ahead of Busy Week; OpenAI’s New Model Wins Praise; Trump Hosts G20",
+      "time": "Mon, 14 Dec 2026 12:32:06 GMT",
+      "summary": "Bloomberg Brief：繁忙一周前股市上涨；OpenAI新模型获好评；特朗普主持G20。",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-14/bloomberg-brief-12-14-2026-video"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Stocks rise as traders hold out hope for ‘Santa rally’",
+      "time": "Mon, 14 Dec 2026 10:36:26 GMT",
+      "summary": "FT：交易员押注「圣诞行情」，股市上涨。",
+      "link": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Rio Tinto raises $7bn to turbocharge copper investment",
+      "time": "Mon, 14 Dec 2026 07:59:59 GMT",
+      "summary": "力拓募资70亿美元加速铜投资——铜/电气化叙事升温。",
+      "link": "https://www.ft.com/content/ae7c9005-435a-445a-8f85-6f9682b3294c?syn-25a6b1a6=1"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Watchdog warns private equity not to interfere in auditors’ work",
+      "time": "Mon, 14 Dec 2026 07:00:08 GMT",
+      "summary": "监管警告私募股权基金勿干预审计师工作。",
+      "link": "https://www.ft.com/content/09dad2bf-b8bb-4bd9-b1bb-cd2f5d6a3079?syn-25a6b1a6=1"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Markets are not scared enough",
+      "time": "Mon, 14 Dec 2026 06:30:09 GMT",
+      "summary": "FT专栏：市场「还不够害怕」。",
+      "link": "https://www.ft.com/content/3bac88d9-d504-4993-a8c6-8f86d4f58540?syn-25a6b1a6=1"
+    },
+    {
+      "source": "FT Markets",
+      "title": "How rating agencies raised grades",
+      "time": "Mon, 14 Dec 2026 06:00:10 GMT",
+      "summary": "FT：评级机构如何上调评级。",
+      "link": "https://www.ft.com/content/bec17da3-9c66-4251-a1e6-48d1f7f8e517?syn-25a6b1a6=1"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Hyperscaler valuations are not OK",
+      "time": "Mon, 14 Dec 2026 06:00:10 GMT",
+      "summary": "FT：超大规模云厂商（hyperscaler）估值「不OK」。",
+      "link": "https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Global regulators intensify scrutiny of hedge fund trading in government bonds",
+      "time": "Mon, 14 Dec 2026 06:00:10 GMT",
+      "summary": "全球监管加强对冲基金国债交易的审查。",
+      "link": "https://www.ft.com/content/00792056-c554-4dae-8ec5-12309e6fc409?syn-25a6b1a6=1"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Pipeline politics weigh on Carney’s plans for Canada’s oil sands",
+      "time": "Mon, 14 Dec 2026 05:00:19 GMT",
+      "summary": "管道政治拖累卡尼的加拿大油砂计划。",
+      "link": "https://www.ft.com/content/4edce59e-7db6-45f3-80a6-0fde6a2d6e68?syn-25a6b1a6=1"
+    },
+    {
+      "source": "Investing.com",
+      "title": "AJ Bell shares slide after suspected cyberattack hits customer data",
+      "time": "2026-12-14 13:23:49",
+      "summary": "英国AJ Bell疑遭网络攻击波及客户数据，股价下滑。",
+      "link": "https://www.investing.com/news/stock-market-news/aj-bell-shares-slide-after-suspected-cyberattack-hits-customer-data-93CH-5085329"
+    },
+    {
+      "source": "Investing.com",
+      "title": "TSX futures muted amid cautious trade ahead of jam-packed week",
+      "time": "2026-12-14 13:18:10",
+      "summary": "多伦多期指持平，等待密集事件周。",
+      "link": "https://www.investing.com/news/stock-market-news/tsx-futures-muted-amid-cautious-trade-ahead-of-jampacked-week-5085151"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Why is HP stock sliding today?",
+      "time": "2026-12-14 13:15:54",
+      "summary": "HP股价下滑。",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-hp-stock-sliding-today-93CH-5085309"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Stock rebound fades, euro/dollar hits fresh 21-month low, oil up",
+      "time": "2026-12-14 13:12:56",
+      "summary": "Investing：股市反弹消退，欧元/美元创21个月新低，油价上涨。",
+      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-bounce-eyes-on-central-banks-and-nvidia-5084159"
+    },
+    {
+      "source": "Investing.com",
+      "title": "HP stock falls as JPMorgan warns of tougher PC, print markets",
+      "time": "2026-12-14 13:10:13",
+      "summary": "摩根大通警告PC与打印市场更艰难，HP下跌。",
+      "link": "https://www.investing.com/news/stock-market-news/hp-stock-falls-as-jpmorgan-warns-of-tougher-pc-print-markets-5085286"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Kodak stock jumps 13% as cyberattack fears give new life to an old technology",
+      "time": "2026-12-14 13:07:42",
+      "summary": "网络攻击担忧令柯达股价跳涨13%。",
+      "link": "https://www.investing.com/news/stock-market-news/kodak-stock-jumps-13-as-cyberattack-fears-give-new-life-to-an-old-technology-5085283"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Cabaletta Bio shares drop 40% after patient death in trial",
+      "time": "2026-12-14 13:00:41",
+      "summary": "试验中患者死亡，Cabaletta Bio暴跌40%。",
+      "link": "https://www.investing.com/news/stock-market-news/cabaletta-bio-shares-drop-40-after-patient-death-in-trial-93CH-5085243"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Australia’s corporate regulator proposes tougher rules for private credit funds",
+      "time": "2026-12-14 12:54:52",
+      "summary": "澳洲公司监管机构拟收紧私人信贷基金规则。",
+      "link": "https://www.investing.com/news/stock-market-news/australias-corporate-regulator-proposes-tougher-rules-for-private-credit-funds-5084185"
+    }
+  ],
+  "sources": [
+    {
+      "name": "CNBC Top News",
+      "type": "RSS",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
+    },
+    {
+      "name": "CNBC Markets",
+      "type": "RSS",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"
+    },
+    {
+      "name": "Bloomberg Markets",
+      "type": "RSS",
+      "url": "https://feeds.bloomberg.com/markets/news.rss"
+    },
+    {
+      "name": "FT Markets",
+      "type": "RSS",
+      "url": "https://www.ft.com/markets?format=rss"
+    },
+    {
+      "name": "Investing.com",
+      "type": "RSS",
+      "url": "https://www.investing.com/rss/news_25.rss"
+    },
+    {
+      "name": "Yahoo Finance (yfinance)",
+      "type": "API",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/"
+    },
+    {
+      "name": "CoinGecko",
+      "type": "API",
+      "url": "https://api.coingecko.com/api/v3/simple/price"
+    },
+    {
+      "name": "Alternative.me Fear&Greed",
+      "type": "API",
+      "url": "https://api.alternative.me/fng/"
+    }
+  ],
+  "notes": "数据源：RSS(feedparser: CNBC Top/Markets、Bloomberg Markets、FT Markets、Investing.com、Yahoo Finance，抓取 12/15 01:05-01:15 UTC) + Yahoo Finance行情(12/14美股收盘/亚股收盘/期货/商品/FX，抓取 01:15 UTC) + CoinGecko(现价/24h/总市值) + alternative.me恐慌贪婪指数 + web_search(web补充: CNBC Oracle财报、WSJ/FT/Bloomberg、RBA演讲、美印协议) + AkShare/新浪腾讯(A股12/14收盘，AkShare实时接口超时，改用媒体复核)。",
+  "news_window": "2026-12-14 13:30 ~ 2026-12-15 01:20 UTC",
+  "analysis": {
+    "key_themes": [
+      "「圣诞行情」落空：美股高开低走三连跌，标普失守7,000、纳指100逼近死亡交叉、VIX 24.61 —— Bloomberg类比「2018年末」（鹰派联储+科技抛售）",
+      "AI叙事降级：甲骨文云+80%却不敌RPO环比下滑；费半回吐反弹、FT「Hyperscaler valuations are not OK」；亚洲12/15低开",
+      "美印$5000亿协议 + 关税50%→17-18%：对印度出口链、纺织/仿制药/消费类偏利好，但为「五年采购承诺」框架协议，执行细则待观察",
+      "RBA抛售36吨黄金（近30年首次）+ 美元105.96续新高 → 金价失守$3,700；白银-2.65%更弱",
+      "OPEC称中东产量恢复至战前+特朗普对伊「go offensive」对冲 → 油价定价重心回到供给宽松",
+      "加密同步崩：BTC $45.6k、ETH失$1,400、总市值$1.706万亿、恐贪5 —— 流动性+风险偏好双杀"
+    ],
+    "risk_level": "high",
+    "outlook": "12/15（周二）亚洲：A股09:30开盘（关注美股下跌外溢 + 半导体/软件补跌风险）；港股关注南向资金与汽车股延续性；日本央行/BOJ动向与日元161.85。欧美：关注12/15美国数据与G20收盘口径、美伊国防授权法案/战争权力决议进展、油价风险；美元105.96新高下金价与新兴市场压力；加密是否触发进一步强制平仓（ETH $1,390）。"
+  }
 }

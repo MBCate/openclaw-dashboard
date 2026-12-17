@@ -1,339 +1,261 @@
 {
- "date": "2026-12-16",
- "time": "close",
- "fetched_at": "2026-12-16T07:12:14Z",
- "indices": {
-  "上证指数": {
-   "code": "000001",
-   "price": 3620.31,
-   "prev_close": 3627.56,
-   "change": -7.25,
-   "change_pct": -0.2,
-   "open": 3609.95,
-   "high": 3638.49,
-   "low": 3606.93,
-   "quote_time": "2026-12-16 14:56"
+  "date": "2026-12-17",
+  "time": "noon",
+  "fetched_at": "2026-12-17T03:37:50Z",
+  "indices": {
+    "上证指数": {
+      "code": "000001",
+      "price": 3617.34,
+      "prev_close": 3622.14,
+      "change": -4.8,
+      "change_pct": -0.13,
+      "high": 3633.41,
+      "low": 3616.15,
+      "quote_time": "2026-12-17 03:23 UTC"
+    },
+    "深证成指": {
+      "code": "399001",
+      "price": 10828.38,
+      "prev_close": 10806.19,
+      "change": 22.19,
+      "change_pct": 0.21,
+      "high": 10930.45,
+      "low": 10819.33,
+      "quote_time": "2026-12-17 03:23 UTC"
+    },
+    "创业板指": {
+      "code": "399006",
+      "price": 2364.54,
+      "prev_close": 2359.21,
+      "change": 5.33,
+      "change_pct": 0.23,
+      "high": 2401.39,
+      "low": 2362.5,
+      "quote_time": "2026-12-17 03:23 UTC"
+    },
+    "沪深300": {
+      "code": "000300",
+      "price": 3995.15,
+      "prev_close": 3995.2,
+      "change": -0.05,
+      "change_pct": 0.0,
+      "high": 4015.23,
+      "low": 3993.77,
+      "quote_time": "2026-12-17 03:23 UTC"
+    },
+    "上证50": {
+      "code": "000016",
+      "price": 2772.8,
+      "prev_close": 2777.63,
+      "change": -4.83,
+      "change_pct": -0.17,
+      "high": 2783.63,
+      "low": 2771.59,
+      "quote_time": "2026-12-17 03:23 UTC"
+    },
+    "中证500": {
+      "code": "000905",
+      "price": 6558.99,
+      "prev_close": 6562.12,
+      "change": -3.13,
+      "change_pct": -0.05,
+      "high": 6617.9,
+      "low": 6555.09,
+      "quote_time": "2026-12-17 03:23 UTC"
+    },
+    "科创50": {
+      "code": "000688",
+      "price": 1338.89,
+      "prev_close": 1343.79,
+      "change": -4.9,
+      "change_pct": -0.36,
+      "high": 1357.05,
+      "low": 1338.57,
+      "quote_time": "2026-12-17 03:23 UTC"
+    },
+    "中证1000": {
+      "code": "000852",
+      "price": 6210.58,
+      "prev_close": 6192.54,
+      "change": 18.04,
+      "change_pct": 0.29,
+      "high": 6269.29,
+      "low": 6207.23,
+      "quote_time": "2026-12-17 03:23 UTC"
+    }
   },
-  "深证成指": {
-   "code": "399001",
-   "price": 10809.13,
-   "prev_close": 10771.87,
-   "change": 37.26,
-   "change_pct": 0.35,
-   "open": 10696.06,
-   "high": 10909.47,
-   "low": 10680.82,
-   "quote_time": "2026-12-16 14:56"
-  },
-  "创业板指": {
-   "code": "399006",
-   "price": 2359.92,
-   "prev_close": 2329.16,
-   "change": 30.76,
-   "change_pct": 1.32,
-   "open": 2309.12,
-   "high": 2391.05,
-   "low": 2302.88,
-   "quote_time": "2026-12-16 14:56"
-  },
-  "沪深300": {
-   "code": "000300",
-   "price": 3993.45,
-   "prev_close": 3991.33,
-   "change": 2.12,
-   "change_pct": 0.05,
-   "open": 3969.52,
-   "high": 4013.08,
-   "low": 3965.93,
-   "quote_time": "2026-12-16 14:56"
-  },
-  "上证50": {
-   "code": "000016",
-   "price": 2774.95,
-   "prev_close": 2777.92,
-   "change": -2.97,
-   "change_pct": -0.11,
-   "open": 2765.25,
-   "high": 2784.17,
-   "low": 2759.32,
-   "quote_time": "2026-12-16 14:56"
-  },
-  "中证500": {
-   "code": "000905",
-   "price": 6564.39,
-   "prev_close": 6556.75,
-   "change": 7.64,
-   "change_pct": 0.12,
-   "open": 6524.96,
-   "high": 6642.12,
-   "low": 6516.62,
-   "quote_time": "2026-12-16 14:56"
-  },
-  "科创50": {
-   "code": "000688",
-   "price": 1342.86,
-   "prev_close": 1343.8,
-   "change": -0.94,
-   "change_pct": -0.07,
-   "open": 1332.74,
-   "high": 1372.97,
-   "low": 1322.89,
-   "quote_time": "2026-12-16 14:56"
-  },
-  "中证1000": {
-   "code": "000852",
-   "price": 6192.11,
-   "prev_close": 6195.61,
-   "change": -3.5,
-   "change_pct": -0.06,
-   "open": 6147.5,
-   "high": 6271.15,
-   "low": 6129.98,
-   "quote_time": "2026-12-16 14:56"
-  }
- },
- "breadth": {
-  "up": 1642,
-  "down": 3194,
-  "flat": 94,
-  "total": 4930,
-  "source": "eastmoney datacenter-web RPT_INDEX_TS_COMPONENT (全部4930只个股, 2026-12-16 收盘)"
- },
- "hang_seng": {
-  "name": "恒生指数",
-  "price": 21942.4,
-  "prev_close": 22126.36,
-  "change": -183.96,
-  "change_pct": -0.83,
-  "open": 21807.98,
-  "high": 22004.6,
-  "low": 21714.37
- },
- "sectors": {
-  "top5": [
-   {
-    "name": "能源金属",
-    "change_pct": 2.0,
-    "count": 23
-   },
-   {
-    "name": "自动化设备",
-    "change_pct": 1.9,
-    "count": 82
-   },
-   {
-    "name": "通信设备",
-    "change_pct": 1.73,
-    "count": 94
-   },
-   {
-    "name": "电机Ⅱ",
-    "change_pct": 1.62,
-    "count": 22
-   },
-   {
-    "name": "煤炭开采",
-    "change_pct": 1.4,
-    "count": 36
-   }
+  "indices_list": [
+    {
+      "name": "上证指数",
+      "code": "000001",
+      "price": 3617.34,
+      "prev_close": 3622.14,
+      "change": -4.8,
+      "change_pct": -0.13,
+      "high": 3633.41,
+      "low": 3616.15,
+      "quote_time": "2026-12-17 03:23 UTC"
+    },
+    {
+      "name": "深证成指",
+      "code": "399001",
+      "price": 10828.38,
+      "prev_close": 10806.19,
+      "change": 22.19,
+      "change_pct": 0.21,
+      "high": 10930.45,
+      "low": 10819.33,
+      "quote_time": "2026-12-17 03:23 UTC"
+    },
+    {
+      "name": "创业板指",
+      "code": "399006",
+      "price": 2364.54,
+      "prev_close": 2359.21,
+      "change": 5.33,
+      "change_pct": 0.23,
+      "high": 2401.39,
+      "low": 2362.5,
+      "quote_time": "2026-12-17 03:23 UTC"
+    },
+    {
+      "name": "沪深300",
+      "code": "000300",
+      "price": 3995.15,
+      "prev_close": 3995.2,
+      "change": -0.05,
+      "change_pct": 0.0,
+      "high": 4015.23,
+      "low": 3993.77,
+      "quote_time": "2026-12-17 03:23 UTC"
+    },
+    {
+      "name": "上证50",
+      "code": "000016",
+      "price": 2772.8,
+      "prev_close": 2777.63,
+      "change": -4.83,
+      "change_pct": -0.17,
+      "high": 2783.63,
+      "low": 2771.59,
+      "quote_time": "2026-12-17 03:23 UTC"
+    },
+    {
+      "name": "中证500",
+      "code": "000905",
+      "price": 6558.99,
+      "prev_close": 6562.12,
+      "change": -3.13,
+      "change_pct": -0.05,
+      "high": 6617.9,
+      "low": 6555.09,
+      "quote_time": "2026-12-17 03:23 UTC"
+    },
+    {
+      "name": "科创50",
+      "code": "000688",
+      "price": 1338.89,
+      "prev_close": 1343.79,
+      "change": -4.9,
+      "change_pct": -0.36,
+      "high": 1357.05,
+      "low": 1338.57,
+      "quote_time": "2026-12-17 03:23 UTC"
+    },
+    {
+      "name": "中证1000",
+      "code": "000852",
+      "price": 6210.58,
+      "prev_close": 6192.54,
+      "change": 18.04,
+      "change_pct": 0.29,
+      "high": 6269.29,
+      "low": 6207.23,
+      "quote_time": "2026-12-17 03:23 UTC"
+    }
   ],
-  "bottom5": [
-   {
-    "name": "一般零售",
-    "change_pct": -3.09,
-    "count": 53
-   },
-   {
-    "name": "个护用品",
-    "change_pct": -3.09,
-    "count": 9
-   },
-   {
-    "name": "旅游及景区",
-    "change_pct": -4.25,
-    "count": 21
-   },
-   {
-    "name": "酒店餐饮",
-    "change_pct": -4.43,
-    "count": 9
-   },
-   {
-    "name": "渔业",
-    "change_pct": -5.33,
-    "count": 3
-   }
-  ],
-  "source": "eastmoney datacenter-web 行业成分(等权平均, 仅成分>=3的行业)",
-  "note": "非申万/东财官方板块指数, 为个股收盘涨跌幅的行业等权均值; 午盘快照中的细分行业标签与之口径不同。"
- },
- "southbound": [],
- "northbound": {
-  "date": "2026-12-16",
-  "net": null,
-  "items": [],
-  "note": "北向资金自 2024-08 起停止实时披露净流入"
- },
- "note": "指数=Yahoo Finance chart API(收盘); 涨跌家数/行业=东方财富 datacenter-web 个股收盘数据(4930只, 2026-12-16)自算。北向资金自2024-08停止实时披露。push2/clist/akshare/新浪/腾讯 行情接口当日全部不可达(502/SSL)。",
- "updated_at": "2026-12-16T07:15:00Z",
- "indices_list": [
-  {
-   "name": "上证指数",
-   "code": "000001",
-   "price": 3620.31,
-   "prev_close": 3627.56,
-   "change": -7.25,
-   "change_pct": -0.2,
-   "open": 3609.95,
-   "high": 3638.49,
-   "low": 3606.93,
-   "quote_time": "2026-12-16 14:56"
+  "breadth": {
+    "up": 1642,
+    "down": 3194,
+    "flat": 94,
+    "total": 4930,
+    "source": "eastmoney datacenter-web RPT_INDEX_TS_COMPONENT (全部4930只个股, 2026-12-16 收盘)"
   },
-  {
-   "name": "深证成指",
-   "code": "399001",
-   "price": 10809.13,
-   "prev_close": 10771.87,
-   "change": 37.26,
-   "change_pct": 0.35,
-   "open": 10696.06,
-   "high": 10909.47,
-   "low": 10680.82,
-   "quote_time": "2026-12-16 14:56"
+  "hang_seng": {
+    "name": "恒生指数",
+    "price": 21882.78,
+    "prev_close": 21956.81,
+    "change": -74.03,
+    "change_pct": -0.34,
+    "high": 21928.18,
+    "low": 21757.25
   },
-  {
-   "name": "创业板指",
-   "code": "399006",
-   "price": 2359.92,
-   "prev_close": 2329.16,
-   "change": 30.76,
-   "change_pct": 1.32,
-   "open": 2309.12,
-   "high": 2391.05,
-   "low": 2302.88,
-   "quote_time": "2026-12-16 14:56"
+  "sectors": {
+    "top5": [
+      {
+        "name": "能源金属",
+        "change_pct": 2.0,
+        "count": 23
+      },
+      {
+        "name": "自动化设备",
+        "change_pct": 1.9,
+        "count": 82
+      },
+      {
+        "name": "通信设备",
+        "change_pct": 1.73,
+        "count": 94
+      },
+      {
+        "name": "电机Ⅱ",
+        "change_pct": 1.62,
+        "count": 22
+      },
+      {
+        "name": "煤炭开采",
+        "change_pct": 1.4,
+        "count": 36
+      }
+    ],
+    "bottom5": [
+      {
+        "name": "一般零售",
+        "change_pct": -3.09,
+        "count": 53
+      },
+      {
+        "name": "个护用品",
+        "change_pct": -3.09,
+        "count": 9
+      },
+      {
+        "name": "旅游及景区",
+        "change_pct": -4.25,
+        "count": 21
+      },
+      {
+        "name": "酒店餐饮",
+        "change_pct": -4.43,
+        "count": 9
+      },
+      {
+        "name": "渔业",
+        "change_pct": -5.33,
+        "count": 3
+      }
+    ],
+    "source": "eastmoney datacenter-web 行业成分(等权平均, 仅成分>=3的行业)",
+    "note": "非申万/东财官方板块指数, 为个股收盘涨跌幅的行业等权均值; 午盘快照中的细分行业标签与之口径不同。"
   },
-  {
-   "name": "沪深300",
-   "code": "000300",
-   "price": 3993.45,
-   "prev_close": 3991.33,
-   "change": 2.12,
-   "change_pct": 0.05,
-   "open": 3969.52,
-   "high": 4013.08,
-   "low": 3965.93,
-   "quote_time": "2026-12-16 14:56"
+  "southbound": [],
+  "northbound": {
+    "date": "2026-12-16",
+    "net": null,
+    "items": [],
+    "note": "北向资金自 2024-08 起停止实时披露净流入"
   },
-  {
-   "name": "上证50",
-   "code": "000016",
-   "price": 2774.95,
-   "prev_close": 2777.92,
-   "change": -2.97,
-   "change_pct": -0.11,
-   "open": 2765.25,
-   "high": 2784.17,
-   "low": 2759.32,
-   "quote_time": "2026-12-16 14:56"
-  },
-  {
-   "name": "中证500",
-   "code": "000905",
-   "price": 6564.39,
-   "prev_close": 6556.75,
-   "change": 7.64,
-   "change_pct": 0.12,
-   "open": 6524.96,
-   "high": 6642.12,
-   "low": 6516.62,
-   "quote_time": "2026-12-16 14:56"
-  },
-  {
-   "name": "科创50",
-   "code": "000688",
-   "price": 1342.86,
-   "prev_close": 1343.8,
-   "change": -0.94,
-   "change_pct": -0.07,
-   "open": 1332.74,
-   "high": 1372.97,
-   "low": 1322.89,
-   "quote_time": "2026-12-16 14:56"
-  },
-  {
-   "name": "中证1000",
-   "code": "000852",
-   "price": 6192.11,
-   "prev_close": 6195.61,
-   "change": -3.5,
-   "change_pct": -0.06,
-   "open": 6147.5,
-   "high": 6271.15,
-   "low": 6129.98,
-   "quote_time": "2026-12-16 14:56"
-  }
- ],
- "sectors_top5": [
-  {
-   "name": "能源金属",
-   "change_pct": 2.0,
-   "count": 23
-  },
-  {
-   "name": "自动化设备",
-   "change_pct": 1.9,
-   "count": 82
-  },
-  {
-   "name": "通信设备",
-   "change_pct": 1.73,
-   "count": 94
-  },
-  {
-   "name": "电机Ⅱ",
-   "change_pct": 1.62,
-   "count": 22
-  },
-  {
-   "name": "煤炭开采",
-   "change_pct": 1.4,
-   "count": 36
-  }
- ],
- "sectors_bottom5": [
-  {
-   "name": "一般零售",
-   "change_pct": -3.09,
-   "count": 53
-  },
-  {
-   "name": "个护用品",
-   "change_pct": -3.09,
-   "count": 9
-  },
-  {
-   "name": "旅游及景区",
-   "change_pct": -4.25,
-   "count": 21
-  },
-  {
-   "name": "酒店餐饮",
-   "change_pct": -4.43,
-   "count": 9
-  },
-  {
-   "name": "渔业",
-   "change_pct": -5.33,
-   "count": 3
-  }
- ],
- "northbound_fallback": true,
- "source": "Yahoo Finance + 东方财富 datacenter-web",
- "sources": {
-  "indices": "yahoo",
-  "breadth": "em-datacenter-web",
-  "sectors": "em-datacenter-web(等权自算)",
-  "hang_seng": "yahoo"
- }
+  "note": "指数/恒指: Yahoo Finance 实时盘中(Yahoo 上海指数为实时值); 涨跌家数/行业板块: 沿用 2026-12-16 收盘东方财富数据(当日 push2 接口 502/SSL 不可达); 北向资金已停止实时披露。",
+  "updated_at": "2026-12-17T03:37:50Z",
+  "source": "yahoo_live + em_datacenter_prev_close"
 }

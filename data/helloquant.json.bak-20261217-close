@@ -1,0 +1,414 @@
+{
+  "source": "OKX 公共行情 + alternative.me (scripts/build_helloquant_live.py)",
+  "updated": "2026-12-16 07:08 UTC",
+  "updated_at": "2026-12-16T07:08:15Z",
+  "status": "success",
+  "last_run": {
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T07:08:15",
+    "success": true,
+    "note": "本脚本直连 OKX 采集 (BTC/ETH 现价 + 1H/4H/1D 指标 + 8 策略信号); ~/trading/helloquant 原始管线自 2026-11-19 后未更新。A股波动率切片仍为 2026-11-18 QVIX 快照; 新闻/论文沿用上次采集。"
+  },
+  "crypto": {
+    "status": "success",
+    "btc": {
+      "price": 44028.5,
+      "open24h": 44051.2,
+      "high_24h": 46184.6,
+      "low_24h": 43764.1,
+      "change_24h": -0.05,
+      "volume_24h": 581290745.7,
+      "rsi_1h": 35.51,
+      "rsi_4h": 27.98,
+      "macd_1h": "死叉",
+      "macd_4h": "死叉",
+      "trend_1h": "偏空",
+      "trend_4h": "偏空"
+    },
+    "eth": {
+      "price": 1384.67,
+      "open24h": 1362.25,
+      "high_24h": 1423.0,
+      "low_24h": 1351.37,
+      "change_24h": 1.65,
+      "volume_24h": 161473384.47,
+      "rsi_1h": 46.76,
+      "rsi_4h": 33.72,
+      "macd_1h": "金叉",
+      "macd_4h": "死叉",
+      "trend_1h": "偏空",
+      "trend_4h": "偏空"
+    },
+    "eth_signals": {
+      "1h": {
+        "DoubleMa": "做多",
+        "TripleMa": "观望",
+        "Supertrend": "做空",
+        "RSI": "观望",
+        "MACD": "做多",
+        "Bollinger": "观望",
+        "Momentum": "做空",
+        "MeanReversion": "观望"
+      },
+      "4h": {
+        "DoubleMa": "做空",
+        "TripleMa": "做空",
+        "Supertrend": "做空",
+        "RSI": "观望",
+        "MACD": "做空",
+        "Bollinger": "观望",
+        "Momentum": "做空",
+        "MeanReversion": "观望"
+      },
+      "1d": {
+        "DoubleMa": "做空",
+        "TripleMa": "做空",
+        "Supertrend": "做空",
+        "RSI": "观望",
+        "MACD": "做多",
+        "Bollinger": "观望",
+        "Momentum": "做空",
+        "MeanReversion": "观望"
+      }
+    },
+    "eth_indicators": {
+      "1h": {
+        "ma5": 1399.34,
+        "ma10": 1395.96,
+        "ma20": 1396.37,
+        "ma60": 1420.54,
+        "atr10": 14.35,
+        "supertrend": "空头",
+        "st_upper": 1439.0,
+        "st_lower": 1352.92,
+        "trend": "偏空",
+        "rsi14": 46.76,
+        "macd": -2.3,
+        "macd_signal": -3.34,
+        "macd_status": "金叉",
+        "bb_lower": 1379.52,
+        "bb_mid": 1396.37,
+        "bb_upper": 1413.22,
+        "bb_pctb": 16.07,
+        "mom10_pct": -1.04,
+        "z40": -0.54
+      },
+      "4h": {
+        "ma5": 1392.55,
+        "ma10": 1392.82,
+        "ma20": 1433.33,
+        "ma60": 1448.54,
+        "atr10": 38.18,
+        "supertrend": "空头",
+        "st_upper": 1507.37,
+        "st_lower": 1278.27,
+        "trend": "偏空",
+        "rsi14": 33.72,
+        "macd": -20.76,
+        "macd_signal": -16.45,
+        "macd_status": "死叉",
+        "bb_lower": 1345.38,
+        "bb_mid": 1433.33,
+        "bb_upper": 1521.28,
+        "bb_pctb": 22.49,
+        "mom10_pct": -5.07,
+        "z40": -1.72
+      },
+      "1d": {
+        "ma5": 1436.42,
+        "ma10": 1449.12,
+        "ma20": 1518.44,
+        "ma60": 1908.17,
+        "atr10": 75.71,
+        "supertrend": "空头",
+        "st_upper": 1676.26,
+        "st_lower": 1221.98,
+        "trend": "偏空",
+        "rsi14": 35.34,
+        "macd": -111.76,
+        "macd_signal": -121.83,
+        "macd_status": "金叉",
+        "bb_lower": 1287.84,
+        "bb_mid": 1518.44,
+        "bb_upper": 1749.04,
+        "bb_pctb": 20.87,
+        "mom10_pct": -3.63,
+        "z40": -1.32
+      }
+    },
+    "note": "OKX 正常; BTC 44,028.50 (-0.05%) / ETH 1,384.67 (+1.65%) 24h"
+  },
+  "sentiment": {
+    "crypto_fear_greed": {
+      "value": 6,
+      "classification": "Extreme Fear",
+      "yesterday_value": 5
+    }
+  },
+  "stocks": {
+    "status": "success",
+    "note": "2026-11-18 QVIX",
+    "data": {
+      "50ETF波动率": {
+        "value": 14.8,
+        "date": "2026-11-18"
+      }
+    }
+  },
+  "signals": {
+    "1h": {
+      "DoubleMa": "做空",
+      "TripleMa": "做空",
+      "Supertrend": "做空",
+      "RSI": "观望",
+      "MACD": "做空",
+      "Bollinger": "做多",
+      "Momentum": "做空",
+      "MeanReversion": "观望"
+    },
+    "4h": {
+      "DoubleMa": "做空",
+      "TripleMa": "做空",
+      "Supertrend": "做空",
+      "RSI": "做多",
+      "MACD": "做空",
+      "Bollinger": "观望",
+      "Momentum": "做空",
+      "MeanReversion": "做多"
+    },
+    "1d": {
+      "DoubleMa": "做空",
+      "TripleMa": "做空",
+      "Supertrend": "做空",
+      "RSI": "做多",
+      "MACD": "做多",
+      "Bollinger": "观望",
+      "Momentum": "做空",
+      "MeanReversion": "观望"
+    }
+  },
+  "indicators": {
+    "1h": {
+      "ma5": 44615.2,
+      "ma10": 44639.13,
+      "ma20": 44985.85,
+      "ma60": 45924.15,
+      "atr10": 505.13,
+      "supertrend": "空头",
+      "st_upper": 46154.52,
+      "st_lower": 43123.74,
+      "trend": "偏空",
+      "rsi14": 35.51,
+      "macd": -307.2,
+      "macd_signal": -278.24,
+      "macd_status": "死叉",
+      "bb_lower": 44052.64,
+      "bb_mid": 44985.85,
+      "bb_upper": 45919.05,
+      "bb_pctb": -1.36,
+      "mom10_pct": -2.67,
+      "z40": -1.59
+    },
+    "4h": {
+      "ma5": 44741.58,
+      "ma10": 45093.75,
+      "ma20": 46363.9,
+      "ma60": 47166.52,
+      "atr10": 1290.27,
+      "supertrend": "空头",
+      "st_upper": 48964.56,
+      "st_lower": 41222.94,
+      "trend": "偏空",
+      "rsi14": 27.98,
+      "macd": -852.77,
+      "macd_signal": -643.05,
+      "macd_status": "死叉",
+      "bb_lower": 43500.53,
+      "bb_mid": 46363.9,
+      "bb_upper": 49227.26,
+      "bb_pctb": 9.39,
+      "mom10_pct": -6.3,
+      "z40": -2.1
+    },
+    "1d": {
+      "ma5": 46406.88,
+      "ma10": 47057.25,
+      "ma20": 51216.02,
+      "ma60": 65743.56,
+      "atr10": 2607.59,
+      "supertrend": "空头",
+      "st_upper": 54880.02,
+      "st_lower": 39234.48,
+      "trend": "偏空",
+      "rsi14": 29.11,
+      "macd": -4994.3,
+      "macd_signal": -5148.34,
+      "macd_status": "金叉",
+      "bb_lower": 38817.86,
+      "bb_mid": 51216.02,
+      "bb_upper": 63614.17,
+      "bb_pctb": 20.91,
+      "mom10_pct": -5.2,
+      "z40": -1.52
+    }
+  },
+  "strategies": [
+    {
+      "name": "DoubleMa",
+      "signal_1h": "做空",
+      "signal_4h": "做空",
+      "signal_1d": "做空",
+      "daily_return": null,
+      "weekly_return": null,
+      "max_drawdown": null,
+      "sharpe": null
+    },
+    {
+      "name": "TripleMa",
+      "signal_1h": "做空",
+      "signal_4h": "做空",
+      "signal_1d": "做空",
+      "daily_return": null,
+      "weekly_return": null,
+      "max_drawdown": null,
+      "sharpe": null
+    },
+    {
+      "name": "Supertrend",
+      "signal_1h": "做空",
+      "signal_4h": "做空",
+      "signal_1d": "做空",
+      "daily_return": null,
+      "weekly_return": null,
+      "max_drawdown": null,
+      "sharpe": null
+    },
+    {
+      "name": "RSI",
+      "signal_1h": "观望",
+      "signal_4h": "做多",
+      "signal_1d": "做多",
+      "daily_return": null,
+      "weekly_return": null,
+      "max_drawdown": null,
+      "sharpe": null
+    },
+    {
+      "name": "MACD",
+      "signal_1h": "做空",
+      "signal_4h": "做空",
+      "signal_1d": "做多",
+      "daily_return": null,
+      "weekly_return": null,
+      "max_drawdown": null,
+      "sharpe": null
+    },
+    {
+      "name": "Bollinger",
+      "signal_1h": "做多",
+      "signal_4h": "观望",
+      "signal_1d": "观望",
+      "daily_return": null,
+      "weekly_return": null,
+      "max_drawdown": null,
+      "sharpe": null
+    },
+    {
+      "name": "Momentum",
+      "signal_1h": "做空",
+      "signal_4h": "做空",
+      "signal_1d": "做空",
+      "daily_return": null,
+      "weekly_return": null,
+      "max_drawdown": null,
+      "sharpe": null
+    },
+    {
+      "name": "MeanReversion",
+      "signal_1h": "观望",
+      "signal_4h": "做多",
+      "signal_1d": "观望",
+      "daily_return": null,
+      "weekly_return": null,
+      "max_drawdown": null,
+      "sharpe": null
+    }
+  ],
+  "news": [
+    {
+      "source": "Cointelegraph",
+      "title": "Anthropic’s $81B IPO draws half the net retail buying of SpaceX’s",
+      "link": "https://cointelegraph.com/markets/anthropic-ipo-spacex-retail-buying-first-day-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 20 Nov 2026 06:24:41 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 20 Nov 2026 06:00:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Institutions pile back into US Bitcoin ETFs in Q3 after selling streak",
+      "link": "https://cointelegraph.com/markets/institutional-bitcoin-etf-holdings-clock-record-quarter-after-selling-streak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 20 Nov 2026 03:33:22 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Ledger CTO Charles Guillemet to leave after nine years at company",
+      "link": "https://cointelegraph.com/news/ledger-cto-charles-guillemet-to-leave-after-nine-years-at-company?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 19 Nov 2026 23:44:02 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Binance’s $6.5B freeze order, Hong Kong ‘suspicious’ of HYPE: Asia Express",
+      "link": "https://cointelegraph.com/magazine/binances-65b-freeze-order-hong-kong-suspicious-of-hype-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 19 Nov 2026 22:25:18 +0000"
+    }
+  ],
+  "papers": [
+    {
+      "title": "Path-Independent Deleveraging Rules",
+      "authors": [
+        "Christoph Schlegel",
+        "Akaki Mamageishvili"
+      ]
+    },
+    {
+      "title": "Optimal Control in Pairs Trading with Negative-Power Utility",
+      "authors": [
+        "Aleksei Kozhevnikov"
+      ]
+    },
+    {
+      "title": "Bond yield dynamics: a multi-country multi-horizon string model",
+      "authors": [
+        "Paul Ruelloux"
+      ]
+    },
+    {
+      "title": "A Three-Factor Hull-White Scenario Generator for Macro-Financial Stress Forecasting",
+      "authors": [
+        "Ahmad Qadi",
+        "Thomas Schröder",
+        "Francesca Medda"
+      ]
+    },
+    {
+      "title": "Equity and Aggregate Ambiguity",
+      "authors": [
+        "Jose Blanchet",
+        "Yang Liu",
+        "Tiantian Mao"
+      ]
+    },
+    {
+      "title": "Stablecoin Runs as Safe-Asset Stress Signals: Episode-Level Evidence for Central Bank Surveillance",
+      "authors": [
+        "Ahmad Qadi",
+        "Hui Gong",
+        "Francesca Medda"
+      ]
+    }
+  ]
+}

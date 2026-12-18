@@ -1,505 +1,410 @@
 {
- "updated_at": "2026-12-18T01:35:00Z",
- "as_of": "12/17 美股收盘 + 12/18 亚欧盘前（01:30 UTC）/ 12/18 早间（09:30 CST）",
- "session_label": "Dec 18 · 早盘（12/17 美股收盘 + 12/18 亚太开盘前）",
- "generated_at": "2026-12-17T13:35:00Z",
- "generated_at_local": "2026-12-17 05:35 PST",
- "headline": "12/17 美股暴涨：标普+3.19%、纳指+4.14%、费半+8.65%",
- "indices": [
-  {
-   "name": "标普500",
-   "symbol": "^GSPC",
-   "close": 7196.6,
-   "change_pct": 3.19,
-   "label": "12/17收盘",
-   "note": "12/17收盘7,196.60（+3.19%）— 12/15低点6,893后三日V型反弹，创反弹新高"
-  },
-  {
-   "name": "纳斯达克",
-   "symbol": "^IXIC",
-   "close": 24420.18,
-   "change_pct": 4.14,
-   "label": "12/17收盘",
-   "note": "12/17收盘24,420.18（+4.14%）— 科技股领涨，纳指100期指隔夜-0.76%（美光拖累）"
-  },
-  {
-   "name": "道指",
-   "symbol": "^DJI",
-   "close": 48973.79,
-   "change_pct": 2.21,
-   "label": "12/17收盘",
-   "note": "12/17收盘48,973.79（+2.21%）— 重回49,000附近"
-  },
-  {
-   "name": "费城半导体指数",
-   "symbol": "^SOX",
-   "close": 10180.03,
-   "change_pct": 8.65,
-   "label": "12/17收盘",
-   "note": "12/17收盘10,180.03（+8.65%）— 创历史新高区域，芯片股进入新牛市"
-  },
-  {
-   "name": "VIX恐慌指数",
-   "symbol": "^VIX",
-   "close": 20.38,
-   "change_pct": -14.26,
-   "label": "12/17收盘",
-   "note": "12/17收盘20.38（-14.26%）— 自25.4急跌，风险偏好修复但仍处偏高水平"
-  },
-  {
-   "name": "日经225",
-   "symbol": "^N225",
-   "close": 60635.8,
-   "change_pct": 1.46,
-   "label": "12/18盘中（09:00 JST）",
-   "note": "12/18 09:00 JST 盘中60,635.80（+1.46%）— 日本核心CPI 2.5%创一年新高，等BOJ决议"
-  },
-  {
-   "name": "韩国KOSPI",
-   "symbol": "^KS11",
-   "close": 5206.46,
-   "change_pct": 1.03,
-   "label": "12/18盘中（09:00 KST）",
-   "note": "12/18 09:00 KST 盘中5,206.46（+1.03%）"
-  },
-  {
-   "name": "台湾加权",
-   "symbol": "^TWII",
-   "close": 39129.6,
-   "change_pct": 2.26,
-   "label": "12/18盘中（09:00 台北）",
-   "note": "12/18 09:00 台北盘中39,129.60（+2.26%）— 台积电领涨半导体链"
-  },
-  {
-   "name": "恒生指数",
-   "symbol": "^HSI",
-   "close": 21872.67,
-   "change_pct": -0.38,
-   "label": "12/17收盘",
-   "note": "12/17收盘21,872.67（-0.38%）— 连跌，恒生科技承压"
-  },
-  {
-   "name": "国企指数",
-   "symbol": "^HSCE",
-   "close": 7472.74,
-   "change_pct": -0.2,
-   "label": "12/17收盘",
-   "note": "12/17收盘7,472.74（-0.20%）"
-  },
-  {
-   "name": "上证指数",
-   "symbol": "000001.SS",
-   "close": 3616.04,
-   "change_pct": -0.17,
-   "label": "12/17收盘",
-   "note": "12/17收盘3,616.04（-0.17%）— 小幅收跌"
-  },
-  {
-   "name": "深证成指",
-   "symbol": "399001.SZ",
-   "close": 10813.23,
-   "change_pct": 0.07,
-   "label": "12/17收盘",
-   "note": "12/17收盘10,813.23（+0.07%）"
-  },
-  {
-   "name": "创业板指",
-   "symbol": "399006.SZ",
-   "close": 2366.47,
-   "change_pct": 0.31,
-   "label": "12/17收盘",
-   "note": "12/17收盘2,366.47（+0.31%）"
-  },
-  {
-   "name": "沪深300",
-   "symbol": "000300.SS",
-   "close": 3992.54,
-   "change_pct": -0.07,
-   "label": "12/17收盘",
-   "note": "12/17收盘3,992.54（-0.07%）"
-  },
-  {
-   "name": "澳洲ASX200",
-   "symbol": "^AXJO",
-   "close": 8724.4,
-   "change_pct": 0.03,
-   "label": "12/17收盘",
-   "note": "12/17收盘8,724.40（+0.03%）"
-  },
-  {
-   "name": "印度SENSEX",
-   "symbol": "^BSESN",
-   "close": 83528.36,
-   "change_pct": -1.1,
-   "label": "12/16收盘（亚太）",
-   "note": "12/16收盘83,528.36（-1.10%）"
-  },
-  {
-   "name": "欧洲STOXX50",
-   "symbol": "^STOXX50E",
-   "close": 6051.28,
-   "change_pct": 1.72,
-   "label": "12/17收盘（欧股）",
-   "note": "12/17收盘6,051.28（+1.72%）— 欧央行加息25bp后欧股全线收涨"
-  },
-  {
-   "name": "英国富时100",
-   "symbol": "^FTSE",
-   "close": 10596.25,
-   "change_pct": 0.95,
-   "label": "12/17收盘（欧股）",
-   "note": "12/17收盘10,596.25（+0.95%）— 英央行意外按住4%"
-  },
-  {
-   "name": "德国DAX",
-   "symbol": "^GDAXI",
-   "close": 25175.51,
-   "change_pct": 1.42,
-   "label": "12/17收盘（欧股）",
-   "note": "12/17收盘25,175.51（+1.42%）"
-  },
-  {
-   "name": "法国CAC40",
-   "symbol": "^FCHI",
-   "close": 8063.19,
-   "change_pct": 0.63,
-   "label": "12/17收盘（欧股）",
-   "note": "12/17收盘8,063.19（+0.63%）"
-  }
- ],
- "futures": [
-  {
-   "name": "标普500期指(ES)",
-   "symbol": "ES=F",
-   "price": 7230.25,
-   "change_pct": -0.42,
-   "note": "12/18 01:19 UTC 隔夜：ES -0.42% 报7,230.25（12/17收盘7,215.0）— 现货12/17暴涨3.19%后小幅回落"
-  },
-  {
-   "name": "纳指期指(NQ)",
-   "symbol": "NQ=F",
-   "price": 27457.5,
-   "change_pct": -0.76,
-   "note": "12/18 隔夜：NQ -0.76% 报27,457.5 — 美光财报后下挫拖累"
-  },
-  {
-   "name": "道指期指(YM)",
-   "symbol": "YM=F",
-   "price": 49286.0,
-   "change_pct": -0.16,
-   "note": "12/18 隔夜：YM -0.16% 报49,286 — 道指守住49,000"
-  },
-  {
-   "name": "罗素2000期指(RTY)",
-   "symbol": "RTY=F",
-   "price": 2682.5,
-   "change_pct": -0.25,
-   "note": "12/18 隔夜：RTY -0.25% 报2,682.5"
-  }
- ],
- "crypto": [
-  {
-   "name": "比特币",
-   "symbol": "BTC",
-   "price": 45277,
-   "change_pct": 1.41,
-   "note": "BTC $45,277（24h +1.41%，01:29 UTC, CoinGecko）— 美股暴涨日加密涨幅温和；BTC占比约53%"
-  },
-  {
-   "name": "以太坊",
-   "symbol": "ETH",
-   "price": 1449.97,
-   "change_pct": 5.05,
-   "note": "ETH $1,449.97（+5.05%）— 反弹跑赢BTC"
-  },
-  {
-   "name": "Solana",
-   "symbol": "SOL",
-   "price": 56.28,
-   "change_pct": 3.11,
-   "note": "SOL $56.28（+3.11%）"
-  },
-  {
-   "name": "加密总市值",
-   "symbol": "TOTAL",
-   "price": 1714575750509,
-   "change_pct": 1.2,
-   "note": "总市值约$1.72万亿（24h +1.2%）；恐贪指数 8 — 仍为 Extreme Fear（滞后指标）"
-  }
- ],
- "commodities": [
-  {
-   "name": "WTI原油",
-   "symbol": "CL=F",
-   "price": 80.4,
-   "change_pct": -0.63,
-   "note": "12/18 01:19 UTC：WTI $80.40（-0.63%）— 12/17 +3.31%后隔夜小幅回落"
-  },
-  {
-   "name": "布伦特原油",
-   "symbol": "BZ=F",
-   "price": 87.22,
-   "change_pct": -0.56,
-   "note": "12/18 隔夜：布伦特 $87.22（-0.56%）"
-  },
-  {
-   "name": "COMEX黄金",
-   "symbol": "GC=F",
-   "price": 3717.9,
-   "change_pct": -0.45,
-   "note": "12/18 隔夜：COMEX黄金 $3,717.9（-0.45%）— 12/16低点3,638.8后反弹"
-  },
-  {
-   "name": "COMEX白银",
-   "symbol": "SI=F",
-   "price": 43.42,
-   "change_pct": -0.69,
-   "note": "12/18 隔夜：白银 $43.42（-0.69%）"
-  }
- ],
- "macro": [
-  {
-   "label": "美央行12/17决议影响",
-   "value": "市场已消化",
-   "change": "—",
-   "note": "12/17 欧央行加息25bp至2.75%、英央行意外维持4%（5-4）；美元指数回落至105.96"
-  },
-  {
-   "label": "美元指数 DXY",
-   "value": "105.96",
-   "change": "-0.08%",
-   "note": "12/18 01:19 UTC：105.96（前收106.62）；12/17 盘中最低105.9附近"
-  },
-  {
-   "label": "10年期美债收益率",
-   "value": "4.971%",
-   "change": "+1.6bp",
-   "note": "12/17 收4.971%（+1.6bp）— 但股市大涨无惧利率，VIX -14.3%至20.38"
-  },
-  {
-   "label": "美元/日元",
-   "value": "161.27",
-   "change": "-0.11%",
-   "note": "12/18 早盘161.27，12/17 曾触162.14 — BOJ 12/18 10:00-12:00 JST 公布决议"
-  },
-  {
-   "label": "欧元/美元",
-   "value": "1.0739",
-   "change": "+0.08%",
-   "note": "欧央行加息后站稳1.07上方"
-  },
-  {
-   "label": "英镑/美元",
-   "value": "1.2799",
-   "change": "+0.06%",
-   "note": "英央行意外按住4%后英镑全周在1.2777附近震荡"
-  },
-  {
-   "label": "日本11月核心CPI",
-   "value": "2.5%",
-   "change": "创一年最高",
-   "note": "12/18 08:30 JST 公布：核心CPI 2.5%（前值2.3%），市场加息预期升温，等待BOJ决议"
-  },
-  {
-   "label": "今日前瞻（12/18）",
-   "value": "BOJ决议 / 日本CPI已公布",
-   "change": "10:00-12:00 JST",
-   "note": "BOJ 12/18 公布利率决定（市场押注上调）；美国12月各方数据、12/19 美股四巫日"
-  },
-  {
-   "label": "VIX恐慌指数",
-   "value": "20.38",
-   "change": "-14.26%",
-   "note": "12/17 暴跌14.3%至20.38，风险偏好急剧修复"
-  }
- ],
- "week_performance": {
-  "index": {
-   "spx_close": 7196.6,
-   "spx_week_pct": 3.19,
-   "ixic_week_pct": 4.14,
-   "dji_week_pct": 2.21
-  },
-  "week_pct": {
-   "标普500": 3.19,
-   "纳斯达克": 4.14,
-   "道指": 2.21
-  },
-  "note": "12/17 单日：标普+3.19%、纳指+4.14%、道指+2.21%、费半+8.65%（12/15低点6,893后三日V型反弹）。VIX 25.4→20.38，风险偏好急剧修复。"
- },
- "overnight": [
-  {
-   "title": "📈 美股三大指数暴涨：标普+3.19%、纳指+4.14%、道指+2.21%，费半+8.65%",
-   "detail": "12/17 美股收盘：标普500 7,196.60（+3.19%）、纳斯达克 24,420.18（+4.14%）、道指 48,973.79（+2.21%）、费城半导体 10,180.03（+8.65%）。VIX 暴跌14.26%至20.38。英伟达创\"黄仁勋回归CEO以来最大单日涨幅\"。"
-  },
-  {
-   "title": "💾 美光财报超预期但股价大跌：营收同比翻四倍仍不及预期上限",
-   "detail": "12/17 盘后：美光（MU）Q1 FY2027 营收同比增长超4倍、EPS 超预期，但指引/毛利率受压，股价盘后下挫约7-9%，拖累纳指100期指隔夜 -0.76%。MarketWatch：美光\"爆发式财报时代可能过去\"。"
-  },
-  {
-   "title": "🇯🇵 日本11月核心CPI升至2.5%创一年最高，市场等待BOJ决议",
-   "detail": "12/18 08:30 JST 公布：11月核心CPI 2.5%（前值2.3%），为一年来最高。市场普遍押注 BOJ 于 12/18 决议中进一步上调政策利率；日元 161.27，日经12/18盘中 +1.46% 至 60,635.80。"
-  },
-  {
-   "title": "🇪🇺 欧央行加息25bp至2.75%、英央行意外维持4%（5-4）",
-   "detail": "12/17 欧央行将存款利率上调25bp至2.75%（年内第三次、收官会议）；英央行 MPC 以5-4意外维持4%，4名委员主张加至4.25%，声明暗示2月可能加息。欧股全线收涨：STOXX50 +1.72%、DAX +1.42%、富时100 +0.95%。"
-  },
-  {
-   "title": "🇺🇸 国会推翻特朗普Epstein文件否决；Lutnick参院为芯片管制辩护",
-   "detail": "12/17 美国国会以两党票数推翻 Trump 对 Epstein 文件法案的否决；商务部长 Lutnick 在参院听证为 Nvidia 芯片出口管制辩护，称将推动 Alice Huang 起诉。SCMP：中美贸易休战延长推进中，芯片与稀土分歧未解。"
-  },
-  {
-   "title": "🇨🇳 亚太分化：日经+1.46%、台股+2.26%、KOSPI+1.03%，A股/港股12/17收跌",
-   "detail": "12/18 早盘：日经 60,635.80（+1.46%）、台湾加权 39,129.60（+2.26%）、KOSPI 5,206.46（+1.03%）。12/17 收盘：恒生 21,872.67（-0.38%）连跌、上证 3,616.04（-0.17%）、深成指 10,813.23（+0.07%）、创业板 2,366.47（+0.31%）。"
-  },
-  {
-   "title": "🛢️ 油价隔夜回落：WTI -0.63% 至 $80.40，布伦特 $87.22",
-   "detail": "12/17 WTI 收80.52（+3.31%）、布伦特87.05（+2.90%）后，12/18 01:19 UTC 隔夜回落。黄金 $3,717.9（-0.45%）、白银 $43.42（-0.69%）；DXY 105.96。"
-  },
-  {
-   "title": "🪙 加密温和反弹：BTC $45,277（+1.41%）、ETH $1,450（+5.05%）",
-   "detail": "12/18 01:29 UTC：BTC $45,277、ETH $1,449.97、SOL $56.28；24h 涨1.4%/5.0%/3.1%。恐贪指数仍8（Extreme Fear），与美股暴涨形成反差。"
-  },
-  {
-   "title": "📅 今日焦点：BOJ 12/18 利率决议（10:00-12:00 JST）+ 美股四巫日（12/19）",
-   "detail": "日本央行 12/18 公布利率决定与展望报告，随后 14:30 JST 植田记者会。市场押注加息。美国 12/19 为季度四巫日，期权/期货集中到期；Nike 财报（12/17 盘后）与 FDA 批准 Novo 新一代减肥针 Glemway。"
-  }
- ],
- "news": [
-  {
-   "source": "CNBC",
-   "time": "12/18 01:26 UTC",
-   "title": "Nasdaq-100 futures slide, dragged lower by Micron post-earnings slump",
-   "summary": "纳指100期指隔夜下挫约0.8%，美光财报后大跌领跌科技股；标普期指 -0.42%。",
-   "url": "https://www.cnbc.com/2026/12/18/stock-market-today-live-updates.html"
-  },
-  {
-   "source": "CNBC",
-   "time": "12/18 00:00 UTC",
-   "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-   "summary": "日本11月核心CPI 2.5%创一年新高，市场普遍预期BOJ 12/18将上调利率。",
-   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
-  },
-  {
-   "source": "CNBC",
-   "time": "12/17 23:21 UTC",
-   "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-   "summary": "美光Q1 FY2027营收同比增超4倍、EPS超预期，但指引偏软，盘后股价跌7-9%。",
-   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
-  },
-  {
-   "source": "MarketWatch",
-   "time": "12/17 21:44 UTC",
-   "title": "Nvidia's stock books its biggest gain since the day of Jensen Huang's return as CEO",
-   "summary": "英伟达12/17暴涨，创黄仁勋回归CEO以来最大单日涨幅；费城半导体指数+8.65%。",
-   "url": "https://www.marketwatch.com/"
-  },
-  {
-   "source": "MarketWatch",
-   "time": "12/17 23:11 UTC",
-   "title": "Chip stocks just entered a new bull market. Here's what history says could happen next",
-   "summary": "芯片股进入新牛市区间，历史数据显示后续走势值得关注。",
-   "url": "https://www.marketwatch.com/"
-  },
-  {
-   "source": "CNBC",
-   "time": "12/17 21:15 UTC",
-   "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-   "summary": "Lutnick参院听证会六点要旨：为Nvidia芯片出口管制辩护、回应Megaspeed出口问题。",
-   "url": "https://www.cnbc.com/2026/12/17/lutnick-senate-hearing-nvidia-export.html"
-  },
-  {
-   "source": "CNBC",
-   "time": "12/17 23:15 UTC",
-   "title": "FDA approves Novo's next-generation obesity injection, Glemway",
-   "summary": "FDA 批准诺和诺德下一代减肥注射剂 Glemway。",
-   "url": "https://www.cnbc.com/"
-  },
-  {
-   "source": "MarketWatch",
-   "time": "12/18 01:08 UTC",
-   "title": "Nike's earnings test Wall Street's patience with a turnaround that's taking years",
-   "summary": "耐克财报（12/17盘后）考验华尔街耐心，转型已耗时数年。",
-   "url": "https://www.marketwatch.com/"
-  },
-  {
-   "source": "SCMP",
-   "time": "12/17 22:01 UTC",
-   "title": "Jacky Liang murder case, G20 deals, Nvidia probe: 7 US-China relations reads",
-   "summary": "中美关系本周读点：G20峰会达成协议、Nvidia调查、梁姓谋杀案等。",
-   "url": "https://www.scmp.com/"
-  },
-  {
-   "source": "SCMP",
-   "time": "12/18 01:30 UTC",
-   "title": "Wars, debt, inflation, the AI bubble. It could all come to a head in 2027",
-   "summary": "战争、债务、通胀与AI泡沫，或将在2027年集中爆发。",
-   "url": "https://www.scmp.com/"
-  },
-  {
-   "source": "CNBC",
-   "time": "12/17 23:53 UTC",
-   "title": "Friday's big stock stories: What's likely to move the market in the next trading session",
-   "summary": "周五（12/18）盘面看点：美股四巫日临近、美光余波、BOJ决议。",
-   "url": "https://www.cnbc.com/"
-  },
-  {
-   "source": "SCMP",
-   "time": "12/17 15:53 UTC",
-   "title": "US Congress overrides Trump's Epstein veto in show of bipartisan defiance",
-   "summary": "美国国会两党推翻特朗普对Epstein文件法案的否决。",
-   "url": "https://www.scmp.com/"
-  }
- ],
- "sources": [
-  "CNBC RSS",
-  "MarketWatch RSS",
-  "SCMP Business RSS",
-  "Yahoo Finance quotes",
-  "CoinGecko",
-  "Alternative.me Fear&Greed",
-  "AkShare/Sina 指数"
- ],
- "notes": "数据截至 2026-12-18 01:35 UTC（12/17 美股收盘 + 12/18 亚太盘前）。美股收盘为 12/17；亚太为 12/18 早盘；欧股为 12/17 收盘。",
- "news_window": "2026-12-17 05:00 ~ 13:35 UTC",
- "analysis": {
-  "summary": "12/17 美股暴涨（标普+3.19%、纳指+4.14%、费半+8.65%），V型反弹完成，VIX暴跌14%至20.38；但隔夜美光财报后大跌拖累纳指期指-0.76%。12/18 早盘焦点转向 BOJ 利率决议（日本核心CPI创一年新高2.5%）。",
-  "stance": "风险偏好修复，但需警惕美光余波与BOJ加息风险；半导体板块弹性最大",
-  "highlights": [
-   "美股12/17全线暴涨，费城半导体+8.65%领跑，Nvidia创黄仁勋回归以来最大单日涨幅",
-   "美光财报超预期但指引偏软，盘后跌7-9%，纳指100期指隔夜-0.76%",
-   "日本11月核心CPI 2.5%创一年新高，市场押注BOJ 12/18加息，日元161.27",
-   "欧央行加息25bp、英央行意外按住4%，欧股全线收涨1-1.7%",
-   "石油、黄金隔夜小幅回落；BTC +1.41%，恐贪指数仍8（Extreme Fear）"
+  "updated_at": "2026-12-18T13:40:00Z",
+  "as_of": "12/18 美股盘前 + 亚欧收盘（13:40 UTC）/ 12/18 晚间（21:40 CST）",
+  "session_label": "Dec 18 · 晚盘（亚欧收盘 + 美股盘前）",
+  "generated_at": "2026-12-18T13:40:00Z",
+  "generated_at_local": "2026-12-18 05:40 PST",
+  "headline": "BOJ加息25bp至1.5%创31年新高；亚太全线上涨，日经+1.20%报60,482；美股期指转涨",
+  "indices": [
+    {
+      "name": "标普500",
+      "close": 7196.6,
+      "change_pct": 3.19,
+      "note": "12/17 收盘（三日V型反弹，自12/15低点6,893已+4.4%）"
+    },
+    {
+      "name": "纳斯达克",
+      "close": 24420.18,
+      "change_pct": 4.14,
+      "note": "12/17 收盘，创反弹新高"
+    },
+    {
+      "name": "道指",
+      "close": 48973.79,
+      "change_pct": 2.21,
+      "note": "12/17 收盘，收复49,000"
+    },
+    {
+      "name": "费城半导体",
+      "close": 10180.03,
+      "change_pct": 8.65,
+      "note": "12/17 收盘，单日暴涨8.65%领跑"
+    },
+    {
+      "name": "VIX",
+      "close": 20.81,
+      "change_pct": 2.11,
+      "note": "12/18 盘前 20.81（12/17 收20.38，-14.26%）"
+    },
+    {
+      "name": "恒生指数",
+      "close": 22006.64,
+      "change_pct": 0.61,
+      "note": "12/18 收盘 +0.61%，重回22,000；恒生国企 7,514.94（+0.56%）"
+    },
+    {
+      "name": "日经225",
+      "close": 60482.35,
+      "change_pct": 1.2,
+      "note": "12/18 收盘 +1.20%，连续三日上涨；BOJ加息符合预期，日元走弱"
+    },
+    {
+      "name": "韩国KOSPI",
+      "close": 5150.48,
+      "change_pct": -0.06,
+      "note": "12/18 收盘小幅收跌"
+    },
+    {
+      "name": "台湾加权",
+      "close": 38437.38,
+      "change_pct": 0.44,
+      "note": "12/18 收盘 +0.44%"
+    },
+    {
+      "name": "上证指数",
+      "close": 3619.74,
+      "change_pct": 0.1,
+      "note": "12/18 收盘 +0.10%；深证成指 10,722.55（-0.84%）、创业板指 2,338.39、沪深300 3,990.70"
+    },
+    {
+      "name": "STOXX50",
+      "close": 6077.68,
+      "change_pct": 0.44,
+      "note": "12/18 欧洲午盘 +0.44%（12/17 收+1.72%）"
+    },
+    {
+      "name": "德国DAX",
+      "close": 25299.16,
+      "change_pct": 0.49,
+      "note": "12/18 +0.49%"
+    },
+    {
+      "name": "富时100",
+      "close": 10627.47,
+      "change_pct": 0.29,
+      "note": "12/18 +0.29%"
+    },
+    {
+      "name": "法国CAC",
+      "close": 8106.79,
+      "change_pct": 0.4,
+      "note": "12/18 +0.40%"
+    }
   ],
-  "risks": [
-   "BOJ 12/18 决议若加息，日元套息交易逆转风险",
-   "美光财报后大跌可能引发AI/半导体板块回调",
-   "美股四巫日（12/19）期权集中到期波动",
-   "10年期美债收益率升至4.97%，估值压力"
-  ]
- },
- "log_stock": {
-  "summary": "12/17 美股收盘创反弹新高，标普7,196.60（+3.19%）、纳指24,420.18（+4.14%）；12/15 低点6,893 后三日V型。12/18 隔夜期指小幅回落（ES -0.42%、NQ -0.76%），美光财报大跌是主因。",
-  "bullish": [
-   "半导体（SOX +8.65%）",
-   "英伟达（黄仁勋回归以来最大单日涨幅）",
-   "欧股（STOXX50 +1.72%）",
-   "日经（+1.46%）",
-   "台股（+2.26%）"
+  "futures": [
+    {
+      "name": "标普500期指(ES)",
+      "symbol": "ES=F",
+      "price": 7241.25,
+      "change_pct": 0.63,
+      "note": "12/18 13:27 UTC：ES 转涨 +0.63% 报7,241.25（隔夜一度-0.42%）"
+    },
+    {
+      "name": "纳指期指(NQ)",
+      "symbol": "NQ=F",
+      "price": 27506.25,
+      "change_pct": 0.44,
+      "note": "12/18：NQ +0.44% 报27,506.25 — 美光盘前反弹带动修复"
+    },
+    {
+      "name": "道指期指(YM)",
+      "symbol": "YM=F",
+      "price": 49354.0,
+      "change_pct": 0.78,
+      "note": "12/18：YM +0.78% 报49,354"
+    },
+    {
+      "name": "罗素2000期指(RTY)",
+      "symbol": "RTY=F",
+      "price": 2687.8,
+      "change_pct": 0.64,
+      "note": "12/18：RTY +0.64% 报2,687.8"
+    }
   ],
-  "bearish": [
-   "美光（盘后 -7~9%）",
-   "纳指100期指（-0.76%）",
-   "恒生（-0.38%）",
-   "上证（-0.17%）",
-   "白银（-0.69%）"
+  "crypto": [
+    {
+      "name": "比特币",
+      "symbol": "BTC",
+      "price": 43854,
+      "change_pct": -3.57,
+      "note": "BTC $43,854（24h -3.57%，13:35 UTC, CoinGecko）— 较隔夜01:29 UTC的$45,277 回落约3%，美股大涨未带动加密"
+    },
+    {
+      "name": "以太坊",
+      "symbol": "ETH",
+      "price": 1423.47,
+      "change_pct": -0.94,
+      "note": "ETH $1,423.47（-0.94%）— 隔夜曾+5%后回吐"
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "price": 54.72,
+      "change_pct": -3.73,
+      "note": "SOL $54.72（-3.73%）"
+    },
+    {
+      "name": "瑞波币",
+      "symbol": "XRP",
+      "price": 0.7498,
+      "change_pct": -1.75,
+      "note": "XRP $0.7498（-1.75%）"
+    },
+    {
+      "name": "加密总市值",
+      "symbol": "TOTAL",
+      "price": 1647000000000,
+      "change_pct": -6.73,
+      "note": "总市值约$1.647万亿（24h -6.73%）；BTC占比 53.63%；恐贪指数 10 — Extreme Fear"
+    }
   ],
-  "watch": [
-   "BOJ 12/18 利率决议",
-   "美股四巫日 12/19",
-   "美光财报余波",
-   "日本核心CPI 2.5%创一年新高"
-  ]
- }
+  "commodities": [
+    {
+      "name": "WTI原油",
+      "symbol": "CL=F",
+      "price": 80.38,
+      "change_pct": -1.39,
+      "note": "12/18 13:28 UTC：WTI $80.38（-1.39%）— 12/17 曾+4.05%至81.51"
+    },
+    {
+      "name": "布伦特原油",
+      "symbol": "BZ=F",
+      "price": 87.38,
+      "change_pct": -2.54,
+      "note": "12/18：布伦特 $87.38（-2.54%）— CNBC：伊朗油轮袭击扩散至霍尔木兹海峡以外，油价仍在$90附近高位震荡"
+    },
+    {
+      "name": "COMEX黄金",
+      "symbol": "GC=F",
+      "price": 3669.3,
+      "change_pct": -1.75,
+      "note": "12/18：COMEX黄金 $3,669.3（-1.75%）— 12/17 冲高3,734.6后回落，BOJ加息后美元走强压制金价"
+    },
+    {
+      "name": "COMEX白银",
+      "symbol": "SI=F",
+      "price": 42.69,
+      "change_pct": -1.45,
+      "note": "12/18：白银 $42.69（-1.45%）"
+    }
+  ],
+  "macro": [
+    {
+      "label": "🇯🇵 BOJ 利率决议（12/18）",
+      "value": "加息25bp至1.5%",
+      "change": "7-2 通过",
+      "note": "12/18 日本央行将无担保隔夜利率由1.25%上调至1.5%，为1995年以来最高；投票7-2。年内第三次加息（6月/9月/12月），37年来首次一年加息三次。声明称金融环境仍宽松，需抑原油上涨+日元贬值带来的物价超调风险；暗示后续仍有加息。Bloomberg：'BOJ Hikes Rate to Highest Since 1995, Signals More Coming'"
+    },
+    {
+      "label": "日元汇率",
+      "value": "161.61",
+      "change": "-0.33%",
+      "note": "12/18 13:38 UTC：美元/日元 161.61（12/17 收162.14）；决议后一度跌至160关口附近，套息交易暂未逆转"
+    },
+    {
+      "label": "美元指数 DXY",
+      "value": "106.15",
+      "change": "+0.09%",
+      "note": "12/18 13:28 UTC：106.15（12/17 收106.05）；BOJ加息但日元仍弱，美元维持高位"
+    },
+    {
+      "label": "10年期美债收益率",
+      "value": "4.977%",
+      "change": "+0.6bp",
+      "note": "12/18：4.977%（12/17 收4.971%）— 股涨债不跌，估值压力仍在"
+    },
+    {
+      "label": "欧元/美元",
+      "value": "1.0702",
+      "change": "+0.03%",
+      "note": "欧央行12/17 加息25bp至2.75%后站稳1.07"
+    },
+    {
+      "label": "英镑/美元",
+      "value": "1.2801",
+      "change": "-0.02%",
+      "note": "英央行12/17 以5-4意外维持4%，声明暗示2月可能加息"
+    },
+    {
+      "label": "日本11月核心CPI",
+      "value": "2.5%",
+      "change": "创一年最高",
+      "note": "12/18 08:30 JST 公布，前值2.3%；为BOJ加息提供依据"
+    },
+    {
+      "label": "美光 Micron 财报余波",
+      "value": "盘前反弹",
+      "change": "隔夜-7~9%",
+      "note": "12/17 盘后Q1 FY27 营收同比增超4倍、EPS超预期但指引偏软，盘后跌7-9%；12/18 盘前已现反弹，CNBC：'Micron offers year-end reassurance on AI buildout'。美光盘前为涨幅居前个股之一"
+    },
+    {
+      "label": "耐克 Nike 财报",
+      "value": "营收/每股收益双不及预期",
+      "change": "全市场销售下滑",
+      "note": "12/17 盘后：Q2 FY2027 营收与EPS均低于预期，各主要市场销售额下滑；12/18 盘前跌幅居前"
+    },
+    {
+      "label": "今日前瞻（12/18）",
+      "value": "美股四巫日 12/19",
+      "change": "期权集中到期",
+      "note": "12/18 数据：Darden Restaurants 财报（Olive Garden 销售回升6%）；12/19 美股季度四巫日，期权/期货集中到期，波动或放大"
+    }
+  ],
+  "week_performance": {
+    "index": {
+      "spx_close": 7196.6,
+      "spx_week_pct": 3.19,
+      "ixic_week_pct": 4.14,
+      "dji_week_pct": 2.21
+    },
+    "week_pct": {
+      "标普500": 3.19,
+      "纳斯达克": 4.14,
+      "道指": 2.21
+    },
+    "note": "12/17 单日：标普+3.19%、纳指+4.14%、道指+2.21%、费半+8.65%（12/15低点6,893后三日V型反弹）。12/18 亚太接力：日经+1.20%、恒生+0.61%、台股+0.44%；欧股续涨。"
+  },
+  "overnight": [
+    {
+      "title": "🇯🇵 BOJ 加息25bp至1.5%，1995年以来最高",
+      "detail": "12/18 日本央行以7-2投票将政策利率由1.25%上调至1.5%，年内第三次加息（6/9/12月，37年来首次一年三加），Bloomberg称决议暗示后续还会加息。日元决议后一度下探160关口，随后回到161.6附近；日经225收盘+1.20%报60,482.35，连续三日上涨——市场把加息解读为经济正常的确认。"
+    },
+    {
+      "title": "📈 亚太全线走高：日经+1.20%、恒生+0.61%、台股+0.44%",
+      "detail": "12/18 收盘：日经225 60,482.35（+1.20%）、恒生 22,006.64（+0.61%，重回22,000）、恒生国企 7,514.94（+0.56%）、台湾加权 38,437.38（+0.44%）、韩国KOSPI 5,150.48（-0.06%）、印度SENSEX 83,912.12（+0.39%）。A股分化：上证 3,619.74（+0.10%）、深证成指 10,722.55（-0.84%）、沪深300 3,990.70。"
+    },
+    {
+      "title": "🇪🇺 欧股续涨，STOXX50 +0.44%",
+      "detail": "12/18 欧洲午盘：STOXX50 6,077.68（+0.44%）、DAX 25,299.16（+0.49%）、富时100 10,627.47（+0.29%）、CAC 8,106.79（+0.40%），延续12/17欧央行加息25bp至2.75%后的涨势。"
+    },
+    {
+      "title": "📊 美股期指转涨：ES +0.63%、NQ +0.44%",
+      "detail": "12/18 13:27 UTC：ES 7,241.25（+0.63%）、NQ 27,506.25（+0.44%）、YM 49,354（+0.78%）、RTY 2,687.8（+0.64%）。隔夜受美光财报拖累一度走低，盘前随美光反弹与AI资本开支叙事修复而转涨。VIX 20.81。"
+    },
+    {
+      "title": "💾 美光盘前反弹，耐克领跌",
+      "detail": "CNBC盘前涨跌榜：Micron、Progress Software 等居前；Nike 因Q2 FY27营收/EPS双不及预期、各主要市场销售下滑而领跌。Darden Restaurants 销售+6%（Olive Garden回暖）。"
+    },
+    {
+      "title": "🛢️ 原油、黄金回落：Brent -2.54% 至87.38、黄金-1.75%至3,669",
+      "detail": "CNBC：伊朗油轮袭击扩散至霍尔木兹海峡之外，布伦特仍在$90附近高位；但12/18 盘中回落（Brent 87.38 -2.54%、WTI 80.38 -1.39%）。COMEX黄金 3,669.3（-1.75%，12/17曾冲3,734.6）、白银 42.69（-1.45%）。美元指数106.15走强压制贵金属。"
+    },
+    {
+      "title": "🪙 加密逆势下跌：BTC -3.57% 至$43,854",
+      "detail": "24h：BTC $43,854（-3.57%，较隔夜01:29 UTC的$45,277回落约3%）、ETH $1,423.47（-0.94%）、SOL $54.72（-3.73%）、XRP $0.7498（-1.75%）。加密总市值$1.647万亿（-6.73%），BTC占比53.63%，恐贪指数 10（Extreme Fear）——与美股/亚太风险偏好修复形成明显背离。"
+    }
+  ],
+  "news": [
+    {
+      "source": "CNBC",
+      "time": "12/18 12:56 UTC",
+      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "summary": "伊朗油轮袭击扩散至霍尔木兹海峡以外，布伦特原油维持$90附近高位，但12/18盘中回落至$87.38（-2.54%）。",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+    },
+    {
+      "source": "CNBC",
+      "time": "12/18 12:10 UTC",
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "summary": "美光财报后安抚市场对AI资本开支的担忧，但质疑仍在；股价盘前反弹，隔夜曾跌7-9%。",
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+    },
+    {
+      "source": "NHK / Bloomberg",
+      "time": "12/18 约04:00 UTC",
+      "title": "日本银行决定将政策利率上调至1.5%左右（1995年以来最高）",
+      "summary": "BOJ 以7-2 将政策利率由1.25%上调至1.5%，年内第三次加息；声明称金融环境仍宽松，必要时将继续加息。Bloomberg：'BOJ Hikes Rate to Highest Since 1995, Signals More Coming'。",
+      "url": "https://www3.nhk.or.jp/nhkworld/zh/news/20261218de93640/"
+    },
+    {
+      "source": "CNBC",
+      "time": "12/18 13:17 UTC",
+      "title": "Stocks making the biggest moves premarket: Nike, Micron, Progress Software & more",
+      "summary": "盘前异动：耐克因财报双不及预期领跌，美光盘前反弹。",
+      "url": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html"
+    },
+    {
+      "source": "CNBC",
+      "time": "12/18 12:55 UTC",
+      "title": "Darden Restaurants' sales rise 6% as Olive Garden bounces back",
+      "summary": "达顿餐饮销售增长6%，Olive Garden 回暖。",
+      "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html"
+    },
+    {
+      "source": "CNBC",
+      "time": "12/18 13:21 UTC",
+      "title": "Nvidia is making AI cloud providers police their customers' customer, documents show",
+      "summary": "文件显示英伟达要求AI云服务商对其客户的下游客户进行合规审查。",
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+    },
+    {
+      "source": "CNBC",
+      "time": "12/17 22:15 UTC",
+      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+      "summary": "耐克Q2 FY2027 营收与每股收益均不及预期，各主要市场销售额下滑。",
+      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
+    },
+    {
+      "source": "MarketWatch",
+      "time": "12/18",
+      "title": "'Micron's blowout earnings era may be over' — 美光爆发式财报时代可能过去",
+      "summary": "MarketWatch 评论：美光营收同比增超4倍仍不及预期上限，指引与毛利率承压。",
+      "url": "https://feeds.marketwatch.com/marketwatch/topstories/"
+    }
+  ],
+  "sources": [
+    "CNBC RSS (Top/Finance)",
+    "MarketWatch RSS",
+    "Bloomberg RSS",
+    "WSJ Markets RSS",
+    "FT Markets RSS",
+    "SCMP Business RSS",
+    "Yahoo Finance quotes (指数/期指/大宗/汇率)",
+    "CoinGecko",
+    "Alternative.me Fear&Greed",
+    "NHK/CCTV/Bloomberg (BOJ决议)"
+  ],
+  "notes": "数据截至 2026-12-18 13:40 UTC（12/18 亚欧收盘 + 美股盘前）。美股指数为 12/17 收盘；亚欧指数为 12/18 收盘/盘中；期指、商品、汇率、加密为 12/18 13:2x-13:4x UTC 实时快照。",
+  "analysis": {
+    "summary": "12/17 美股暴涨（标普+3.19%、纳指+4.14%、费半+8.65%）后，12/18 风险偏好向全球扩散：日经+1.20%创三日连涨、恒生重回22,000、欧股续涨；BOJ 加息25bp至1.5%（7-2）符合预期，日元反跌、日股走高。美股期指由隔夜跌转涨（ES +0.63%、NQ +0.44%），美光盘前反弹。但加密逆势下跌（BTC -3.57%、总市值-6.73%）、恐贪指数10，是唯一的明显背离。",
+    "stance": "全球股市共振修复但分歧加大：股市走'AI资本开支+BOJ加息=经济正常'叙事，加密与黄金/原油在跌。美股四巫日（12/19）临近，波动或放大。",
+    "highlights": [
+      "BOJ 加息25bp至1.5%，1995年以来最高、年内第三次加息（37年来首次一年三加），声明暗示后续仍有加息",
+      "亚太全线上涨：日经225 60,482.35（+1.20%）、恒生 22,006.64（+0.61%）、台股 38,437.38（+0.44%）",
+      "欧股延续涨势：STOXX50 +0.44%、DAX +0.49%；12/17 欧央行加息25bp至2.75%、英央行5-4维持4%",
+      "美股期指转涨（ES +0.63%、NQ +0.44%），美光盘前反弹；耐克因财报双不及预期领跌盘前",
+      "原油/黄金回落（Brent -2.54%、黄金 -1.75%），美元指数106.15走强；BTC -3.57%至$43,854，恐贪指数10 Extreme Fear"
+    ],
+    "risks": [
+      "美股四巫日（12/19）期权/期货集中到期，波动放大",
+      "10年期美债收益率4.977%高位，估值压力未解",
+      "BOJ 后续加息路径若超预期，日元套息交易逆转风险",
+      "原油因伊朗油轮袭击扩散至霍尔木兹海峡外而维持高位，通胀二次抬头风险",
+      "加密与股市背离（总市值 -6.73%、恐贪10），风险资产内部结构不稳"
+    ]
+  },
+  "log_stock": {
+    "summary": "12/18 晚：BOJ 加息25bp至1.5%落地，亚太全线走强（日经+1.20%、恒生+0.61%），欧股续涨，美股期指由隔夜跌转涨（ES +0.63%）；加密大跌（BTC -3.57%）、黄金/原油回落。",
+    "bullish": [
+      "日经225（+1.20%，三日连涨）",
+      "恒生（+0.61%，重回22,000）",
+      "欧股（STOXX50 +0.44%）",
+      "美股期指（ES +0.63%）",
+      "美光盘前反弹"
+    ],
+    "bearish": [
+      "BTC（-3.57%）/ 加密总市值（-6.73%）",
+      "布伦特原油（-2.54%）",
+      "COMEX黄金（-1.75%）",
+      "耐克（盘前领跌）",
+      "深证成指（-0.84%）"
+    ],
+    "watch": [
+      "12/19 美股四巫日",
+      "美光AI资本开支叙事能否持续",
+      "10年期美债 4.977% 高位",
+      "伊朗油轮袭击 / 布伦特$90",
+      "日元160关口"
+    ]
+  }
 }

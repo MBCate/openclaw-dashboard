@@ -49,8 +49,12 @@ def _prev_weekly():
 
 WEEK_START_GUESS = (datetime.now().date() - timedelta(days=datetime.now().date().weekday())).isoformat()
 prev = _prev_weekly()
-prev_end = prev['week_end']
+prev_end = prev.get('week_end')
+# keys that were missing from the previous report (e.g. ETH) fall back to last non-null in any older report
 baseline = {r['name']: r['end'] for r in prev.get('week_returns', []) if r.get('end') is not None}
+for r in prev.get('week_returns', []):
+    if r.get('start') is not None and r['name'] not in baseline:
+        baseline[r['name']] = r['start']
 
 # ---------- collect A-share closes this week from git history ----------
 closes = {}  # date -> {name: price}
@@ -194,10 +198,22 @@ curve_end = curve_last
 growth = [wr(k) for k in ('科创50', '中证1000', '中证500', '创业板指') if wr(k) is not None]
 blue = [wr(k) for k in ('上证50', '沪深300') if wr(k) is not None]
 
+_mkt_pct = curve_last - 100
+if _mkt_pct > 1.0:
+    _mkt_word = '反弹'
+elif _mkt_pct > 0.2:
+    _mkt_word = '小幅收涨'
+elif _mkt_pct >= -0.2:
+    _mkt_word = '窄幅震荡'
+elif _mkt_pct >= -1.0:
+    _mkt_word = '小幅收跌'
+else:
+    _mkt_word = '走弱'
+
 highlights = [
-    f"A股本周反弹：上证 {wr('上证指数'):+.2f}%、深成指 {wr('深证成指'):+.2f}%、创业板指 {wr('创业板指'):+.2f}%；"
+    f"A股本周{_mkt_word}：上证 {wr('上证指数'):+.2f}%、深成指 {wr('深证成指'):+.2f}%、创业板指 {wr('创业板指'):+.2f}%；"
     f"等权8大指数基准 {curve_last - 100:+.2f}%（周内区间 {curve_min:.2f}–{curve_max:.2f}，最低 @ {curve_min_d}）",
-    f"风格：{'成长股领涨，科创50 ' + format(wr('科创50'), '+.2f') + '% 最强' if growth and blue and sum(growth)/len(growth) > sum(blue)/len(blue) else '蓝筹相对占优'}"
+    f"风格：{'成长股相对占优' if growth and blue and sum(growth)/len(growth) > sum(blue)/len(blue) else '蓝筹相对占优'}"
     f"（科创50 {wr('科创50'):+.2f}%、中证1000 {wr('中证1000'):+.2f}%、中证500 {wr('中证500'):+.2f}%；"
     f"上证50 {wr('上证50'):+.2f}%、沪深300 {wr('沪深300'):+.2f}%）",
 ]
@@ -224,15 +240,18 @@ highlights += [
     (f"港股：恒生指数 {hs['price']:,.2f}（{hs.get('change_pct') or 0:+.2f}%）"
      if hs.get('price') else
      f"港股：恒生指数 {hs.get('change_pct') or 0:+.2f}%（点位未披露）")
-    + f"；末个交易日 A股 涨 {breadth.get('up', '—')} / 跌 {breadth.get('down', '—')} 家",
-    (f"加密走弱：BTC ${btc.get('price', 0):,.0f}（周 {wr('BTC/USDT'):+.2f}%、24h {btc.get('change_24h'):+.2f}%），"
+    + (f"；末个交易日 A股 涨 {breadth['up']} / 跌 {breadth['down']} 家"
+       f"（{breadth.get('stale_from')} 快照，非实时）" if breadth.get('stale_from')
+       else f"；末个交易日 A股 涨 {breadth['up']} / 跌 {breadth['down']} 家"
+       if breadth.get('up') is not None and breadth.get('down') is not None else "；末个交易日涨跌家数数据源不可用"),
+    (f"加密{('回落' if (wr('BTC/USDT') or 0) < -1 else '横盘')}：BTC ${btc.get('price', 0):,.0f}（周 {wr('BTC/USDT'):+.2f}%、24h {btc.get('change_24h'):+.2f}%），"
      f"ETH ${eth.get('price', 0):,.0f}（周 {wr('ETH/USDT'):+.2f}%）；恐惧贪婪 {fg.get('value')} ({fg.get('classification')})"
      if btc.get('price') else ""),
-    f"策略信号：8 个策略中 {len(neutral)} 个观望——做空 {len(dir_bear)} 个（{', '.join(dir_bear) or '无'}）、"
+    f"策略信号（1H/4H）：8 个策略中 {len(neutral)} 个观望——做空 {len(dir_bear)} 个（{', '.join(dir_bear) or '无'}）、"
     f"纯做多 {len(dir_bull)} 个（{', '.join(dir_bull) or '无'}）、1H/4H 多空分歧 {len(conflict)} 个（{', '.join(conflict) or '无'}）；"
-    + ("偏空信号占优，与 BTC 走弱一致" if len(dir_bear) > len(dir_bull) else "多头信号占优" if len(dir_bull) > len(dir_bear) else "多空信号大致均衡"),
-    f"采集管线：最近运行 {hq.get('last_run', {}).get('date', '—')}，{hq.get('data_quality', {}).get('collect_success', '—')} 模块成功"
-    + (f"；失败项：{'、'.join(hq.get('data_quality', {}).get('failed', []))}" if hq.get('data_quality', {}).get('failed') else ""),
+    + ("偏空信号占优" if len(dir_bear) > len(dir_bull) else "多头信号占优" if len(dir_bull) > len(dir_bear) else "多空信号大致均衡"),
+    f"采集管线：最近运行 {(hq.get('last_run', {}).get('timestamp') or '—')[:10]}"
+    + (f"；{(hq.get('last_run') or {}).get('note')}" if (hq.get('last_run') or {}).get('note') else ""),
 ]
 highlights = [h for h in highlights if h]
 

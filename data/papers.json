@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-17",
- "date": "2026-12-17T16:03:32.479172",
- "total_papers": 995,
- "new_papers": 1,
+ "updated": "2026-12-18",
+ "date": "2026-12-18T16:03:38.847869",
+ "total_papers": 997,
+ "new_papers": 2,
  "papers": [
+  {
+   "id": "2612.28074",
+   "arxiv_id": "2612.28074",
+   "title": "UniPLM: Unified Physical Language Model for Autonomous Driving",
+   "authors": "Weixuan Qiao, Zichao Dong, Xiaolu Liu, Xin Zhan, Junbo Chen, Jianke Zhu",
+   "published": "2026-12-17",
+   "updated": "2026-12-17",
+   "summary": "Recent advancements in Vision-Language Models (VLMs) and Generative World Models have catalyzed a paradigm shift in end-to-end autonomous driving. However, integrating these technologies is hindered by two limitations: the inherent lack of physical grounding in generalist VLMs, and the severe inference latency of sequential architectures. To bridge these gaps, we propose UniPLM, a unified framework that jointly integrates future scene generation, trajectory planning, and scene reasoning within a lightweight VLM backbone. To guarantee feasible planning and consistent high-fidelity generation, we introduce a Dual-Phase Spatiotemporal Fidelity Refinement strategy to enhance future frame generation quality. Concurrently, a World Prior Injection mechanism aggregates scene dynamics and injects them as direct priors into the Action Model, and a Physical Quantity Encoder projects ego-status and trajectory constraints into the VLM, grounding both generation and planning in physical realities. Extensive experiments demonstrate that, among reinforcement-learning-free methods, our compact 1B-parameter model establishes state-of-the-art performance, achieving an 89.7 PDM Score for closed-loop planning on the challenging NAVSIM benchmark, and an FID of 6.1 for future frame generation on the NVIDIA PhysicalAI dataset. Additionally, task-specific modules design avoids catastrophic forgetting, preserving the robust scene reasoning capabilities of the foundation model.",
+   "categories": [
+    "cs.CV"
+   ],
+   "url": "https://arxiv.org/abs/2612.28074",
+   "score": 5,
+   "abstract": "Recent advancements in Vision-Language Models (VLMs) and Generative World Models have catalyzed a paradigm shift in end-to-end autonomous driving. However, integrating these technologies is hindered by two limitations: the inherent lack of physical grounding in generalist VLMs, and the severe inference latency of sequential architectures. To bridge these gaps, we propose UniPLM, a unified framework that jointly integrates future scene generation, trajectory planning, and scene reasoning within a lightweight VLM backbone. To guarantee feasible planning and consistent high-fidelity generation, we introduce a Dual-Phase Spatiotemporal Fidelity Refinement strategy to enhance future frame generation quality. Concurrently, a World Prior Injection mechanism aggregates scene dynamics and injects them as direct priors into the Action Model, and a Physical Quantity Encoder projects ego-status and trajectory constraints into the VLM, grounding both generation and planning in physical realities. Extensive experiments demonstrate that, among reinforcement-learning-free methods, our compact 1B-parameter model establishes state-of-the-art performance, achieving an 89.7 PDM Score for closed-loop planning on the challenging NAVSIM benchmark, and an FID of 6.1 for future frame generation on the NVIDIA PhysicalAI dataset. Additionally, task-specific modules design avoids catastrophic forgetting, preserving the robust scene reasoning capabilities of the foundation model.",
+   "reason": "AD/VLA/world-model 相关",
+   "topic": "world-models-ad",
+   "why_relevant": "world-models-ad",
+   "in_kb": false,
+   "status": "新发现",
+   "status_en": "new",
+   "date": "2026-12-17",
+   "in_dashboard": true,
+   "is_new": true
+  },
   {
    "id": "2612.17955",
    "arxiv_id": "2612.17955",
@@ -1092,55 +1116,6 @@
    "is_new": false
   },
   {
-   "id": "2611.10632",
-   "arxiv_id": "2611.10632",
-   "title": "Latent-WAM++: Shaping World and Action Representations for End-to-End Autonomous Driving",
-   "authors": "Yichen Zhang, Yupeng Zheng, Linbo Wang, Pengxuan Yang, Zebin Xing, Junli Wang, Shiwei Li, Kangwei Liu, Fan Ren, Qichao Zhang, Yifeng Pan, Ji Tao, Dongbin Zhao",
-   "published": "2026-11-07",
-   "updated": "2026-11-07",
-   "summary": "We introduce Latent-WAM++, a representation-centered World Action Model (WAM) for end-to-end autonomous driving. Existing WAMs are primarily trained to predict future states or final actions, leaving the intermediate world and action representations that connect prediction to planning only indirectly constrained. Latent-WAM++ matches the supervision of each representation to its role in planning. World Representation Construction combines scene-ego future prediction, SIGReg-based distribution stabilization, and frozen geometric priors to learn a temporally predictive, non-degenerate, and geometry-aware world representation without an EMA target encoder. Trajectory MeanFlow Planner directly predicts multimodal trajectory proposals while being optimized with an Improved MeanFlow velocity-space objective, enabling one-step sampling. Visual-Action Representation Alignment further aligns the resulting pre-output action features with a stop-gradient target derived from current visual semantics. Latent-WAM++ achieves state-of-the-art performance on NAVSIM v2 and under zero-shot evaluation on HUGSIM, reaching 90.1 EPDMS on NAVSIM v2 and 47.0 average RC and 30.1 average HD-Score on HUGSIM. Training the planner end to end costs 190 GPU-hours for Latent-WAM++ versus 1,600 for Latent-WAM, a reduction of 88.1%.",
-   "categories": [
-    "cs.CV"
-   ],
-   "url": "https://arxiv.org/abs/2611.10632",
-   "score": 5,
-   "abstract": "We introduce Latent-WAM++, a representation-centered World Action Model (WAM) for end-to-end autonomous driving. Existing WAMs are primarily trained to predict future states or final actions, leaving the intermediate world and action representations that connect prediction to planning only indirectly constrained. Latent-WAM++ matches the supervision of each representation to its role in planning. World Representation Construction combines scene-ego future prediction, SIGReg-based distribution stabilization, and frozen geometric priors to learn a temporally predictive, non-degenerate, and geometry-aware world representation without an EMA target encoder. Trajectory MeanFlow Planner directly predicts multimodal trajectory proposals while being optimized with an Improved MeanFlow velocity-space objective, enabling one-step sampling. Visual-Action Representation Alignment further aligns the resulting pre-output action features with a stop-gradient target derived from current visual semantics. Latent-WAM++ achieves state-of-the-art performance on NAVSIM v2 and under zero-shot evaluation on HUGSIM, reaching 90.1 EPDMS on NAVSIM v2 and 47.0 average RC and 30.1 average HD-Score on HUGSIM. Training the planner end to end costs 190 GPU-hours for Latent-WAM++ versus 1,600 for Latent-WAM, a reduction of 88.1%.",
-   "reason": "AD/VLA/world-model 相关",
-   "topic": "e2e-autonomous-driving",
-   "why_relevant": "e2e-autonomous-driving",
-   "in_kb": true,
-   "status": "已收录",
-   "status_en": "indexed",
-   "date": "2026-11-07",
-   "in_dashboard": true,
-   "is_new": false
-  },
-  {
-   "id": "2611.08631",
-   "arxiv_id": "2611.08631",
-   "title": "BEVCast: Path-Adaptive BEV for Efficient End-to-End Autonomous Driving",
-   "authors": "Qiren Wang, Mingyu Guo, Zixuan Wang, Weisong Shi",
-   "published": "2026-11-05",
-   "updated": "2026-11-13",
-   "summary": "Camera-based driving models build a dense bird's-eye-view (BEV) grid and spend the same computation on every cell of it, although the vehicle crosses only a few of those cells within the planning horizon. We present BEVCast, a two-stage BEV whose resolution adapts to the predicted driving path. A coarse pass encodes the whole scene on a grid of 4.096 m cells. A heat head trained on the recorded path assigns a heat to every coarse cell and the cells with the highest heat are refined into 1.024 m cells under a fixed budget. The remaining cells keep their coarse resolution, so the trajectory head reads a mixed-resolution BEV that still covers the entire scene and needs neither an HD map nor a navigation command. Against a full grid of 1.024 m cells with the same architecture and training recipe, BEVCast at a 10% refinement budget encodes 28% of the BEV queries and needs 66% of the BEV encoder time at batch size 1. On nuScenes its mean displacement error is 1.078 m against 1.149 m and its drivable area violation rate is 1.46% against 2.29%. On NAVSIM navtest its mean displacement error is 0.577 m against 0.598 m and its extended predictive driver model score is 82.51 against 81.28. Next to published planners BEVCast reaches a comparable error on both benchmarks without a navigation command. The resolution of a driving BEV can therefore follow the task instead of the grid.",
-   "categories": [
-    "cs.CV",
-    "cs.RO"
-   ],
-   "url": "https://arxiv.org/abs/2611.08631",
-   "score": 5,
-   "abstract": "Camera-based driving models build a dense bird's-eye-view (BEV) grid and spend the same computation on every cell of it, although the vehicle crosses only a few of those cells within the planning horizon. We present BEVCast, a two-stage BEV whose resolution adapts to the predicted driving path. A coarse pass encodes the whole scene on a grid of 4.096 m cells. A heat head trained on the recorded path assigns a heat to every coarse cell and the cells with the highest heat are refined into 1.024 m cells under a fixed budget. The remaining cells keep their coarse resolution, so the trajectory head reads a mixed-resolution BEV that still covers the entire scene and needs neither an HD map nor a navigation command. Against a full grid of 1.024 m cells with the same architecture and training recipe, BEVCast at a 10% refinement budget encodes 28% of the BEV queries and needs 66% of the BEV encoder time at batch size 1. On nuScenes its mean displacement error is 1.078 m against 1.149 m and its drivable area violation rate is 1.46% against 2.29%. On NAVSIM navtest its mean displacement error is 0.577 m against 0.598 m and its extended predictive driver model score is 82.51 against 81.28. Next to published planners BEVCast reaches a comparable error on both benchmarks without a navigation command. The resolution of a driving BEV can therefore follow the task instead of the grid.",
-   "reason": "AD/VLA/world-model 相关",
-   "topic": "e2e-autonomous-driving",
-   "why_relevant": "e2e-autonomous-driving",
-   "in_kb": true,
-   "status": "已收录",
-   "status_en": "indexed",
-   "date": "2026-11-05",
-   "in_dashboard": true,
-   "is_new": false
-  },
-  {
    "id": "2611.07939",
    "arxiv_id": "2611.07939",
    "title": "WAM-Sim0.1: World Anchored Memory Meets Online RL for Consistent and Realistic Driving Simulation",
@@ -1667,6 +1642,32 @@
    "is_new": false
   },
   {
+   "id": "2612.27577",
+   "arxiv_id": "2612.27577",
+   "title": "FlowGuide: Future Motion-Aware Attention with Hazard Anticipation for Monocular End-to-End Driving",
+   "authors": "Mona Mirzaie, Julie Stephany Berrio-Perez, Bodo Rosenhahn",
+   "published": "2026-12-16",
+   "updated": "2026-12-16",
+   "summary": "Despite rapid progress in end-to-end autonomous driving, two questions often remain open for learned driving policies that map camera images directly to actions: what they attend to, and whether they anticipate the motion of other road users. We present FlowGuide, to the best of our knowledge the first monocular end-to-end driving model to guide attention and anticipate hazards with predicted future optical flow, without LiDAR, multi-camera setups or language models. Unlike prior methods that consume observed flow as an input or auxiliary task, FlowGuide forecasts multi-scale future flow and trains its spatial attention towards where motion is about to change. From the same flow prediction it derives a hazard signal, which an inference-time arbitration mechanism uses to trigger early braking. In closed-loop CARLA evaluation on the LAV routes, FlowGuide raises the driving score of its backbone by 28% and the infraction score by 24%, with 57% fewer collisions with moving actors and 63% fewer with cyclists. It shows the smallest deviation from its expert's driving performance among the compared imitation agents. With the same settings, it also outperforms the baseline on Longest6 by 24% in driving score. Ablations attribute the gain to anticipation rather than to the flow as an extra signal. Feeding the observed flows to the backbone as input degrades driving, and supervising the flow head on observed instead of future frames removes the gain. Attention guided by the predicted future flow is grounded, covering 4x more of the traffic actors than the baseline's attention and attending, 2 s in advance, to the actor that triggers the expert's braking. Code will be made publicly available.",
+   "categories": [
+    "cs.CV",
+    "cs.LG",
+    "cs.RO"
+   ],
+   "url": "https://arxiv.org/abs/2612.27577",
+   "score": 4,
+   "abstract": "Despite rapid progress in end-to-end autonomous driving, two questions often remain open for learned driving policies that map camera images directly to actions: what they attend to, and whether they anticipate the motion of other road users. We present FlowGuide, to the best of our knowledge the first monocular end-to-end driving model to guide attention and anticipate hazards with predicted future optical flow, without LiDAR, multi-camera setups or language models. Unlike prior methods that consume observed flow as an input or auxiliary task, FlowGuide forecasts multi-scale future flow and trains its spatial attention towards where motion is about to change. From the same flow prediction it derives a hazard signal, which an inference-time arbitration mechanism uses to trigger early braking. In closed-loop CARLA evaluation on the LAV routes, FlowGuide raises the driving score of its backbone by 28% and the infraction score by 24%, with 57% fewer collisions with moving actors and 63% fewer with cyclists. It shows the smallest deviation from its expert's driving performance among the compared imitation agents. With the same settings, it also outperforms the baseline on Longest6 by 24% in driving score. Ablations attribute the gain to anticipation rather than to the flow as an extra signal. Feeding the observed flows to the backbone as input degrades driving, and supervising the flow head on observed instead of future frames removes the gain. Attention guided by the predicted future flow is grounded, covering 4x more of the traffic actors than the baseline's attention and attending, 2 s in advance, to the actor that triggers the expert's braking. Code will be made publicly available.",
+   "reason": "AD/VLA/world-model 相关",
+   "topic": "e2e-autonomous-driving",
+   "why_relevant": "e2e-autonomous-driving",
+   "in_kb": false,
+   "status": "新发现",
+   "status_en": "new",
+   "date": "2026-12-16",
+   "in_dashboard": true,
+   "is_new": true
+  },
+  {
    "id": "2612.26754",
    "arxiv_id": "2612.26754",
    "title": "Sampling-Based Motion Replanning for End-to-End Autonomous Driving",
@@ -1684,12 +1685,12 @@
    "reason": "AD/VLA/world-model 相关",
    "topic": "e2e-autonomous-driving",
    "why_relevant": "e2e-autonomous-driving",
-   "in_kb": false,
-   "status": "新发现",
-   "status_en": "new",
+   "in_kb": true,
+   "status": "已收录",
+   "status_en": "indexed",
    "date": "2026-12-16",
    "in_dashboard": true,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2612.24753",
@@ -1937,6 +1938,55 @@
    "status": "已收录",
    "status_en": "indexed",
    "date": "2026-10-20",
+   "in_dashboard": true,
+   "is_new": false
+  },
+  {
+   "id": "2611.10632",
+   "arxiv_id": "2611.10632",
+   "title": "Latent-WAM++: Shaping World and Action Representations for End-to-End Autonomous Driving",
+   "authors": "Yichen Zhang, Yupeng Zheng, Linbo Wang, Pengxuan Yang, Zebin Xing, Junli Wang, Shiwei Li, Kangwei Liu, Fan Ren, Qichao Zhang, Yifeng Pan, Ji Tao, Dongbin Zhao",
+   "published": "2026-11-07",
+   "updated": "2026-11-07",
+   "summary": "We introduce Latent-WAM++, a representation-centered World Action Model (WAM) for end-to-end autonomous driving. Existing WAMs are primarily trained to predict future states or final actions, leaving the intermediate world and action representations that connect prediction to planning only indirectly constrained. Latent-WAM++ matches the supervision of each representation to its role in planning. World Representation Construction combines scene-ego future prediction, SIGReg-based distribution stabilization, and frozen geometric priors to learn a temporally predictive, non-degenerate, and geometry-aware world representation without an EMA target encoder. Trajectory MeanFlow Planner directly predicts multimodal trajectory proposals while being optimized with an Improved MeanFlow velocity-space objective, enabling one-step sampling. Visual-Action Representation Alignment further aligns the resulting pre-output action features with a stop-gradient target derived from current visual semantics. Latent-WAM++ achieves state-of-the-art performance on NAVSIM v2 and under zero-shot evaluation on HUGSIM, reaching 90.1 EPDMS on NAVSIM v2 and 47.0 average RC and 30.1 average HD-Score on HUGSIM. Training the planner end to end costs 190 GPU-hours for Latent-WAM++ versus 1,600 for Latent-WAM, a reduction of 88.1%.",
+   "categories": [
+    "cs.CV"
+   ],
+   "url": "https://arxiv.org/abs/2611.10632",
+   "score": 5,
+   "abstract": "We introduce Latent-WAM++, a representation-centered World Action Model (WAM) for end-to-end autonomous driving. Existing WAMs are primarily trained to predict future states or final actions, leaving the intermediate world and action representations that connect prediction to planning only indirectly constrained. Latent-WAM++ matches the supervision of each representation to its role in planning. World Representation Construction combines scene-ego future prediction, SIGReg-based distribution stabilization, and frozen geometric priors to learn a temporally predictive, non-degenerate, and geometry-aware world representation without an EMA target encoder. Trajectory MeanFlow Planner directly predicts multimodal trajectory proposals while being optimized with an Improved MeanFlow velocity-space objective, enabling one-step sampling. Visual-Action Representation Alignment further aligns the resulting pre-output action features with a stop-gradient target derived from current visual semantics. Latent-WAM++ achieves state-of-the-art performance on NAVSIM v2 and under zero-shot evaluation on HUGSIM, reaching 90.1 EPDMS on NAVSIM v2 and 47.0 average RC and 30.1 average HD-Score on HUGSIM. Training the planner end to end costs 190 GPU-hours for Latent-WAM++ versus 1,600 for Latent-WAM, a reduction of 88.1%.",
+   "reason": "AD/VLA/world-model 相关",
+   "topic": "e2e-autonomous-driving",
+   "why_relevant": "e2e-autonomous-driving",
+   "in_kb": true,
+   "status": "已收录",
+   "status_en": "indexed",
+   "date": "2026-11-07",
+   "in_dashboard": true,
+   "is_new": false
+  },
+  {
+   "id": "2611.08631",
+   "arxiv_id": "2611.08631",
+   "title": "BEVCast: Path-Adaptive BEV for Efficient End-to-End Autonomous Driving",
+   "authors": "Qiren Wang, Mingyu Guo, Zixuan Wang, Weisong Shi",
+   "published": "2026-11-05",
+   "updated": "2026-11-13",
+   "summary": "Camera-based driving models build a dense bird's-eye-view (BEV) grid and spend the same computation on every cell of it, although the vehicle crosses only a few of those cells within the planning horizon. We present BEVCast, a two-stage BEV whose resolution adapts to the predicted driving path. A coarse pass encodes the whole scene on a grid of 4.096 m cells. A heat head trained on the recorded path assigns a heat to every coarse cell and the cells with the highest heat are refined into 1.024 m cells under a fixed budget. The remaining cells keep their coarse resolution, so the trajectory head reads a mixed-resolution BEV that still covers the entire scene and needs neither an HD map nor a navigation command. Against a full grid of 1.024 m cells with the same architecture and training recipe, BEVCast at a 10% refinement budget encodes 28% of the BEV queries and needs 66% of the BEV encoder time at batch size 1. On nuScenes its mean displacement error is 1.078 m against 1.149 m and its drivable area violation rate is 1.46% against 2.29%. On NAVSIM navtest its mean displacement error is 0.577 m against 0.598 m and its extended predictive driver model score is 82.51 against 81.28. Next to published planners BEVCast reaches a comparable error on both benchmarks without a navigation command. The resolution of a driving BEV can therefore follow the task instead of the grid.",
+   "categories": [
+    "cs.CV",
+    "cs.RO"
+   ],
+   "url": "https://arxiv.org/abs/2611.08631",
+   "score": 5,
+   "abstract": "Camera-based driving models build a dense bird's-eye-view (BEV) grid and spend the same computation on every cell of it, although the vehicle crosses only a few of those cells within the planning horizon. We present BEVCast, a two-stage BEV whose resolution adapts to the predicted driving path. A coarse pass encodes the whole scene on a grid of 4.096 m cells. A heat head trained on the recorded path assigns a heat to every coarse cell and the cells with the highest heat are refined into 1.024 m cells under a fixed budget. The remaining cells keep their coarse resolution, so the trajectory head reads a mixed-resolution BEV that still covers the entire scene and needs neither an HD map nor a navigation command. Against a full grid of 1.024 m cells with the same architecture and training recipe, BEVCast at a 10% refinement budget encodes 28% of the BEV queries and needs 66% of the BEV encoder time at batch size 1. On nuScenes its mean displacement error is 1.078 m against 1.149 m and its drivable area violation rate is 1.46% against 2.29%. On NAVSIM navtest its mean displacement error is 0.577 m against 0.598 m and its extended predictive driver model score is 82.51 against 81.28. Next to published planners BEVCast reaches a comparable error on both benchmarks without a navigation command. The resolution of a driving BEV can therefore follow the task instead of the grid.",
+   "reason": "AD/VLA/world-model 相关",
+   "topic": "e2e-autonomous-driving",
+   "why_relevant": "e2e-autonomous-driving",
+   "in_kb": true,
+   "status": "已收录",
+   "status_en": "indexed",
+   "date": "2026-11-05",
    "in_dashboard": true,
    "is_new": false
   },

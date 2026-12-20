@@ -1,0 +1,95 @@
+{
+  "week_of": "2026-12-13",
+  "week_end": "2026-12-19",
+  "generated_at": "2026-12-19 18:00 PST",
+  "title": "论文周报 · 2026-12-13 → 2026-12-19",
+  "report_path": "~/projects/knowledge-base/weekly-reports/2026-12-19.md",
+  "trend_note": "本周主线是「所有便宜的手段都长在接口上」。SeamPrune 用 18,561 参数 MLP 在视觉-语言接口读 14 个 width-free 统计量，LM 层没跑就砍掉 30% visual token，只掉 0.05 PDMS、加速 1.45×，还能跨尺度跨族迁移。KART 用 4.1M 参数低秩 adapter 修冻结 action expert 的 KV 缓存，不重训、不重投影把 Alpamayo 2 Edge 从卡车 rig 0.775 修回 0.732、大巴 rig 0.698 修回 0.710，位移误差降 37%。ClearDrive 给出硬证据：只调暗占前视 0.24% 像素的刹车灯就让紧融合同步掉 13.6–36.8 PDMS，而 LiDAR 未动，解法是把 camera-LiDAR 世界建模解耦并隔离无相机分支。另两篇坚持动主干的给了边界条件：UniPLM 用 1B 参数 + 物理先验内注做到 PDMS 89.7 / FID 6.1（免 RL）；Closed-Loop Post-Training 证明 BC 平台期之后 R-CSD 能用 <3% 的 BC 计算预算把每事故行驶距离 ×2.6、stop sign 成功率 ×6。",
+  "top_papers": [
+    {
+      "id": "2612.25979",
+      "title": "SeamPrune: One Visual-Token Pruner for Any Driving VLA",
+      "authors": "Jiayan Deng, Zhengnan Deng, Peng Xu, Pei Long, Shaohua Wan",
+      "relevance": 5,
+      "date": "2026-12-16",
+      "topic": "vla-autonomous-driving",
+      "tags": [
+        "visual-token-pruning",
+        "latency",
+        "transferable",
+        "NAVSIM",
+        "interface"
+      ],
+      "summary_cn": "把剪枝 scorer 放在视觉-语言接口处：18,561 参数 MLP 读 14 个 width-free 统计量（单帧 11 个），训练时蒸馏第 12 层 attention 一行，测试时剪之前不需要任何 LM 层运行。全 11,576 个 NAVSIM 场景保留 50%/30% token 只掉 0.06/0.05 PDMS（区间含 0，与 attention-reading SOTA 统计打平），随机/均匀剪枝掉 5.08/4.21。端到端 1.27×/1.45× 加速。权重跨尺度（8B→2B InternVL，0.09 分）跨族（AutoVLA-3B/Qwen2.5-VL，0.62 分）。CARLA 闭环 11-d 变体 route completion +39 分；零样本到三个第一人称游戏开火率 88.1% vs FastV 39.3%。",
+      "url": "https://arxiv.org/abs/2612.25979"
+    },
+    {
+      "id": "2612.29249",
+      "title": "Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving",
+      "authors": "Yuxiao Chen, Maximilian Igl, Peter Karkus, …, Boris Ivanovic, Marco Pavone",
+      "relevance": 5,
+      "date": "2026-12-17",
+      "topic": "vla-autonomous-driving",
+      "tags": [
+        "closed-loop-post-training",
+        "flow-matching",
+        "Flow-GRPO",
+        "self-distillation",
+        "AlpaSim"
+      ],
+      "summary_cn": "给 flow-matching 动作头一条可扩展的闭环后训练路：model-agnostic 高吞吐基础设施 + Flow-GRPO 与 CL-SFT 两条路，并提出 Corrected Self-Distillation（E-CSD 目标来自专家示范；R-CSD 用场景几何+记录的真实 actor 未来修复失败规划再蒸回）。AlpaSim 中对强基座 Alpamayo 2 Edge 施加 R-CSD：每事故平均行驶距离 ×2.6，stop sign 场景成功率 ×6，成本 <3% BC 计算预算。结论：BC 平台期之后闭环后训练仍能解锁显著提升。",
+      "url": "https://arxiv.org/abs/2612.29249"
+    },
+    {
+      "id": "2612.28093",
+      "title": "End-to-End Driving via Decoupled Camera-LiDAR World Modeling",
+      "authors": "Mengxu Ma",
+      "relevance": 5,
+      "date": "2026-12-17",
+      "topic": "world-models-ad",
+      "tags": [
+        "camera-LiDAR",
+        "decoupled-world-modeling",
+        "shortcut-audit",
+        "robustness",
+        "NAVSIM"
+      ],
+      "summary_cn": "硬诊断：即使有 3D LiDAR，端到端驾驶仍被 2D 视觉线索支配——在 118 个未见过排队场景中只调暗前车刹车灯（仅 0.24% 前视像素）就掉 13.6–36.8 PDMS，而 LiDAR 未动、当帧检测完好；归因于单帧 LiDAR 缺速度线索 + 紧融合让 2D 压过 3D。ClearDrive 解耦为训练期动态占据头（推理删除）+ 隔离的无相机 4 帧 LiDAR 分支。NAVSIM（ResNet-34）89.68 PDMS，碰撞比 WoTE 少 36.8%；未过滤城市日志 85.54 PDMS 第一。",
+      "url": "https://arxiv.org/abs/2612.28093"
+    },
+    {
+      "id": "2612.28003",
+      "title": "KART: Key-Value Adapter for Rig Transfer to Generalize a Driving VLA Across Vehicle Platforms",
+      "authors": "HyunSeo Jang, Seung-Hyun Kong",
+      "relevance": 5,
+      "date": "2026-12-17",
+      "topic": "vla-autonomous-driving",
+      "tags": [
+        "rig-transfer",
+        "KV-adapter",
+        "cross-platform",
+        "low-rank",
+        "deployment"
+      ],
+      "summary_cn": "量化跨车平台退化：Alpamayo 2 Edge scene score 从 0.953（乘用车 rig）掉到 0.775（卡车）/0.698（大巴）；重投影和有目标车数据的 SFT 都无改善。KART 给冻结 action expert 读的 KV 缓存加低秩修正，仅 4.1M 参数，从模型自身在仿真中的最好样本学习。加一支卡车数据后卡车 rig 0.670→0.732、at-fault 碰撞率 0.144→0.096；未见大巴 rig 0.657→0.710；留出卡车场景位移误差 −37%；纯仿真随机化 rig 训练后在真实乘用车 −14%。可免重训适配。",
+      "url": "https://arxiv.org/abs/2612.28003"
+    },
+    {
+      "id": "2612.28074",
+      "title": "UniPLM: Unified Physical Language Model for Autonomous Driving",
+      "authors": "Weixuan Qiao, Zichao Dong, Xiaolu Liu, Xin Zhan, Junbo Chen, Jianke Zhu",
+      "relevance": 5,
+      "date": "2026-12-17",
+      "topic": "world-models-ad",
+      "tags": [
+        "unified-VLM",
+        "world-model",
+        "physical-grounding",
+        "1B",
+        "NAVSIM"
+      ],
+      "summary_cn": "1B 轻量 VLM backbone 内联合未来场景生成 + 轨迹规划 + 场景推理，机制为双阶段时空保真精修 + World Prior Injection（把场景动态作直接先验注入 Action Model）+ Physical Quantity Encoder（ego-status 与轨迹约束投影进 VLM）。免 RL 方法中 SOTA：NAVSIM 闭环 PDMS 89.7，NVIDIA PhysicalAI 未来帧 FID 6.1；task-specific 模块设计避免灾难性遗忘、保留基座场景推理能力。",
+      "url": "https://arxiv.org/abs/2612.28074"
+    }
+  ]
+}

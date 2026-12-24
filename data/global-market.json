@@ -1,87 +1,87 @@
 {
- "updated_at": "2026-12-23T13:55:00Z",
- "as_of": "2026-12-23 13:55 UTC / 08:55 ET (美股盘前)",
- "session_label": "12/23 晚间·美股盘前",
- "generated_at": "2026-12-23 13:55 UTC",
- "generated_at_local": "2026-12-23 05:55 PST",
- "headline": "核心PCE 3.8% 创三年新高打压降息预期；SOX昨日暴跌4.6%，Make America Match Act 引发稀土/芯片分化；10年美债升至5.03%，布伦特原油跌至78美元；亚股涨跌互现，欧股全线反弹约1%",
+ "updated_at": "2026-12-24T01:15:00Z",
+ "as_of": "2026-12-24 01:15 UTC / 12-23 美股收盘 + 12-24 亚市盘中（亚洲尚未收盘）",
+ "session_label": "12/24 早盘·隔夜美股收盘",
+ "generated_at": "2026-12-24 01:15 UTC",
+ "generated_at_local": "2026-12-23 17:15 PST",
+ "headline": "美中贸易休战延长六个月至7/10，英伟达+4.4%带动美股全线收涨（纳指+1.14%创11/13来新高）；核心PCE 3.8%仍压制降息预期、10年美债5.03%；油价双杀超3.5%；12/24亚市早盘科技反弹，日经/韩指走强",
  "indices": [
   {
    "name": "标普500",
    "code": "^GSPC",
-   "price": 7318.07,
-   "change_pct": 0.23,
-   "note": "12/22 收盘（12/23 盘前 +0.03%）"
+   "price": 7378.44,
+   "change_pct": 0.82,
+   "note": "12/23 收盘"
   },
   {
    "name": "纳斯达克",
    "code": "^IXIC",
-   "price": 24745.98,
-   "change_pct": -1.08,
-   "note": "12/22 收盘，科技股拖累"
+   "price": 25028.96,
+   "change_pct": 1.14,
+   "note": "12/23 收盘，创11/13以来新高"
   },
   {
    "name": "道琼斯",
    "code": "^DJI",
-   "price": 49781.23,
-   "change_pct": 0.42,
-   "note": "12/22 收盘，创历史新高"
+   "price": 50106.46,
+   "change_pct": 0.65,
+   "note": "12/23 收盘"
   },
   {
    "name": "费城半导体",
    "code": "^SOX",
-   "price": 9662.63,
-   "change_pct": -4.57,
-   "note": "12/22 收盘，Make America Match Act 冲击"
+   "price": 9831.26,
+   "change_pct": -2.91,
+   "note": "12/23 收盘，盘初承压后收窄"
   },
   {
    "name": "罗素2000",
    "code": "^RUT",
-   "price": 2676.87,
-   "change_pct": -0.38,
-   "note": "12/22 收盘"
+   "price": 2688.78,
+   "change_pct": 0.4,
+   "note": "12/23 收盘"
   },
   {
    "name": "VIX恐慌指数",
    "code": "^VIX",
-   "price": 17.15,
-   "change_pct": -1.15,
-   "note": "12/23 实时"
+   "price": 15.68,
+   "change_pct": -9.62,
+   "note": "12/23 收盘，风险偏好回升"
   },
   {
    "name": "恒生指数",
    "code": "^HSI",
    "price": 22593.49,
    "change_pct": 1.63,
-   "note": "12/23 收盘"
+   "note": "12/23 收盘；12/24 圣诞前交易清淡"
   },
   {
    "name": "日经225",
    "code": "^N225",
-   "price": 60196.63,
-   "change_pct": -0.27,
-   "note": "12/23 收盘 + 未平仓"
+   "price": 60514.89,
+   "change_pct": 0.76,
+   "note": "12/24 盘中，贸易休战提振"
   },
   {
    "name": "韩国KOSPI",
    "code": "^KS11",
-   "price": 5223.44,
-   "change_pct": 1.09,
-   "note": "12/23 收盘"
+   "price": 5250.47,
+   "change_pct": 1.49,
+   "note": "12/24 盘中，芯片股反弹"
   },
   {
    "name": "台湾加权",
    "code": "^TWII",
    "price": 37271.13,
    "change_pct": -3.62,
-   "note": "12/23 收盘，台积电承压"
+   "note": "12/23 收盘，台积电领跌"
   },
   {
    "name": "上证指数",
    "code": "000001.SS",
    "price": 3578.63,
    "change_pct": -0.66,
-   "note": "12/23 收盘"
+   "note": "12/23 收盘（12/24 开盘待观察）"
   },
   {
    "name": "深证成指",
@@ -121,92 +121,74 @@
   {
    "name": "德国DAX",
    "code": "^GDAXI",
-   "price": 26268.91,
+   "price": 26305.62,
    "change_pct": 1.27,
-   "note": "12/23 盘中"
+   "note": "12/23 收盘（圣诞前交易）"
   },
   {
    "name": "英国富时100",
    "code": "^FTSE",
-   "price": 10910.51,
+   "price": 10907.42,
    "change_pct": 1.0,
-   "note": "12/23 盘中"
+   "note": "12/23 收盘"
   },
   {
    "name": "法国CAC40",
    "code": "^FCHI",
-   "price": 8347.96,
+   "price": 8355.68,
    "change_pct": 0.98,
-   "note": "12/23 盘中"
+   "note": "12/23 收盘"
   },
   {
    "name": "欧洲STOXX50",
    "code": "^STOXX50E",
-   "price": 6234.67,
+   "price": 6241.5,
    "change_pct": 1.0,
-   "note": "12/23 盘中"
+   "note": "12/23 收盘"
   }
  ],
  "futures": [
   {
    "name": "标普500期货",
    "code": "ES=F",
-   "price": 7385.5,
-   "change_pct": 0.03
-  },
-  {
-   "name": "纳指期货",
-   "code": "NQ=F",
-   "price": 27751.25,
-   "change_pct": -0.23
-  },
-  {
-   "name": "道指期货",
-   "code": "YM=F",
-   "price": 50289.0,
-   "change_pct": 0.23
-  },
-  {
-   "name": "罗素2000期货",
-   "code": "RTY=F",
-   "price": 2698.7,
-   "change_pct": 0.07
+   "price": 7440.25,
+   "change_pct": 0.79
   },
   {
    "name": "WTI原油",
    "code": "CL=F",
-   "price": 82.01,
-   "change_pct": -2.76
+   "price": 81.14,
+   "change_pct": -3.8
   },
   {
    "name": "布伦特原油",
    "code": "BZ=F",
-   "price": 89.03,
-   "change_pct": -2.53
+   "price": 88.2,
+   "change_pct": -6.07
   },
   {
    "name": "COMEX黄金",
    "code": "GC=F",
-   "price": 3602.1,
-   "change_pct": -0.14
+   "price": 3625.9,
+   "change_pct": 0.52
   },
   {
    "name": "COMEX白银",
    "code": "SI=F",
-   "price": 41.06,
-   "change_pct": -0.7
+   "price": 42.06,
+   "change_pct": 2.64
   },
   {
    "name": "COMEX铜",
    "code": "HG=F",
-   "price": 5.435,
-   "change_pct": -0.35
+   "price": 5.48,
+   "change_pct": 1.67
   },
   {
    "name": "美元指数",
    "code": "DX-Y.NYB",
-   "price": 106.35,
-   "change_pct": 0.23
+   "price": 106.33,
+   "change_pct": 0.21
   },
   {
    "name": "美元/日元",
@@ -219,178 +201,207 @@
   {
    "name": "比特币",
    "code": "BTC",
-   "price": 46834.24,
-   "change_pct": -2.37,
-   "market_cap": 936000000000
+   "price": 47142,
+   "change_pct": -0.5,
+   "market_cap": 948800000000
   },
   {
    "name": "以太坊",
    "code": "ETH",
-   "price": 1505.91,
-   "change_pct": -2.52,
-   "market_cap": 182000000000
+   "price": 1528.59,
+   "change_pct": 0.36,
+   "market_cap": 186900000000
   },
   {
    "name": "Solana",
    "code": "SOL",
-   "price": 58.45,
-   "change_pct": -3.24,
-   "market_cap": 31000000000
+   "price": 59.06,
+   "change_pct": -0.04,
+   "market_cap": 35200000000
   },
   {
    "name": "XRP",
    "code": "XRP",
-   "price": 0.757,
-   "change_pct": -2.83,
-   "market_cap": 44000000000
+   "price": 0.774281,
+   "change_pct": 0.66,
+   "market_cap": 49300000000
   }
  ],
  "commodities": {
   "oil": {
-   "WTI": 82.01,
-   "Brent": 89.03,
-   "note": "12/23 盘中，双油均跌超2.5%（需求预期走弱）"
+   "WTI": 81.14,
+   "Brent": 88.2,
+   "note": "12/23 收盘，WTI -3.8%、布伦特 -6.1%，需求预期+增产担忧施压"
   },
   "metals": {
-   "gold": 3602.1,
-   "silver": 41.06,
-   "copper": 5.435,
-   "note": "金银铜小幅回落"
+   "gold": 3625.9,
+   "silver": 42.06,
+   "copper": 5.48,
+   "note": "金银铜同步反弹，白银 +2.6% 领涨"
   },
   "fx": {
-   "dxy": 106.35,
+   "dxy": 106.33,
    "usdjpy": 161.85,
-   "note": "美元指数升至21个月高位"
+   "note": "美元指数维持 106 上方（21个月高位附近）"
   }
  },
  "macro": [
   {
    "name": "美国10年期国债收益率",
-   "value": 5.026,
-   "change": "+0.015",
-   "note": "12/23 盘中 5.026%（前收 5.011%），创2023年以来新高"
+   "value": 5.03,
+   "change": "+0.02",
+   "note": "12/23 收盘 5.03%，仍在 2023 年以来高位"
   },
   {
    "name": "美国11月核心PCE同比",
    "value": "3.8%",
-   "note": "高于预期，创三年新高；月率 0.4%，环比加速"
+   "note": "高于预期，创三年新高；月率 0.4%"
   },
   {
    "name": "美国11月PCE同比",
    "value": "3.4%",
-   "note": "总体PCE 3.4% 持平预期"
+   "note": "总体 PCE 3.4%，符合预期"
   },
   {
    "name": "美国初请失业金",
    "value": "21.5万",
-   "note": "本周数据，劳动力市场仍紧"
+   "note": "劳动力市场仍偏紧"
   },
   {
    "name": "美联储政策",
    "value": "12/18 降息后暗示暂停",
-   "note": "核心PCE 3.8% 进一步削弱降息预期，1月会议降息概率降至~30%"
+   "note": "核心PCE 3.8% 削弱降息预期；1月降息概率约 30%"
+  },
+  {
+   "name": "美中贸易休战",
+   "value": "延长6个月至 2027-07-10",
+   "note": "Bessent/Greer 联合声明；AI 芯片出口管制法案仍待特朗普表态"
+  },
+  {
+   "name": "加密恐慌贪婪指数",
+   "value": "13 极度恐慌",
+   "note": "alternative.me，风险资产情绪仍弱"
   }
  ],
  "week_performance": [
   {
    "name": "标普500 本周",
-   "value": "-0.3%",
-   "note": "12/22 收 7318.07，周内小幅回落"
+   "value": "+0.5%",
+   "note": "12/23 收 7,378.44，芯片反弹带动"
   },
   {
    "name": "纳斯达克 本周",
-   "value": "-1.6%",
-   "note": "半导体板块拖累"
+   "value": "+0.0%",
+   "note": "12/23 +1.14%，收复半导体拖累"
   },
   {
    "name": "费城半导体 本周",
-   "value": "-6.5%",
-   "note": "Make America Match Act 冲击 + 出口管制担忧"
+   "value": "-4.0%",
+   "note": "Make America Match Act 冲击后修复中"
   },
   {
    "name": "恒生指数 本周",
    "value": "+0.9%",
-   "note": "12/23 反弹 1.63%"
+   "note": "12/23 +1.63%"
+  },
+  {
+   "name": "比特币 本周",
+   "value": "-1.5%",
+   "note": "47,142，情绪极度恐慌"
   }
  ],
  "overnight": [
   {
-   "time": "12/23 亚洲",
-   "text": "亚股涨跌互现：恒生指数 +1.63% 报 22,593.49、KOSPI +1.09% 报 5,223.44、新加坡STI +0.51%、印度SENSEX +0.07% 报 82,815；但台湾加权 -3.62% 报 37,271（台积电领跌）、创业板指 -2.56% 报 2,227、深证成指 -1.77%、上证指数 -0.66% 报 3,578、日经225 -0.27% 报 60,196、ASX200 -0.23%"
+   "time": "12/23 美股",
+   "text": "三大指数全线收涨：标普500 +0.82% 报 7,378.44、纳斯达克 +1.14% 报 25,028.96（11/13 以来最高收盘）、道指 +0.65% 报 50,106.46、罗素2000 +0.40%；英伟达 +4.4%（NYT 报道 SpaceX 2027 年拟采购约 2,500 亿美元芯片）领衔芯片股反弹，SOX 收盘收窄至 -2.91%；VIX -9.6% 至 15.68"
   },
   {
-   "time": "12/23 欧洲",
-   "text": "欧股全线反弹：德国DAX +1.27% 报 26,268.91、富时100 +1.00% 报 10,910.51、法国CAC40 +0.98% 报 8,347.96、STOXX50 +1.00% 报 6,234.67"
+   "time": "12/23 政策",
+   "text": "美中同意将贸易休战再延长六个月至 2027-07-10（贝森特与格里尔联合声明），原定 1/10 到期；特朗普仍在对 AI 芯片出口管制法案（Make America Match Act 后续）权衡表态"
   },
   {
-   "time": "12/23 美股盘前",
-   "text": "三大期货窄幅波动：ES +0.03%、NQ -0.23%、YM +0.23%、RTY +0.07%；核心PCE 3.8% 高于预期，市场审视美联储下一步动作"
+   "time": "12/23 宏观",
+   "text": "核心PCE 3.8% 创三年新高、10 年美债 5.03%，压低降息押注；特朗普签署农业法案（farm bill），含 SNAP 削减延后；参议院要求国防部长就伊朗局势作证"
   },
   {
-   "time": "12/23 整体",
-   "text": "美元指数升至 106.35（+0.23%，21个月高位）、美元/日元 161.85、10年美债收益率 5.026% 逼近年内高点；比特币 -2.37% 报 46,834、以太坊 -2.52% 报 1,506、SOL -3.24%、XRP -2.83%；WTI -2.76% 报 82.01、布伦特 -2.53% 报 89.03；黄金 -0.14% 报 3,602、白银 -0.70% 报 41.06"
+   "time": "12/23 商品与汇率",
+   "text": "WTI -3.80% 报 81.14、布伦特 -6.07% 报 88.20（需求预期走弱+增产担忧）；黄金 +0.52% 报 3,625.9、白银 +2.64%、铜 +1.67%；美元指数 106.33（+0.21%）；美元/日元 161.85"
+  },
+  {
+   "time": "12/24 亚市早盘（盘中）",
+   "text": "日经225 +0.76% 报 60,514.89、韩国KOSPI +1.49% 报 5,250.47、KOSPI 芯片股领涨；港股 12/24 平安夜交易清淡；A股 12/23 收跌（上证 -0.66%、深证 -1.77%、创业板 -2.56%）"
+  },
+  {
+   "time": "12/23 加密",
+   "text": "比特币 47,142（-0.50%）、以太坊 1,528.59（+0.36%）、SOL 59.06（-0.04%）、XRP 0.774（+0.66%）；恐慌贪婪指数 13（极度恐慌）"
   }
  ],
  "news": [
   {
-   "time": "12/23 13:30 UTC",
+   "time": "12/23 22:12 UTC",
    "source": "CNBC",
-   "title": "美国11月核心PCE同比 3.8% 创三年新高，高于预期",
-   "impact": "高 / 压制降息预期，利率敏感板块承压"
+   "title": "美中同意将贸易休战延长六个月至 7 月 10 日，特朗普仍权衡 AI 芯片出口法案",
+   "impact": "偏多 / 风险偏好回升，芯片与出口链缓和"
   },
   {
-   "time": "12/23 13:30 UTC",
+   "time": "12/23 22:19 UTC",
+   "source": "CNBC",
+   "title": "特朗普签署农业法案，巩固农业安全网并延后 SNAP 削减",
+   "impact": "中性 / 农业与食品零售小幅受益"
+  },
+  {
+   "time": "12/23 21:37 UTC",
+   "source": "CNBC",
+   "title": "Altimeter 的 Gerstner 称英伟达、CoreWeave “便宜到不容忽视”，已重新买入",
+   "impact": "偏多 / AI 算力链情绪修复"
+  },
+  {
+   "time": "12/23 20:00 UTC",
    "source": "Bloomberg",
-   "title": "美债10年期收益率升破5%关口，核心PCE令美联储降息押注降温",
-   "impact": "偏空 / 债股双杀风险"
+   "title": "亚洲股市上涨：科技股反弹叠加美中贸易休战延长，芯片出口收紧担忧被抵消",
+   "impact": "偏多 / 亚太科技"
   },
   {
-   "time": "12/22 22:45 UTC",
+   "time": "12/23 15:16 UTC",
+   "source": "CNBC",
+   "title": "美联储首选指标显示核心通胀升至三年高位（3.8%）",
+   "impact": "偏空 / 压制降息预期，美债收益率高企"
+  },
+  {
+   "time": "12/23 23:10 UTC",
+   "source": "Bloomberg",
+   "title": "油价大跌：WTI 收 81.1 美元、布伦特 88.2 美元，需求与增产担忧叠加",
+   "impact": "偏空 / 能源板块与油服承压"
+  },
+  {
+   "time": "12/23 22:16 UTC",
+   "source": "Bloomberg",
+   "title": "摩根士丹利 Entwistle 预计 2027 年美股将大幅收高",
+   "impact": "偏多 / 机构展望乐观"
+  },
+  {
+   "time": "12/23 21:44 UTC",
    "source": "MarketWatch",
-   "title": "Make America Match Act 通过后英伟达、Marvell等芯片股下挫，中国应对成焦点",
-   "impact": "偏空 / 半导体（SOX昨日 -4.57%）"
+   "title": "Anthropic 股价跳涨 10%，分析师看好 2027 年进一步上行",
+   "impact": "偏多 / AI 应用链"
   },
   {
-   "time": "12/23 05:00 UTC",
-   "source": "CNBC",
-   "title": "稀土概念股大涨：MP Materials +4.2%、Critical Metals +5.4%，算力股遭抛售",
-   "impact": "偏多 / 稀土与算力分化"
-  },
-  {
-   "time": "12/23 02:30 UTC",
+   "time": "12/23 04:00 UTC",
    "source": "Bloomberg",
-   "title": "特朗普对签署 AI 芯片出口管制法案态度仍审慎：\"我们看看\"",
-   "impact": "高 / 政策不确定性"
+   "title": "黄金守住涨幅，通胀数据为美联储利率路径提供线索",
+   "impact": "中性 / 避险与利率博弈"
   },
   {
-   "time": "12/23 12:00 UTC",
+   "time": "12/23 05:07 UTC",
    "source": "CNBC",
-   "title": "布伦特原油跌至78美元下方，需求预期走弱与产油国增产担忧",
-   "impact": "偏空 / 能源"
+   "title": "日本大型银行重金押注印度信贷繁荣",
+   "impact": "中性 / 跨境资本流动"
   },
   {
-   "time": "12/23 12:00 UTC",
+   "time": "12/22 02:48 UTC",
    "source": "CNBC",
-   "title": "KB Home 表示高借贷成本将令 2027 开年艰难，住房股承压",
-   "impact": "偏空 / 地产链"
-  },
-  {
-   "time": "12/23 09:00 UTC",
-   "source": "MarketWatch",
-   "title": "比特币回落至 4.6 万美元附近，风险资产情绪疲软",
-   "impact": "偏空 / 加密"
-  },
-  {
-   "time": "12/22 22:38 UTC",
-   "source": "CNBC",
-   "title": "参议院要求国防部长就伊朗局势赴国会作证；美股创纪录高位后动能减弱",
-   "impact": "中性 / 地缘风险"
-  },
-  {
-   "time": "12/23 10:30 UTC",
-   "source": "Bloomberg",
-   "title": "亚太市场：日本11月核心CPI +2.6%创一年最高（BOJ 12/18 加息至31年新高）",
-   "impact": "中性 / 汇率与套息交易"
+   "title": "中国国债收益率创历史新低，引发“日本式停滞”担忧",
+   "impact": "中性偏空 / 中国宏观预期"
   }
  ],
  "sources": [
@@ -398,17 +409,18 @@
   "CNBC Markets RSS (feedparser)",
   "Bloomberg Markets RSS (feedparser)",
   "MarketWatch Top Stories RSS (feedparser)",
-  "Investing.com News RSS (feedparser)",
-  "Yahoo Finance Chart API (^GSPC, ^IXIC, ^DJI, ^SOX, ^RUT, ^VIX, ^TNX, 亚太/欧洲指数)",
-  "Yahoo Finance Chart API (ES=F, NQ=F, YM=F, RTY=F, CL=F, BZ=F, GC=F, SI=F, HG=F, DX-Y.NYB, JPY=X)",
-  "CoinGecko (BTC/ETH/SOL/XRP + 总市值 + 24h 涨跌)",
-  "alternative.me Fear & Greed Index"
+  "Investing.com RSS (feedparser)",
+  "Yahoo Finance Chart API (^GSPC/^IXIC/^DJI/^SOX/^RUT/^VIX/^HSI/^N225/^KS11/^TWII/^GDAXI/^FTSE/^FCHI/^STOXX50E + ES=F/NQ=F/YM=F/CL=F/BZ=F/GC=F/SI=F/HG=F/DX-Y.NYB)",
+  "CoinGecko (BTC/ETH/SOL/XRP + 市值 + 24h)",
+  "alternative.me Fear & Greed Index",
+  "AkShare stock_zh_index_spot_em（本次代理失败，回退 Yahoo Finance 交叉校验）",
+  "web_search 补充（Reuters/CNN/Politico/TheStreet/Bloomberg 标题核验）"
  ],
- "notes": "美股 12/23 待开盘（08:55 ET），指数为主为 12/22 收盘 + 今日期货。欧股为盘中实时，亚股为 12/23 收盘。核心PCE（3.8%）为今日关键数据，10 年美债 5.026%。数据无投资建议。",
- "analysis": "核心PCE 3.8% 创三年新高强化了美联储暂停降息的预期，10 年期美债收益率站上 5% 对高估值科技股形成压制。半导体板块因 Make America Match Act 与对华出口管制担忧连续下挫（SOX 昨日 -4.57%），稀土/算力呈现分化结构。避险情绪与利率上行叠加，比特币等风险资产回落，油价也因需求担忧走弱。亚股内部明显分化：港股与韩股反弹，台股与A股承压。欧股表现相对独立走强。",
+ "notes": "12/24 早盘数据：美股为 12/23 收盘（假期前最后一个完整交易日，12/24 圣诞前提前休市）；亚股为 12/24 盘中；期货中仅保留 ES=F（12/24 早盘 +0.79%）与商品/汇率实时报价，NQ/YM/RTY 因报价口径不一致已剔除；油价、金价为 12/23 收盘价。AkShare 东财接口本次因代理不通失败，A股指数沿用 12/23 收盘（Yahoo Finance 交叉校验一致）。加密货币为 CoinGecko 实时。数据无投资建议。",
+ "analysis": "美中贸易休战延长六个月（至 2027-07-10）消除了 1 月 10 日的短期关税风险，是本次风险偏好回升的主要触发因素；叠加 NYT 关于 SpaceX 拟采购约 2,500 亿美元英伟达芯片的报道，英伟达 +4.4%，纳指创 11/13 以来新高、VIX 回落至 15.68。但核心PCE 3.8% 创三年新高、10 年美债 5.03% 仍构成估值压制，宽松预期难以加码。油价因需求与增产担忧大跌，能源板块承压；白银 +2.6%、铜 +1.67% 反弹显示部分商品资金回流。加密情绪极端（恐慌贪婪 13），但 BTC 47,142 相对稳定。12/24 亚市早盘日韩科技走强，圣诞假期流动性偏薄，需警惕低流动性下的放大波动，A股 12/24 开盘可关注芯片链的贸易休战与出口管制博弈。",
  "log_stock": {
   "value": 0,
   "note": "（保留既有字段）"
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-23 17:15 PST"
 }

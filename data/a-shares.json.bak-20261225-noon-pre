@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-24",
+  "time": "close",
+  "fetched_at": "2026-12-24T07:13:45Z",
+  "breadth": {
+    "up": 2894,
+    "down": 2259,
+    "flat": 228,
+    "total": 5381,
+    "source": "eastmoney push2ex"
+  },
+  "southbound": [],
+  "northbound": {
+    "date": null,
+    "net": 0.0,
+    "items": [],
+    "note": "沪深港通北向资金自2024-08起停止实时披露"
+  },
+  "note": "数据源: 东方财富 push2 (指数/恒指) + push2ex 涨跌分布。行业板块收盘接口返回 502，沿用午间快照(partial)；北向资金已停止实时披露；南向当日净额接口仅有额度字段，已弃用。",
+  "indices": {
+    "上证指数": {
+      "code": "000001",
+      "price": 3583.72,
+      "change": 5.09,
+      "change_pct": 0.14,
+      "turnover_yi": 5403.7
+    },
+    "深证成指": {
+      "code": "399001",
+      "price": 10478.06,
+      "change": 40.77,
+      "change_pct": 0.39,
+      "turnover_yi": 6579.0
+    },
+    "创业板指": {
+      "code": "399006",
+      "price": 2238.04,
+      "change": 10.71,
+      "change_pct": 0.48,
+      "turnover_yi": 3001.2
+    },
+    "沪深300": {
+      "code": "000300",
+      "price": 3929.5,
+      "change": 0.05,
+      "change_pct": 0.0,
+      "turnover_yi": 3110.3
+    },
+    "上证50": {
+      "code": "000016",
+      "price": 2759.22,
+      "change": -5.41,
+      "change_pct": -0.2,
+      "turnover_yi": 872.3
+    },
+    "中证500": {
+      "code": "000905",
+      "price": 6411.65,
+      "change": 34.95,
+      "change_pct": 0.55,
+      "turnover_yi": 1959.4
+    },
+    "科创50": {
+      "code": "000688",
+      "price": 1263.06,
+      "change": 16.85,
+      "change_pct": 1.35,
+      "turnover_yi": 730.7
+    },
+    "中证1000": {
+      "code": "000852",
+      "price": 6064.37,
+      "change": 70.03,
+      "change_pct": 1.17,
+      "turnover_yi": 2509.8
+    }
+  },
+  "hang_seng": {
+    "name": "恒生指数",
+    "price": 22697.41,
+    "change": 103.92,
+    "change_pct": 0.46
+  },
+  "sectors_top5": [
+    {
+      "name": "视频媒体",
+      "change_pct": 6.36,
+      "count": 0
+    },
+    {
+      "name": "机器人",
+      "change_pct": 4.25,
+      "count": 0
+    },
+    {
+      "name": "机床工具",
+      "change_pct": 3.85,
+      "count": 0
+    },
+    {
+      "name": "横向通用软件",
+      "change_pct": 3.55,
+      "count": 0
+    },
+    {
+      "name": "医疗研发外包",
+      "change_pct": 2.95,
+      "count": 0
+    }
+  ],
+  "sectors_bottom5": null,
+  "sectors": {
+    "top5": [
+      {
+        "name": "视频媒体",
+        "change_pct": 6.36,
+        "count": 0
+      },
+      {
+        "name": "机器人",
+        "change_pct": 4.25,
+        "count": 0
+      },
+      {
+        "name": "机床工具",
+        "change_pct": 3.85,
+        "count": 0
+      },
+      {
+        "name": "横向通用软件",
+        "change_pct": 3.55,
+        "count": 0
+      },
+      {
+        "name": "医疗研发外包",
+        "change_pct": 2.95,
+        "count": 0
+      }
+    ],
+    "bottom5": null,
+    "source": "eastmoney 行业板块 (午间快照，收盘板块接口 502 不可用)",
+    "partial": true
+  },
+  "amount_total_yi": 7806.9,
+  "source": "eastmoney push2 + push2ex",
+  "updated_at": "2026-12-24T07:19:58Z",
+  "amount_note": "沪深两市总成交额(亿元)，午间快照估算"
+}

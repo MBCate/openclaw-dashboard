@@ -1,0 +1,130 @@
+{
+  "week_of": "2026-12-20",
+  "week_end": "2026-12-26",
+  "generated_at": "2026-12-26 18:00 PST",
+  "title": "论文周报 · 2026-12-20 → 2026-12-26",
+  "report_path": "~/projects/knowledge-base/weekly-reports/2026-12-26.md",
+  "trend_note": "本周主线是「规划器到底有没有在用自己知道的东西」。三篇同周的论文（RAWD、REnF、TestDrive）从注意力重加权、轨迹采样约束、行为先验校正三条路证明：VLA 的场景表征里已经有危险信息，缺的只是「知道→做到」的搬运那一步——RAWD 在 NAVSIM navtest 上显示 Qwen-Drive 约 1/3 的碰撞里，规划轨迹直接穿过它自己预测的车辆位置，用真值感知监督反而不如用模型自身时空预测有效；而且所有解法都做到零推理开销。第二条线是压低闭环 RL 的燃料成本：AutoSandbox 把已标注日志编译成带反应式交通、可验证奖励、可 reset 状态的沙盒，观测在 feature space 渲染，DMR-PPO 在关键决策点前重启训练、privileged 标注只通向 critic，24 GPU-hour 内从零训出 75.9% success / 90.4 DS（首个不靠模仿学习的纯 RL 端到端策略），并把 TransFuser++ 从 84.2 抬到 89.8；Driving-OPD 则发现 GRPO 的标准差归一化会改变 rollout group 间的优化侧重，同一 base policy 用不同方差处理就能长出安全型 / 进取型两个互补专家，再用 OPD 合并到 92.8 PDMS。第三块是方法论的自我修正：综述 2612.40879 提出「credible rollout horizon」并系统记录 visual fidelity / trajectory adherence / closed-loop 三者不一致；DIWM 给出硬数据——同质交通仿真会低估 1.7–2.9 倍的刹车类规划器缺陷，且是唯一满足物理 jerk 界、消除「虚假安全避让幻觉」的模型。最后 ORIGIN-0 用 1B 参数给出一个方向性答案：不用像素重建，只做 action-centric next-latent prediction（World Transformer 原生 4D、免 ViT、变长 action chunk），28,000 小时统一数据单阶段从零预训练，自称首个在非玩具多域 Physical AI 基准上达 frontier 的端到端 JEPA。",
+  "top_papers": [
+    {
+      "id": "2612.40796",
+      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+      "authors": "Zikang Zhou, Chantong Wang, Hongxin Chen, Liang Zhong, Yangxin Wu, Yiming Wan, …, Peiliang Li, Xiaozhi Chen",
+      "relevance": 5,
+      "date": "2026-12-24",
+      "topic": "world-models-ad",
+      "tags": ["action-centric-pretraining", "RAW", "JEPA", "world-transformer", "4D", "physical-AI"],
+      "summary_cn": "把「下一 token 预测」搬到物理世界：Representation-Action-World (RAW) 范式只做 action-centric 的 next-latent 自监督预测，解码动作而不生成像素，一个目标统一表征学习 + 世界建模 + 策略预训练。World Transformer (WoT) 主干原生 4D 建模任意传感器、ViT-free 多模态 latent 融合、任意维度变长 action chunk 生成（异构具身通用）。单阶段端到端从零预训练、无知识蒸馏，28,000 小时统一数据（驾驶/操作/导航/第一人称）。1B 参数即跨自动驾驶与具身迁移，自称首个在非玩具多域 Physical AI benchmark 达 frontier 的端到端 JEPA。",
+      "url": "https://arxiv.org/abs/2612.40796"
+    },
+    {
+      "id": "2612.36909",
+      "title": "Knowing Is Not Doing: Reducing the Knowing-Doing Gap of Driving VLAs with Attention-Guided Distillation",
+      "authors": "Shamoun Gergi, Truls Nyberg, Yunus Emre Sahin, Olov Andersson",
+      "relevance": 5,
+      "date": "2026-12-22",
+      "topic": "e2e-autonomous-driving",
+      "tags": ["knowing-doing-gap", "attention-guided", "self-distillation", "hazard-tokens", "NAVSIM", "zero-inference-cost"],
+      "summary_cn": "诊断「知道≠做到」：Qwen-Drive 在 NAVSIM navtest 约 1/3 的碰撞中，规划轨迹直接穿过它自己预测的周围车辆位置——表征里有碰撞信息，action expert 却不用。RAWD 训练期用 teacher 提高 action expert 对「模型自己认定的 hazard token」的注意力，再用自蒸馏让学生复现，部署零额外推理成本。navtest 碰撞 −29%/−27%（Qwen-Drive / DriveVLA-W0），TTC violation −25%/−19%；同数据纯轨迹模仿微调两者都不降。零样本到 nuReasoning agent 碰撞 −13%/−8%，AlpaSim 闭环 TTC −7%/−10%。真值感知监督反不如模型自身时空预测有效。",
+      "url": "https://arxiv.org/abs/2612.36909"
+    },
+    {
+      "id": "2612.38555",
+      "title": "AutoSandbox: Driving Logs as Sandboxes for Efficient Reinforcement Learning of End-to-End Driving",
+      "authors": "Zhidong Wang, Qihang Huang, Yangang Ren, Zirui Li, Zhan Chen, Han Yu, Chen Lv",
+      "relevance": 5,
+      "date": "2026-12-23",
+      "topic": "e2e-autonomous-driving",
+      "tags": ["log-based-sandbox", "RL", "DMR-PPO", "Bench2Drive", "feature-space-rendering", "decisive-moment-restart"],
+      "summary_cn": "不建仿真器，把日志本身变成沙盒：把标注驾驶日志编译成带反应式交通、可验证奖励、可 reset 状态的验证任务，观测在特征空间渲染，使大规模闭环 RL 可负担。DMR-PPO（Decisive-Moment Restart PPO）把 privileged 标注留在 learner 内：在关键决策点之前重启训练，标注只通向 critic，并对重启引入的偏置给出形式化界。Bench2Drive 上仅用预训练感知 backbone、完全无模仿学习，24 GPU-hour 内 75.9% success / 90.4 DS（首个逼近 SOTA 的纯 RL 端到端策略）；TransFuser++ RL 后训练 DS 84.2→89.8。策略还能避开专家会犯的错。",
+      "url": "https://arxiv.org/abs/2612.38555"
+    },
+    {
+      "id": "2612.40291",
+      "title": "SpecDrive: Selective Distillation from Perception Specialists for End-to-End Driving",
+      "authors": "Yongjae Cho, Byounggun Park, Kyungmin Kim, Chanyoung Lee, Minwoo Jung, Jinhee Na, Hawook Jeong, Soonmin Hwang",
+      "relevance": 5,
+      "date": "2026-12-24",
+      "topic": "e2e-autonomous-driving",
+      "tags": ["selective-distillation", "BEV-KD", "probe-guided", "ResNet-34", "NAVSIM", "HUGSIM"],
+      "summary_cn": "感知专家的特征不是为规划准备的，所以要选择性蒸馏：Probe-Guided BEV KD 用 planning-grounded probe 评估候选轨迹，只迁移真正左右决策的 BEV 特征与 anchor 级响应；Refiner KD 用同源教师 refiner 直接监督学生候选轨迹的打分与修正。仅 ResNet-34 backbone 就达 93.2 PDMS（NAVSIM-v1 navtest）/ 92.3 EPDMS（v2 navtest）/ 45.7 EPDMS（navhard）/ 41.2 HD-Score（HUGSIM）。说明接口质量比骨干容量更值得投资。",
+      "url": "https://arxiv.org/abs/2612.40291"
+    },
+    {
+      "id": "2612.40652",
+      "title": "Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model",
+      "authors": "Jipu Li, Shan Tian, Marco Diana, Ye Li, Helai Huang, Zhongbin Luo",
+      "relevance": 5,
+      "date": "2026-12-24",
+      "topic": "world-models-ad",
+      "tags": ["counterfactual-world", "interactive-world-model", "driving-style-diversity", "closed-loop-safety", "Waymo-Open-Motion"],
+      "summary_cn": "视频导向的世界模型不建模内生多智能体交互、也没有持久的风格异质性，于是「安全」可能是假的。DIWM 用 Paired Recursive Architecture 从同一 prior 同时演化 factual 与 counterfactual 世界，配 dual-pathway 时空交互网络与 compositional style modulation / control decomposition。Waymo Open Motion 上 factual 精度、交互传播、false-response 抑制全面超 SOTA，物理合法风格多样性 ×3+；跨 held-out 真实 maneuver 行为分布差异与 follower trajectory error 最低，唯一满足物理 jerk 界，消除「虚假安全避让幻觉」。闭环测试中风格多样交通挖出的刹车类规划器缺陷比同质仿真多 1.7–2.9 倍；耦合 4D 渲染 + 视频扩散生成几何对齐、无漂移 counterfactual 视频。",
+      "url": "https://arxiv.org/abs/2612.40652"
+    }
+  ],
+  "honorable_mentions": [
+    {
+      "id": "2612.38396",
+      "title": "Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation",
+      "date": "2026-12-23",
+      "relevance": 5,
+      "topic": "vla-autonomous-driving",
+      "note": "GRPO 的 std 归一化改变 rollout group 间优化侧重：Dr.GRPO 去归一化得安全型专家，VGS-GRPO 可控方差门控得进取型专家，再用 OPD 合并。92.8 PDMS v1 / 91.4 EPDMS v2，无 CoT、无额外规划模块。",
+      "url": "https://arxiv.org/abs/2612.38396"
+    },
+    {
+      "id": "2612.34776",
+      "title": "AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving",
+      "date": "2026-12-21",
+      "relevance": 5,
+      "topic": "e2e-autonomous-driving",
+      "note": "Future Motion Encoder 检索过去驾驶经验 + Recursive Score Corrector 学去偏，不采集新数据靠自改进循环；4 轮后 3 个 planner 平均 PDMS 均 >96，最高 96.3 / 92.4 EPDMS。",
+      "url": "https://arxiv.org/abs/2612.34776"
+    },
+    {
+      "id": "2612.31971",
+      "title": "Does Reasoning Autonomously Drive? Enforcing Reasoning In VLAs with REnF",
+      "date": "2026-12-19",
+      "relevance": 5,
+      "topic": "vla-autonomous-driving",
+      "note": "根因分析：正常场景只需直行，模型学会不读推理 token，OOD 时推理变重要却仍被忽略。REnF 强制推理 token 影响轨迹采样 + VLATS 拦幻觉，OOD/困难场景 +15~35%。",
+      "url": "https://arxiv.org/abs/2612.31971"
+    },
+    {
+      "id": "2612.32028",
+      "title": "PhiDrive: Learning to Drive with Physics-Inspired Risk Potentials",
+      "date": "2026-12-19",
+      "relevance": 5,
+      "topic": "e2e-autonomous-driving",
+      "note": "「源–势–梯度」物理类比：每个交通参与者是各向异性标量势源，多源叠加成风险势场，负梯度即安全方向。92.84 PDMS v1 / 86.29 EPDMS v2；1,298 个困难场景平均 PDMS +86.2%。",
+      "url": "https://arxiv.org/abs/2612.32028"
+    },
+    {
+      "id": "2612.40879",
+      "title": "Applications of world models in autonomous driving",
+      "date": "2026-12-24",
+      "relevance": 5,
+      "topic": "world-models-ad",
+      "note": "综述。提出可报告的「credible rollout horizon」，并系统指出 visual fidelity / trajectory adherence / closed-loop performance 三者的不一致；建议精读其 benchmark 批评部分。",
+      "url": "https://arxiv.org/abs/2612.40879"
+    },
+    {
+      "id": "2612.41273",
+      "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
+      "date": "2026-12-24",
+      "relevance": 5,
+      "topic": "vla-autonomous-driving",
+      "note": "TestDrive：不迁移失败率本身，学习对 LLM 先验的 action-level correction 并跨 session 复用；新增 B2D-VerQA-192 / CVC-VerQA-50 基准；continual 下新条件初始准确率 +9.2pt / +16.8pt。",
+      "url": "https://arxiv.org/abs/2612.41273"
+    }
+  ],
+  "stats": {
+    "papers_scanned": 79,
+    "five_star": 12,
+    "focus_breakdown": {
+      "e2e-autonomous-driving": 41,
+      "vla-autonomous-driving": 21,
+      "world-models-ad": 17
+    }
+  }
+}

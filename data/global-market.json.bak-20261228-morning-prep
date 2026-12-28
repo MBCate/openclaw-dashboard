@@ -1,0 +1,422 @@
+{
+  "updated_at": "2026-12-27T13:30:00Z",
+  "as_of": "2026-12-27 13:30 UTC / 12-27 周日全球休市（美股、欧股、港股、A股、日韩、澳洲全部休市）；美股现货为 12/24 半日市收盘，A股为 12/25 收盘，港股为 12/24 收盘，加密货币 24 小时实时（13:30 UTC 快照）",
+  "session_label": "12/27 晚间·周日（全球股市休市，仅加密 7×24 交易）",
+  "generated_at": "2026-12-27 13:30 UTC",
+  "generated_at_local": "2026-12-27 05:30 PST",
+  "headline": "周日全球股市继续休市，价格定格在圣诞前收盘：标普 7,430.93、道指 50,539.15、纳指 25,187.15，年内分别 +8.55%/+5.15%/+8.37%；A股 12/25 收 3,557.74（-0.73%）创业板 -2.18% 创两个月最差单周。加密逆势回暖：BTC 49,828（+1.06%/24h，市值重回 1.0 万亿），ETH 1,594（+1.16%），但总市值 1.81 万亿 24h 仍 -3.49%，恐惧贪婪 16「极度恐慌」连续四日——资金只买 BTC 与 ETH，山寨继续失血。周末两大变量：中东升级（以军击杀真主党参谋长 + 以色列抗议骚乱 + 美军舰现身古巴）与俄乌停火破裂后基辅再遭大规模袭击",
+  "indices": [
+    {
+      "name": "标普500",
+      "code": "^GSPC",
+      "price": 7430.93,
+      "change_pct": 0.71,
+      "note": "12/24 半日市收盘 · 12/25-27 休市 · 距历史高点约 5% 以内 · 年内 +8.55%"
+    },
+    {
+      "name": "纳斯达克",
+      "code": "^IXIC",
+      "price": 25187.15,
+      "change_pct": 0.63,
+      "note": "12/24 半日市收盘 · 12/25-27 休市 · 年内 +8.37%"
+    },
+    {
+      "name": "道琼斯",
+      "code": "^DJI",
+      "price": 50539.15,
+      "change_pct": 0.86,
+      "note": "12/24 半日市收盘（+433 点）· 12/25-27 休市 · 年内 +5.15%"
+    },
+    {
+      "name": "费城半导体",
+      "code": "^SOX",
+      "price": 9743.25,
+      "change_pct": -0.9,
+      "note": "12/24 收盘逆势下跌，对华 AI 芯片出口管制法案表态压制"
+    },
+    {
+      "name": "罗素2000",
+      "code": "^RUT",
+      "price": 2701.4,
+      "change_pct": 0.47,
+      "note": "12/24 收盘 · 年内 +8.84%"
+    },
+    {
+      "name": "VIX恐慌指数",
+      "code": "^VIX",
+      "price": 14.82,
+      "change_pct": -5.48,
+      "note": "12/24 收盘 14.82，一周内自 20.38 回落，风险偏好回暖"
+    },
+    {
+      "name": "恒生指数",
+      "code": "^HSI",
+      "price": 22697.41,
+      "change_pct": 0.46,
+      "note": "12/24 半日市收盘 · 港股 12/25-27 休市"
+    },
+    {
+      "name": "日经225",
+      "code": "^N225",
+      "price": 60245.04,
+      "change_pct": -0.61,
+      "note": "12/25 收盘（圣诞当日日本开市）· 12/26-27 休市"
+    },
+    {
+      "name": "韩国KOSPI",
+      "code": "^KS11",
+      "price": 5246.43,
+      "change_pct": 0.44,
+      "note": "12/24 收盘 · 2026 年全球最强股市之一"
+    },
+    {
+      "name": "台湾加权",
+      "code": "^TWII",
+      "price": 38040.02,
+      "change_pct": 2.06,
+      "note": "12/24 收盘 · 12/25-27 休市"
+    },
+    {
+      "name": "澳洲ASX200",
+      "code": "^AXJO",
+      "price": 9026.9,
+      "change_pct": 0.65,
+      "note": "12/24 收盘 · 12/25-27 休市"
+    },
+    {
+      "name": "上证指数",
+      "code": "000001.SS",
+      "price": 3557.74,
+      "change_pct": -0.73,
+      "note": "12/25 收盘 · A股 12/26-27 休市 · 12/28 恢复交易"
+    },
+    {
+      "name": "深证成指",
+      "code": "399001.SZ",
+      "price": 10310.05,
+      "change_pct": -1.6,
+      "note": "12/25 收盘 · 12/26-27 休市"
+    },
+    {
+      "name": "创业板指",
+      "code": "399006.SZ",
+      "price": 2189.33,
+      "change_pct": -2.18,
+      "note": "12/25 收盘 · 12/26-27 休市"
+    },
+    {
+      "name": "沪深300",
+      "code": "000300.SS",
+      "price": 3902.84,
+      "change_pct": -0.81,
+      "note": "12/25 收盘 · 12/26-27 休市"
+    }
+  ],
+  "futures": [
+    {
+      "name": "标普500期货",
+      "code": "ES=F",
+      "price": 7490.25,
+      "change_pct": 1.02,
+      "note": "12/24 收盘报价（CME 12/25-26 休市，12/27 18:00 ET 恢复）"
+    },
+    {
+      "name": "纳指期货",
+      "code": "NQ=F",
+      "price": 28246.5,
+      "change_pct": 0.24,
+      "note": "12/24 收盘报价"
+    },
+    {
+      "name": "道指期货",
+      "code": "YM=F",
+      "price": 50857.0,
+      "change_pct": 1.29,
+      "note": "12/24 收盘报价"
+    }
+  ],
+  "crypto": [
+    {
+      "name": "比特币",
+      "code": "BTC",
+      "price": 49828.0,
+      "change_pct": 1.06,
+      "market_cap": 1003729754062,
+      "note": "24h +1.06%，市值重回 1.00 万亿美元上方；7d +4.3% 左右，自 12/21 的 44,984 反弹；较 12/26 的 49,297 小幅走高"
+    },
+    {
+      "name": "以太坊",
+      "code": "ETH",
+      "price": 1594.15,
+      "change_pct": 1.16,
+      "market_cap": 195027308367,
+      "note": "24h +1.16%，反弹力度与 BTC 接近，重上 1,590"
+    },
+    {
+      "name": "BNB",
+      "code": "BNB",
+      "price": 468.94,
+      "change_pct": 0.49,
+      "market_cap": 61671280453,
+      "note": "24h +0.49%"
+    },
+    {
+      "name": "Solana",
+      "code": "SOL",
+      "price": 60.51,
+      "change_pct": 0.6,
+      "market_cap": 36101883850,
+      "note": "24h +0.60%，前一日 -2.03% 后企稳"
+    },
+    {
+      "name": "XRP",
+      "code": "XRP",
+      "price": 0.8056,
+      "change_pct": 0.02,
+      "market_cap": 51380556518,
+      "note": "24h 基本持平"
+    }
+  ],
+  "crypto_sentiment": {
+    "total_market_cap_usd": 1806444562355,
+    "total_market_cap_change_24h_pct": -3.49,
+    "btc_dominance_pct": 55.48,
+    "eth_dominance_pct": 10.8,
+    "fear_greed_index": 16,
+    "fear_greed_label": "极度恐慌 (Extreme Fear)",
+    "note": "恐惧贪婪指数 16（前两日 15），连续四日处极度恐慌区间；BTC 24h +1.06% 而全市场总市值 24h -3.49%，说明反弹仍高度集中在 BTC，山寨币普遍失血"
+  },
+  "commodities": {
+    "oil": {
+      "WTI": 80.63,
+      "Brent": 87.94,
+      "wti_change_pct": -1.6,
+      "brent_change_pct": -2.95,
+      "note": "12/24 收盘：WTI 80.63（-1.60%）、布伦特 87.94（-2.95%，自 90.80 明显回落）· 12/25-27 休市 · FT：霍尔木兹袭击造成「灾难性」溢油"
+    },
+    "metals": {
+      "gold": 3651.5,
+      "gold_change_pct": 0.43,
+      "silver": 42.81,
+      "silver_change_pct": 2.11,
+      "copper": 5.5125,
+      "copper_change_pct": 1.78,
+      "note": "12/24 收盘：黄金 3,651.50（+0.43%）、白银 42.81（+2.11%）、铜 5.51（+1.78%），连续第三日反弹 · FT：华尔街大行看好 2027 年金价回升；CNBC：铜矿仍有 3,320 亿美元投资缺口"
+    },
+    "fx": {
+      "dxy": 106.12,
+      "dxy_change_pct": -0.03,
+      "usdjpy": 161.8,
+      "note": "美元指数 106.12 高位横盘；美元/日元 161.80，162 一线为日本当局干预风险区"
+    }
+  },
+  "macro": [
+    {
+      "name": "美国10年期国债收益率",
+      "value": 5.03,
+      "change": 0.0,
+      "note": "12/24 收 5.03%，仍处 2023 年以来高位；核心 PCE 三年新高限制 2027 降息空间"
+    },
+    {
+      "name": "美国核心PCE（11月）",
+      "value": "三年高位",
+      "change": null,
+      "note": "CNBC：核心通胀加速至三年新高，距 2% 目标仍远"
+    },
+    {
+      "name": "日本政策利率",
+      "value": "31年新高",
+      "change": null,
+      "note": "12/18 加息至 31 年新高，核心通胀为一年最高；日元 161.8 仍偏弱"
+    },
+    {
+      "name": "欧洲央行",
+      "value": "跟随美联储加息",
+      "change": null,
+      "note": "12/17 在英伦央行意外按兵不动后跟随美联储加息，主要央行 2026 年底集体转鹰"
+    },
+    {
+      "name": "中国债券收益率",
+      "value": "历史新低",
+      "change": null,
+      "note": "CNBC：创纪录低位引发「日本式停滞」担忧；Bloomberg：中证协/交易所呼吁协同支持市场"
+    },
+    {
+      "name": "美股估值风格",
+      "value": "价值跑赢成长",
+      "change": null,
+      "note": "FT：2026 年华尔街价值股跑赢成长股，为数十年来最大差距"
+    }
+  ],
+  "week_performance": [
+    {
+      "name": "标普500 本周",
+      "value": "+1.78%",
+      "note": "7,430.93（12-24 收），连续第二周上涨，距历史高点 5% 以内"
+    },
+    {
+      "name": "纳斯达克 本周",
+      "value": "+1.20%",
+      "note": "25,187.15，对比 12/18 收盘"
+    },
+    {
+      "name": "道琼斯 本周",
+      "value": "+1.95%",
+      "note": "50,539.15，本周三大指数中表现最强"
+    },
+    {
+      "name": "罗素2000 本周",
+      "value": "+1.65%",
+      "note": "小盘股同步回升"
+    },
+    {
+      "name": "标普500 年内",
+      "value": "+8.55%",
+      "note": "自 2025 年末收盘计；道指 +5.15%、纳指 +8.37%、罗素2000 +8.84%"
+    },
+    {
+      "name": "比特币 本周",
+      "value": "+4.31%",
+      "note": "49,297，自 12/21 的 44,984 反弹，但仍处 12 月低位区域"
+    }
+  ],
+  "overnight": [
+    {
+      "time": "12/27 周日（全球休市）",
+      "text": "美股、欧股、港股、A股、日韩、澳洲全线休市（周日）；CME 期货 12/27 18:00 ET 才恢复，美股现货 12/28 周一开盘。加密 7×24：BTC 49,828（+1.06%/24h）、ETH 1,594（+1.16%/24h），总市值 1.81 万亿美元（24h -3.49%），BTC 市值重回 1 万亿上方"
+    },
+    {
+      "time": "12/27 地缘（中东升级）",
+      "text": "以色列军方称击杀真主党参谋长（CNBC/SCMP）；以色列 anti-government 抗议转为暴力，警方与抗议者冲突并有人纵火；另有美国海军军舰现身古巴附近，外界担忧对古巴动武（CNBC 12/26）——避险资产（金、油、日元）方向偏多"
+    },
+    {
+      "time": "12/27 俄乌",
+      "text": "CNBC：圣诞停火结束后俄军即以导弹/无人机大规模袭击基辅；Bloomberg：俄北极关键港口供暖与供水仍未恢复，芬兰称击落的目标很可能是俄巡航导弹，波兰称俄无人机坠落其境内"
+    },
+    {
+      "time": "12/27 欧洲能源",
+      "text": "Bloomberg：俄罗斯 LNG 赶在欧盟进口禁令生效前抢运欧洲；欧盟天然气库存已回落至 2021 年同期水平，冬季能源安全风险上升"
+    },
+    {
+      "time": "12/27 中国政策",
+      "text": "Bloomberg：中国股票市场机构呼吁协同支持市场（报道）；CNBC：中国已完成对美贸易壁垒调查但暂不公布结论（12/27 10:54 UTC）——中美贸易摩擦留出谈判空间；Bloomberg：中国计划 2027 年对光伏与电池产能实施管控"
+    },
+    {
+      "time": "12/27 产业",
+      "text": "CNBC：中国「平替车」正在两条战线逼退西方车企（BYD/JLR）；FT：中国在刚果（金）矿业影响力仍压过美国的争夺；FT：顶级交易商警告全球粮食供应「巴尔干化」"
+    },
+    {
+      "time": "12/27 卖方观点",
+      "text": "CNBC：高盛列出 2027 年「便宜到不能忽视」的股票清单；FT：华尔街价值股对成长股跑赢幅度为数十年来最大；Forbes：圣诞行情若兑现，将决定 2026 年美股「8.5% 年内涨幅」的历史评价"
+    },
+    {
+      "time": "12/26 加密",
+      "text": "CNBC：阿联酋「Spy Sheikh」放弃特朗普家族拟建加密银行 49% 股权；Tom Lee 为 Bitmine 1.88 亿美元薪酬方案辩护；恐惧贪婪指数 16（极度恐慌）连续四日"
+    }
+  ],
+  "news": [
+    {
+      "time": "12/27 10:54 UTC",
+      "source": "CNBC",
+      "title": "中国完成对美贸易壁垒调查，暂不公布结论（China completes U.S. trade barrier probes, holds back findings）",
+      "impact": "中性偏多：留出谈判空间，短期关税/出口管制再度升级概率下降",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100727362"
+    },
+    {
+      "time": "12/27 06:00 UTC",
+      "source": "CNBC",
+      "title": "中国平替车在两条战线逼退西方车企（China's lookalike cars are forcing Western automakers into a fight on two fronts）",
+      "impact": "偏空欧美整车：份额与毛利双重挤压；偏多中国出口链",
+      "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
+    },
+    {
+      "time": "12/27 07:53 UTC",
+      "source": "CNBC",
+      "title": "以军称击杀真主党参谋长，以色列抗议冲突纵火",
+      "impact": "避险偏多（金/油/日元）；中东风险溢价重新累积",
+      "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html"
+    },
+    {
+      "time": "12/27 05:00 UTC",
+      "source": "FT",
+      "title": "华尔街道价值股跑赢成长股，差距为数十年来最大",
+      "impact": "风格切换确认：2027 年估值纪律 > 成长叙事",
+      "url": "https://www.ft.com/markets?format=rss"
+    },
+    {
+      "time": "12/27 05:00 UTC",
+      "source": "FT",
+      "title": "霍尔木兹海峡袭击造成「灾难性」漏油",
+      "impact": "油价短线支撑，但 12/24 布伦特已回落 2.95%，市场当前更担心需求",
+      "url": "https://www.ft.com/markets?format=rss"
+    },
+    {
+      "time": "12/27 04:15 UTC",
+      "source": "Bloomberg",
+      "title": "中国股票市场机构呼吁协同支持市场（China's Stock Market Group Calls for Coordinated Support）",
+      "impact": "偏多 A 股情绪：政策托底预期，关注 12/28 A 股开盘承接",
+      "url": "https://feeds.bloomberg.com/markets/news.rss"
+    },
+    {
+      "time": "12/27 08:19 UTC",
+      "source": "Bloomberg",
+      "title": "俄罗斯关键北极港口供暖与供水难以恢复",
+      "impact": "偏多能源/欧洲电价；俄方能源基础设施受袭持续",
+      "url": "https://feeds.bloomberg.com/markets/news.rss"
+    },
+    {
+      "time": "12/26 21:04 UTC",
+      "source": "CNBC",
+      "title": "美国海军军舰现身古巴附近，对古巴动武担忧升温",
+      "impact": "尾部风险：地缘不确定性叠加，风险资产上行空间受抑",
+      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+    },
+    {
+      "time": "12/26 13:56 UTC",
+      "source": "CNBC",
+      "title": "高盛：这批股票 2027 年便宜到不能忽视",
+      "impact": "偏多：卖方对 2027 年的配置基调仍偏积极",
+      "url": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html"
+    },
+    {
+      "time": "12/27 13:15 UTC",
+      "source": "MarketWatch",
+      "title": "不必过度担心整体股市崩盘，但这两个热门板块是例外",
+      "impact": "警示：指数风险有限但结构性热点（AI/加密相关）回调风险突出",
+      "url": "https://feeds.marketwatch.com/marketwatch/topstories/"
+    },
+    {
+      "time": "12/25 14:00 UTC",
+      "source": "FT",
+      "title": "华尔街大行：黄金经历残酷年末抛售后将在 2027 年回升",
+      "impact": "偏多：金价 3,651 连续三日反弹，机构视为超跌",
+      "url": "https://www.ft.com/markets?format=rss"
+    },
+    {
+      "time": "12/23 15:16 UTC",
+      "source": "CNBC",
+      "title": "美联储首选指标显示核心通胀加速至三年新高",
+      "impact": "偏空：限制 2027 降息空间，10 年期美债 5.03% 高位难下",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"
+    }
+  ],
+  "sources": [
+    "CNBC Top / Markets / World / Tech (RSS)",
+    "MarketWatch (RSS)",
+    "FT Markets (RSS)",
+    "Bloomberg Markets (RSS)",
+    "SCMP Business (RSS)",
+    "WSJ Markets (feed 停留在 2025-01，已弃用)",
+    "CoinGecko API (crypto 价格/市值/占比)",
+    "alternative.me FNG API (恐惧贪婪指数)",
+    "Yahoo Finance chart API (指数/期货/商品收盘)",
+    "AkShare (SSL DECRYPTION_FAILED，改用 Yahoo 兜底)"
+  ],
+  "notes": "12/27 周日：全球所有股票市场休市，因此本报告的美股现货为 12/24 半日市（13:00 ET 提前收）收盘价，A股/日经为 12/25 收盘价，恒生/KOSPI/台湾/澳洲为 12/24 收盘价。唯一有实时交易的是 7×24 加密市场，数据为 12/27 13:30 UTC 的 CoinGecko 快照。CME 期货 12/25-26 休市，12/27 18:00 ET 恢复，美股现货 12/28（周一）开盘，为 2026 年最后四个交易日。AkShare 东财接口报 SSL 错误（已连续多日），A股与港股收盘数据改用 Yahoo Finance 兜底。WSJ Markets RSS 已停止更新（最新条目 2025-01），Yahoo Finance RSS 与 Finnhub 免费接口返回空，均未纳入。",
+  "analysis": "周日无现货交易，价格信息全部定格，增量信息集中在两块：加密与地缘。①加密结构性分化：BTC 49,828 24h +1.06%、ETH +1.16%，BTC 市值重回 1.00 万亿美元（55.5% 占比），但全市场总市值 24h -3.49%、恐惧贪婪 16 连续四日极度恐慌——这是典型的「只买龙头」的防御性反弹，山寨币（SOL 60.5、XRP 0.806）只是止跌，不构成趋势反转；BTC 自 12/21 的 44,984 已反弹约 10.8%，但 12 月仍为下跌月。②周末地缘三重升级：以军击杀真主党参谋长、以色列国内抗议骚乱纵火、美国军舰现身古巴附近；俄乌圣诞停火破裂后基辅立即遭导弹袭击，俄北极港口供暖仍未恢复、俄 LNG 抢在欧盟禁令前抢运欧洲。避险资产（金 3,651 连续三日反弹、白银 42.8）、欧洲气价与日元存在上行风险。③中国变量偏多：12/27 中国完成对美贸易壁垒调查但暂不公布结论（留谈判空间），Bloomberg 报道中国股票市场机构呼吁协同支持市场——对 12/28 A 股开盘情绪偏正面，但 12/25 创业板 -2.18% 的芯片管制冲击尚未消化。④价格结构上，12/24 布伦特 -2.95% 回到 87.94 说明油市当前交易的是需求而非地缘溢价，若中东进一步升级，油价与中国化工链的弹性会重新定价。⑤下周一（12/28）美股恢复交易，进入 2026 年最后 4 个交易日，圣诞行情（12/24–1/5 七个交易日窗口）的成色决定标普 8.55% 年内涨幅的历史评价；核心 PCE 三年新高（10 年美债 5.03%）仍是压制估值的主因，FT 指出的「价值股跑赢成长股为数十年来最大差距」是 2027 年风格切换的最强证据。",
+  "log_stock": {
+    "value": 0,
+    "note": "（保留既有字段）"
+  },
+  "updated": "2026-12-27 05:30 PST"
+}

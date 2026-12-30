@@ -53,7 +53,7 @@
         card.className = 'card';
         card.innerHTML = `
           <h2>${idx.name}</h2>
-          <div class="value">${formatNumber(idx.close)}</div>
+          <div class="value">${formatNumber(idx.price != null ? idx.price : idx.close)}</div>
           <div class="change">${formatChange(idx.change_pct)}</div>
         `;
         indicesEl.appendChild(card);

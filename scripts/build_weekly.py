@@ -156,14 +156,39 @@ for d in week_dates:
         curve.append({'date': d, 'value': r2(sum(vals) / len(vals) * 100)})
 
 # ---------- daily breadth / detail for the last day ----------
-breadth = live.get('breadth') or {}
+# NOTE: the latest close snapshot carries live intraday breadth or an EM connection error.
+# Breadth is a daily-market stat, so take it from the most recent snapshot that actually
+# holds valid counts, and record which trading day it belongs to (always label it as stale).
+def _valid_breadth(b):
+    return bool(b) and isinstance(b.get('up'), int) and isinstance(b.get('down'), int) and not b.get('error')
+
+
+breadth = {}
+for line in git('log', '--format=%H', '--since=2026-12-01', '--', 'data/a-shares.json').split():
+    try:
+        blob = json.loads(git('show', f'{line}:data/a-shares.json'))
+    except Exception:
+        continue
+    b = blob.get('breadth') or {}
+    if not _valid_breadth(b):
+        continue
+    # prefer real closes over noon snapshots for the same date
+    if not breadth or (_rank(blob.get('time')) == 2 and breadth.get('_is_close') is not True):
+        breadth = dict(b)
+        breadth['_date'] = b.get('date') or b.get('stale_from') or blob.get('date')
+        breadth['_is_close'] = _rank(blob.get('time')) == 2
+breadth.pop('_is_close', None)
+if breadth:
+    breadth['stale_from'] = breadth.get('_date')
+    breadth['note'] = '盘后快照，非实时'
 
 # ---------- strategy signals ----------
 strategies = []
 for s in hq.get('strategies', []):
     strategies.append({
         'name': s['name'], 'signal_1h': s.get('signal_1h'), 'signal_4h': s.get('signal_4h'),
-        'daily_return': 0.0, 'weekly_return': None, 'max_drawdown': None, 'sharpe': None,
+        'signal_1d': s.get('signal_1d'),
+        'daily_return': None, 'weekly_return': None, 'max_drawdown': None, 'sharpe': None,
     })
 signals = {k: v for k, v in hq.get('signals', {}).items()}
 dir_bull = [s['name'] for s in strategies
@@ -241,13 +266,13 @@ highlights += [
      if hs.get('price') else
      f"港股：恒生指数 {hs.get('change_pct') or 0:+.2f}%（点位未披露）")
     + (f"；末个交易日 A股 涨 {breadth['up']} / 跌 {breadth['down']} 家"
-       f"（{breadth.get('stale_from')} 快照，非实时）" if breadth.get('stale_from')
-       else f"；末个交易日 A股 涨 {breadth['up']} / 跌 {breadth['down']} 家"
-       if breadth.get('up') is not None and breadth.get('down') is not None else "；末个交易日涨跌家数数据源不可用"),
-    (f"加密{('回落' if (wr('BTC/USDT') or 0) < -1 else '横盘')}：BTC ${btc.get('price', 0):,.0f}（周 {wr('BTC/USDT'):+.2f}%、24h {btc.get('change_24h'):+.2f}%），"
+       + (f"（{breadth['stale_from']} 快照，非实时）" if breadth.get('stale_from') else "")
+       if breadth.get('up') is not None and breadth.get('down') is not None
+       else "；末个交易日涨跌家数数据源不可用"),
+    (f"加密{('回落' if (wr('BTC/USDT') or 0) < -1 else '反弹' if (wr('BTC/USDT') or 0) > 1 else '横盘')}：BTC ${btc.get('price', 0):,.0f}（周 {wr('BTC/USDT'):+.2f}%、24h {btc.get('change_24h'):+.2f}%），"
      f"ETH ${eth.get('price', 0):,.0f}（周 {wr('ETH/USDT'):+.2f}%）；恐惧贪婪 {fg.get('value')} ({fg.get('classification')})"
      if btc.get('price') else ""),
-    f"策略信号（1H/4H）：8 个策略中 {len(neutral)} 个观望——做空 {len(dir_bear)} 个（{', '.join(dir_bear) or '无'}）、"
+    f"策略信号（1H/4H/1D）：8 个策略中 {len(neutral)} 个观望——做空 {len(dir_bear)} 个（{', '.join(dir_bear) or '无'}）、"
     f"纯做多 {len(dir_bull)} 个（{', '.join(dir_bull) or '无'}）、1H/4H 多空分歧 {len(conflict)} 个（{', '.join(conflict) or '无'}）；"
     + ("偏空信号占优" if len(dir_bear) > len(dir_bull) else "多头信号占优" if len(dir_bull) > len(dir_bear) else "多空信号大致均衡"),
     f"采集管线：最近运行 {(hq.get('last_run', {}).get('timestamp') or '—')[:10]}"
@@ -273,9 +298,9 @@ report = {
         'crypto': {
             'btc': {'price': btc.get('price'), 'change_24h': btc.get('change_24h')},
             'eth': {'price': eth.get('price'), 'change_24h': eth.get('change_24h')},
-            'note': (f"OKX 数据正常；BTC 1H {btc_ind.get('indicators_1h', {}).get('trend', '—')}"
-                     f" / 4H {btc_ind.get('indicators_4h', {}).get('trend', '—')}"
-                     f"（RSI 1H {btc_ind.get('indicators_1h', {}).get('rsi', '—')}）；"
+            'note': (f"OKX 数据正常；BTC 1H {btc.get('trend_1h', '—')}"
+                     f" / 4H {btc.get('trend_4h', '—')}"
+                     f"（RSI 1H {btc.get('rsi_1h', '—')}）；"
                      f"恐贪 {fg.get('value')} ({fg.get('classification')})"),
         },
         'sentiment': {'fear_greed': fg.get('value'), 'classification': fg.get('classification')},
